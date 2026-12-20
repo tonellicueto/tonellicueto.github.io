@@ -60,26 +60,11 @@
     </style>
 
     <!--  arXiv widget with papers  -->
-    <script type="text/javascript">
-    <!--
-    function loadScript(url) {
-      var head = document.getElementsByTagName("head")[0];
-      var script = document.createElement("script");
-      script.type = "text/javascript";
-      script.src = url;
-      head.appendChild(script);
-    }
-
-    if (screen.width <= 699) {
-      loadScript("js/arxiv_phone.js");
-    } else {
-      loadScript("js/arxiv.js");
-    }
-    //-->
-    </script>
+    <script defer src="js/arxiv.js"></script>
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body>
+  <body class="page-arxiv">
    <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -163,20 +148,6 @@ This list is powered by my <a href="https://arxiv.org/a/tonellicueto_j_1.html">a
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    var x;
-    x = document.getElementsByClassName("btn btn-arxiv");
-    var i;
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    document.getElementById("finalsentence").innerHTML="";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

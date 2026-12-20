@@ -31,9 +31,10 @@
     <link href="css/style_cv.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-<body data-spy="scroll" data-offset="105">
+<body class="page-club" data-spy="scroll" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
@@ -90,7 +91,7 @@
       <div class="container">
         <h2 class="display-4">UTSA Problem-Solving Club</h2>
 				<h2 class="display-4">(Spring 2023)</h2>
-        <h3>by Christopher Duffer &amp; Dr. Josu&eacute; Tonelli-Cueto</h3>
+        <h3><span class="wide-only">by Christopher Duffer &amp; Dr. Josu&eacute; Tonelli-Cueto</span><span class="narrow-only">by<br/>Christopher Duffer<br/>&amp;<br/>Dr. Josu&eacute; Tonelli-Cueto</span></h3>
 				<h3>at the University of Texas at San Antonio</h3>
      </div>
 </div>
@@ -98,14 +99,14 @@
 
 
 <div class="container">
-  <h3 style="text-align:center;">
+  <h3 style="text-align:center;"><span class="wide-only">
     Tuesdays from 5:00 pm to 7:00 pm<br/>
     at room MH 3.03.10 in the McKinney Humanities Building<br/>
     and with free pizza!
-  </h3>
+  </span><span class="narrow-only">Tuesdays from 5:00 pm to 7:00 pm<br/>at room MH 3.03.10<br/>in the McKinney Humanities Building<br/>and with free pizza!</span></h3>
 <hr/>
 <div class="row" style="text-align:center;"><div class="col-md-12">
-  <a class="btn btn-secondary" href="pdf/UTSA_Problem_Solving_Club__Spring_2023_.pdf" role="button" style="width:40%;">Compillation of Problems</a>
+  <a class="btn btn-secondary club-problems" href="pdf/UTSA_Problem_Solving_Club__Spring_2023_.pdf" role="button">Compillation of Problems</a>
 </div></div>
 <hr/>
 <p>
@@ -116,9 +117,9 @@ Now, since thinking on these problems in the wild can be extremely hard, we also
 </p>
 <hr/>
   <div class="row" style="text-align:center;"><div class="col-md-6">
-    <a class="btn btn-secondary" href="imgs/UTSAPSC_flyer1.jpeg" role="button" style="width:70%;">Flyer 1</a>
+    <a class="btn btn-secondary resource-link" href="imgs/UTSAPSC_flyer1.jpeg" role="button">Flyer 1</a>
   </div><div class="col-md-6">
-    <a class="btn btn-secondary" href="imgs/UTSAPSC_flyer2.png" role="button" style="width:70%;">Flyer 2</a>
+    <a class="btn btn-secondary resource-link" href="imgs/UTSAPSC_flyer2.png" role="button">Flyer 2</a>
   </div></div>
 <hr/>
 <p style="text-align:center;">The UTSA Problem-Solving Club was created by <a href="https://math.utsa.edu/directory/eduardo-duenez/">Dr. Eduardo Due&ntilde;ez</a> in 2006.</p>
@@ -140,54 +141,6 @@ Now, since thinking on these problems in the wild can be extremely hard, we also
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    var x;
-    var i;
-    x = document.getElementsByTagName("H3");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1.2em;font-weight:bold;text-align:center;";
-      }
-    x[0].innerHTML="by<br/>Christopher Duffer<br/>&amp;<br/>Dr. Josu&eacute; Tonelli-Cueto";
-    x[2].innerHTML="Tuesdays from 5:00 pm to 7:00 pm<br/>at room MH 3.03.10<br/>in the McKinney Humanities Building<br/>and with free pizza!";
-    x = document.getElementsByTagName("H2");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1.5em;font-weight:bold;";
-      }
-    x = document.getElementsByClassName("btn btn-secondary");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-wiki");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("year");
-    for (i = 0; i < x.length; i++) {
-     if (!(x[i].innerHTML === "")){
-     x[i].style="width:6em;";}
-     else{
-       x[i].style="width:0%;";
-     }
-    }
-    x = document.getElementsByClassName("paper");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("pretalktitle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:0%;";
-    }
-    x = document.getElementsByClassName("collaborator");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    document.getElementById("finalsentence").innerHTML="";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

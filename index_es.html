@@ -50,9 +50,10 @@
         font-size:2vw;
       }
     </style>
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body>
+  <body class="page-home">
    <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
@@ -105,9 +106,9 @@
 
     <!--  Main jumbotron for a primary marketing message or call to action  -->
 
-    <div class="jumbotron" style="margin-bottom: 0px;">
+    <div class="jumbotron">
       <div class="row" style="display:flex;align-items: center;">
-       <div class="col-md-5" style="text-align:center;">
+       <div class="col-md-5 home-portrait">
         <img id="profilepic0"  itemprop="image" src="imgs/index000.jpg" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Retrato de Josu&eacute; Tonelli-Cueto por Emmi Arvidsson." onclick="changeProfileImage()"/>
         <img id="profilepic1" itemprop="image" src="imgs/index001.png" style="width: 80%;display: none;" class="img-responsive center_image" alt="Retrato de Josu&eacute; Tonelli-Cueto en la TU Berlin por Evgeniya Lagoda." onclick="changeProfileImage()"/>
         <img id="profilepic2" itemprop="image" src="imgs/index002.jpg" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Retrato de Josu&eacute; Tonelli-Cueto en Inria.  &copy; Inria / Foto B. Fourrier." onclick="changeProfileImage()"/>
@@ -124,7 +125,7 @@
         <h3><a href="https://www.cunef.edu/claustro-e-investigacion/tonelli-cueto-josue/"><em>Tenure-Track Assistant Professor</em><br/>en CUNEF Universidad</a></h3>
         <!--<h4 style="color:#ee2523;font-variant: small-caps;">Buscando un trabajo</h4>-->
 
-        <div class="row" align="center" style="padding-top:3vw;font-size:2vw;">
+        <div class="row home-links home-links-first" align="center">
           <div class="col-md-6">
             <a class="btn btn-secondary" href="aboutme.html" role="button" style="width:80%;">Sobre mi</a>
           </div>
@@ -132,7 +133,7 @@
             <a class="btn btn-secondary" href="https://illsaidthoughts.xyz/" role="button" style="width:80%;">Blog</a>
           </div>
       </div>
-      <div class="row" align="center" style="padding-top:2vw;font-size:2vw;">
+      <div class="row home-links" align="center">
           <div class="col-md-6">
             <a class="btn btn-phd" href="doctoralthesis_es.html" role="button" style="width:80%;">Tesis doctoral</a>
           </div>
@@ -143,7 +144,7 @@
             <a class="btn btn-jovenesrsme2025"  href="https://jovenes2025.rsme.es/" role="button" style="width:80%;">jóvenesRSME2025</a>
           </div>
       </div>
-      <div class="row" align="center" style="padding-top:2vw;font-size:2vw;">
+      <div class="row home-links" align="center">
           <div class="col-md-6">
              <a class="btn btn-arxiv" href="arXiv.html" role="button" style="width:80%;"><i class="ai ai-arxiv-square"></i> mi arXiv</a>
           </div>
@@ -257,37 +258,6 @@
     </script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    var x;
-    x = document.getElementsByTagName("H1");
-    var i;
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:2.5em;font-weight:bold;";
-      }
-    x = document.getElementsByTagName("H2");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1.8em;font-weight:bold;";
-    }
-    x = document.getElementsByTagName("H3");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1em;font-weight:bold;";
-    }
-    x[0].innerHTML='Rufus Isaacs Postdoctoral Fellow<br/>en <a href="https://www.jhu.edu/">Johns Hopkins University</a>';
-    x = document.getElementsByClassName("jumbotron");
-     x[0].style="margin-bottom: 0.4em;";
-    x = document.getElementsByClassName("col-md-5");
-      x[0].style="margin-bottom: 0.5em;";
-    x = document.getElementsByClassName("row");
-     x[1].style="font-size:1em;padding-top:5vw;";
-     x[2].style="font-size:1em;padding-top:5vw;";
-     x[3].style="font-size:1em;padding-top:5vw;";
-    document.getElementById("finalsentence").innerHTML="";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

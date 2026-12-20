@@ -43,9 +43,10 @@
     <link href="css/style.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
+  <body class="page-thesis" data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
@@ -114,7 +115,7 @@
 <div class="container" style="text-align:justify;">
   <hr>
 
-  <h1 style="text-align:center;">
+  <h1>
     Condition and Homology in Semialgebraic Geometry
   </h1>
   <p style="text-align:center;font-size:1.5em">
@@ -122,11 +123,13 @@
   </p>
 
   <hr>
-  <p style="text-align:center;" id="tiburtius">Obtuvo el <a href="https://web.archive.org/web/20201124095001/https://www.fu-berlin.de/sites/drs/phd/money/awards/Tiburtius-Preis-2020-Liste-der-Preistraeger.pdf"><em>3º Premio</em> para tesis doctorales en los <em>Premios Tiburtius 2020 de las Universidades de Berl&iacute;n</em></a><br/>y el <a href="https://mathplus.de/news/mathplus-dissertation-award-2020/"><em>Premio MATH+ 2020 para Disertaciones</em></a></p>
+  <div id="tiburtius" style="text-align:center;">
+    <p>Obtuvo el <a href="https://web.archive.org/web/20201124095001/https://www.fu-berlin.de/sites/drs/phd/money/awards/Tiburtius-Preis-2020-Liste-der-Preistraeger.pdf"><em>3º Premio</em> para tesis doctorales en los <em>Premios Tiburtius 2020 de las Universidades de Berl&iacute;n</em></a><br/>y el <a href="https://mathplus.de/news/mathplus-dissertation-award-2020/"><em>Premio MATH+ 2020 para Disertaciones</em></a></p>
+  </div>
   <hr>
   <div class="row" align="center">
   <div class="col" align="center">
-  <a class="btn btn-phdtulink" href="http://dx.doi.org/10.14279/depositonce-9453" role="button" style="width:70%;">Tesis publicada en el Repositorio DepositOnce (DOI 10.14279/depositonce-9453)</a>
+  <a class="btn btn-phdtulink" href="http://dx.doi.org/10.14279/depositonce-9453" role="button"><span class="wide-only">Tesis publicada en el Repositorio DepositOnce (DOI 10.14279/depositonce-9453)</span><span class="narrow-only">Tesis publicada<br/>en el Repositorio DepositOnce<br/>(DOI 10.14279/depositonce-9453)</span></a>
   </div>
   </div>
   <hr>
@@ -246,7 +249,7 @@
   <p>
   Despu&eacute;s de una defensa exitosa, hubo una peque&ntilde;a celebraci&oacute;n con comida y bebidas en el Matheon Lounge (MA315) con amigues y familiares.
   </p>
-  <p id="botonfotos" style="text-align:center;"><button class="btn-primary" style="width:40%;font-size:1.5em;" onclick="show(1901)" id="botonfotosB">Mostrar fotos de la postdefensa</button></p>
+  <p id="botonfotos" style="text-align:center;"><button class="btn-primary" onclick="show(1901)" id="botonfotosB">Mostrar fotos de la postdefensa</button></p>
   <div id="extrapictures" class="row" style="display:none;align-items: center;">
     <div class="col-md-4" style="padding-top:1em;text-align:center;">
       <img style="width:90%;" src="imgs/Doc02.JPG" alt="Josue Tonelli-Cueto with his parents after his doctoral defence."/>
@@ -371,39 +374,6 @@
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-      var x;
-      x = document.getElementsByTagName("H1");
-      var i;
-        for (i = 0; i < x.length; i++) {
-         x[i].style="font-size:2.5em;font-weight:bold;";
-        }
-      x = document.getElementsByTagName("H2");
-        for (i = 0; i < x.length; i++) {
-         x[i].style="font-size:1.8em;font-weight:bold;";
-      }
-      x = document.getElementsByTagName("H3");
-        for (i = 0; i < x.length; i++) {
-         x[i].style="font-size:1em;font-weight:bold;";
-      }
-      x = document.getElementsByClassName("btn btn-phdtulink");
-      x[0].style="width:100%;";
-      x[0].innerHTML="Tesis publicada<br/>en el Repositorio DepositOnce<br/>(DOI 10.14279/depositonce-9453)";
-      x = document.getElementsByClassName("col-md-4");
-      for (i = 0; i < x.length; i++) {
-      x[i].class="col-md-12";
-      }
-      x = document.getElementsByTagName("pre");
-      x[0].style="font-size:0.5em;";
-    document.getElementById("finalsentence").innerHTML="";
-    document.getElementById("tiburtius").innerHTML='<a href="https://web.archive.org/web/20201124095001/https://www.fu-berlin.de/sites/drs/phd/money/awards/Tiburtius-Preis-2020-Liste-der-Preistraeger.pdf"><em>3º Premio</em><br/>en los<br/><em>Premios Tiburtius 2020<br/>de las<br/> Universidades de Berl&iacute;n</em></a>';
-    document.getElementById("botonfotosB").style="width:100%;font-size:1em;";
-    }
-    //-->
-    </script>
     <!--For buttons-->
     <script type="text/javascript">
     function show(y) {

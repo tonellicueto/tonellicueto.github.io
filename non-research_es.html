@@ -30,9 +30,10 @@
     <link href="css/style2.css" rel="stylesheet"/>
     <link href="css/style_cv.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
+  <body class="page-non-research publication-list outreach-list" data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
@@ -214,7 +215,7 @@
     <div class="year"></div><div class="paper"><h4>&emsp;Homotop&iacute;as en Venezia<a class="btn btn-blog" href="https://illsaidthoughts.xyz/homotopiasenvenezia/"  role="button">Leer Post</a></h4></div>
     </div>
 
-    <br/><h3>Revista \(\pi kasle\) (2011-2014)<a class="btn btn-pikasle" href="https://pikasle.com/pikasle_es.html" role="button" style="width:22em;">Informaci&oacute;n detallada, contenido y n&uacute;meros</a></h3>
+    <br/><h3>Revista \(\pi kasle\) (2011-2014)<a class="btn btn-pikasle magazine-details" href="https://pikasle.com/pikasle_es.html" role="button">Informaci&oacute;n detallada, contenido y n&uacute;meros</a></h3>
     <p>
       Durante mi periodo como editor (junto a <a href="http://math.mit.edu/~rgi/">Ricardo Grande</a>) de la revista $\pi kasle$, (co)escrib&iacute; 16 art&iacute;culos, de los cuales 9 fueron entrevistas, y dise&ntilde;&eacute; las primeras nueve portadas. Debajo, una lista con una selecci&oacute;n de mis art&iacute;culos en $\pi kasle$. Para la lista completa de art&iacute;culos, v&eacute;ase <a href="https://pikasle.com/pikasle_es.html#listaarticulos">la p&aacute;gina web de descripci&oacute;n de $\pi kasle$</a>. Para las p&oacute;rtadas, v&eacute;ase <a href="multimedia_es.html#pikaslecovers">Multimedia</a> o <a href="https://pikasle.com/pikasle_es.html#numeros">la p&aacute;gina web de descripci&oacute;n de $\pi kasle$</a>.
     </p>
@@ -333,53 +334,6 @@
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    document.getElementById("navbarCV").innerHTML="";
-    var x;
-    x = document.getElementsByTagName("H4");
-    var i;
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1em;font-weight:bold;";
-      }
-    x = document.getElementsByClassName("btn btn-pikasle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-blog");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-manuscript");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("year");
-    for (i = 0; i < x.length; i++) {
-     if (!(x[i].innerHTML === "")){
-     x[i].style="width:6em;";}
-     else{
-       x[i].style="width:0%;";
-     }
-    }
-    x = document.getElementsByClassName("paper");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("pretalktitle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:0%;";
-    }
-    x = document.getElementsByClassName("collaborator");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    document.getElementById("finalsentence").innerHTML="";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

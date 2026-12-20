@@ -31,9 +31,10 @@
     <link href="css/style_cv.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
+  <body class="page-course" data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
@@ -113,19 +114,19 @@
 <div class="container">
 <hr>
   <div class="row" style="text-align:center;"><div class="col-md-3"></div><div class="col-md-6">
-    <a class="btn btn-secondary" href="pdf/JHU_probability_fall2023_syllabus.pdf" role="button" style="width:70%;">Syllabus</a>
+    <a class="btn btn-secondary resource-link" href="pdf/JHU_probability_fall2023_syllabus.pdf" role="button">Syllabus</a>
   </div><div class="col-md-3"></div></div>
 <hr>
   <div class="row" style="text-align:center;"><div class="col-md-6">
-    <a class="btn btn-secondary" href="https://canvas.jhu.edu/" role="button" style="width:70%;">Canvas</a>
+    <a class="btn btn-secondary resource-link" href="https://canvas.jhu.edu/" role="button">Canvas</a>
   </div><div class="col-md-6">
-    <a class="btn btn-secondary" href="https://www.gradescope.com/" role="button" style="width:70%;">gradescope</a>
+    <a class="btn btn-secondary resource-link" href="https://www.gradescope.com/" role="button">gradescope</a>
   </div></div>
 <hr>
 <div id="basic">
   <h2 class="display-4">Basic Information</h2>
 
-	<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;display: table;">
+	<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;">
 	    <tr>
 	        <td>Course Title:</td>
 	        <td>Probability</td>
@@ -225,12 +226,12 @@
 
 	</table>
 
-	<table class="phone" style="margin-left: auto;margin-right: auto;font-size: 1.2em;display: none;">
+	<table class="phone" style="margin-left: auto;margin-right: auto;font-size: 1.2em;">
 			<tr>
 				<td>Course Title:</td>
 			</tr>
 			<tr>
-				<td>Calculus II</td>
+				<td>Probability</td>
 			</tr>
 	</table>
 
@@ -240,7 +241,7 @@
 
 <br/>
 
-<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;display: table;">
+<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;">
     <tr>
         <td>Days:</td>
         <td>Monday & Wednesday</td>
@@ -298,7 +299,7 @@
 
 <br/>
 
-<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;display: table;">
+<table class="infocomputer" style="margin-left: auto;margin-right: auto;font-size: 1.2em;">
     <tr>
         <td>Days:</td>
         <td>Monday & Wednesday</td>
@@ -489,7 +490,7 @@ Once the numerical grade is computed, this will be converted to a letter grade a
 There will be 12 homework assigments, which you should complete and submit through <i>gradescope</i>.
 </p>
 <p style="text-align:center;">
-  <a class="btn btn-secondary" href="https://www.gradescope.com/" role="button" style="width:30%;">gradescope</a>
+  <a class="btn btn-secondary course-link" href="https://www.gradescope.com/" role="button">gradescope</a>
 </p>
 <p>
 To receive full credit for an assignment, you must show clearly and explain your work on all homework problems unless otherwise noted in the problem. Moreover, you have to submit the completed assignment by the due date/time to receive full credit for your work. However, if you submit within the first 24 hours after the deadline has passed, you will still receive 80% of the credit. After this 24-hour grace period, no partial credit will be given.
@@ -514,11 +515,11 @@ The midterm exams will not be held during normal lecture time, but on October 2 
 <h2 class="display-4">Extra Materials</h2>
 <p>The following extra materials will be helpful.</p>
 <div class="row" style="text-align:center;"><div class="col-md-6">
-  <a class="btn btn-secondary" href="../pdf/Table_of_Derivatives_and_Antiderivatives.pdf" role="button" style="width:70%;">Table of Derivatives and Antiderivatives</a>
+  <a class="btn btn-secondary resource-link" href="../pdf/Table_of_Derivatives_and_Antiderivatives.pdf" role="button">Table of Derivatives and Antiderivatives</a>
 </div><div class="col-md-6">
-  <a class="btn btn-secondary" href="../pdf/Useful_Limits_for_Understanding_Growth.pdf" role="button" style="width:70%;">Useful Limits for Understanding Growth</a>
+  <a class="btn btn-secondary resource-link" href="../pdf/Useful_Limits_for_Understanding_Growth.pdf" role="button">Useful Limits for Understanding Growth</a>
 </div><div class="col-md-6">
-  <a class="btn btn-secondary" href="" role="button" style="width:70%;"></a>
+  <a class="btn btn-secondary resource-link" href="" role="button"></a>
 </div>-->
 </div>
 <br/>
@@ -541,73 +542,6 @@ The midterm exams will not be held during normal lecture time, but on October 2 
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    document.getElementById("navbarCV").innerHTML="";
-    var x;
-    var i;
-    x = document.getElementsByClassName("infocomputer");
-      for (i = 0; i < x.length; i++) {
-       x[i].style.display="none";
-      }
-    x = document.getElementsByClassName("phone");
-      for (i = 0; i < x.length; i++) {
-       x[i].style.display="table";;
-      }
-    x = document.getElementsByTagName("H3");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1em;font-weight:bold;";
-      }
-    x = document.getElementsByTagName("H2");
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1.4em;font-weight:bold;";
-      }
-    x = document.getElementsByClassName("btn btn-book");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-extrabook");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-booktop");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-secondary");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-wiki");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("year");
-    for (i = 0; i < x.length; i++) {
-     if (!(x[i].innerHTML === "")){
-     x[i].style="width:6em;";}
-     else{
-       x[i].style="width:0%;";
-     }
-    }
-    x = document.getElementsByClassName("paper");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("pretalktitle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:0%;";
-    }
-    x = document.getElementsByClassName("collaborator");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    document.getElementById("finalsentence").innerHTML="";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

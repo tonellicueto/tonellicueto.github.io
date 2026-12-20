@@ -30,9 +30,10 @@
     <link href="css/style2.css" rel="stylesheet"/>
     <link href="css/style_cv.css" rel="stylesheet"/>
     <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/responsive.css"/>
 </head>
 
-  <body data-spy="scroll" data-target="#navbarCV" data-offset="105">
+  <body class="page-non-research publication-list outreach-list" data-spy="scroll" data-target="#navbarCV" data-offset="105">
 <div class="fixed-top" data-toggle="affix">
    <nav class="navbar navbar-toggleable-md navbar-inverse navbar-custom" id="general">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
@@ -154,7 +155,7 @@
   </div>
   <hr>
   <div id="popmath">
-    <h2 class="display-4" id="populartitle">Communication/Popularization of Mathematics</h2>
+    <h2 class="display-4" id="populartitle"><span class="wide-only">Communication/Popularization of Mathematics</span><span class="narrow-only">Popular Mathematics</span></h2>
 
     <br/><div class="row"><div class="col-md-12">
     <h3>In-person Activities</h3>
@@ -213,7 +214,7 @@
     <div class="year"></div><div class="paper"><h4>&emsp;Homotop&iacute;as en Venezia [Spanish]<a class="btn btn-blog" href="https://illsaidthoughts.xyz/homotopiasenvenezia/"  role="button">Leer Post</a></h4></div>
     </div>
 
-    <br/><h3>Magazine \(\pi kasle\) (2011-2014)<a class="btn btn-pikasle" href="https://pikasle.com/" role="button" style="width:22em;">Detailed information, content and issues</a></h3>
+    <br/><h3>Magazine \(\pi kasle\) (2011-2014)<a class="btn btn-pikasle magazine-details" href="https://pikasle.com/" role="button">Detailed information, content and issues</a></h3>
     <p>
       During my period as editor (together with <a href="http://math.mit.edu/~rgi/">Ricardo Grande</a>) of the $\pi kasle$ magazine, I (co)wrote 16 articles, of which 9 were interviews, and designed the first nine covers. Below, a list with a selection of my articles in $\pi kasle$. For the full list of articles, see <a href="https://pikasle.com/#listaarticulos">the description webpage of $\pi kasle$</a>. For the covers, see <a href="multimedia.html#pikaslecovers">Multimedia</a> or <a href="https://pikasle.com/#numeros">the description webpage of $\pi kasle$</a>.
     </p>
@@ -330,54 +331,6 @@
     <script src="js/bootstrap.min.js"></script>
     <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
     <script src="js/ie10-viewport-bug-workaround.js"></script>
-    <!-- For phone -->
-    <script type="text/javascript">
-    <!--
-    if (screen.width <= 699) {
-    document.getElementById("navbarCV").innerHTML="";
-    var x;
-    x = document.getElementsByTagName("H4");
-    var i;
-      for (i = 0; i < x.length; i++) {
-       x[i].style="font-size:1em;font-weight:bold;";
-      }
-    x = document.getElementsByClassName("btn btn-pikasle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-blog");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("btn btn-manuscript");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("year");
-    for (i = 0; i < x.length; i++) {
-     if (!(x[i].innerHTML === "")){
-     x[i].style="width:6em;";}
-     else{
-       x[i].style="width:0%;";
-     }
-    }
-    x = document.getElementsByClassName("paper");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    x = document.getElementsByClassName("pretalktitle");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:0%;";
-    }
-    x = document.getElementsByClassName("collaborator");
-    for (i = 0; i < x.length; i++) {
-     x[i].style="width:100%;";
-    }
-    document.getElementById("finalsentence").innerHTML="";
-    document.getElementById("populartitle").innerHTML="Popular Mathematics";
-    }
-    //-->
-    </script>
     <!-- For math expression-->
     <script type="text/x-mathjax-config">
       MathJax.Hub.Config({

@@ -1,0 +1,130 @@
+/*
+ * tonellicueto.xyz — load last, after Bootstrap and the page's own styles.
+ * Existing typography, colours, backgrounds, grids and navigation stay in place.
+ * Only the declarations that compete with the phone rules move here from HTML.
+ */
+
+/* Default display. Keep the text and links themselves in the HTML. */
+.narrow-only { display: none; }
+
+.page-home .jumbotron { margin-bottom: 0; }
+.page-home .home-portrait { text-align: center; }
+.page-home .home-links { padding-top: 2vw; font-size: 2vw; }
+.page-home .home-links-first { padding-top: 3vw; }
+
+.page-about #portrait {
+  float: right;
+  margin: 1.5em 0 1.5em 1.2em;
+}
+.page-contact .contact-column { padding-top: 1em; }
+
+.page-thesis h1 { text-align: center; }
+.page-thesis .btn.btn-phdtulink { width: 70%; }
+.page-thesis #botonfotosB { width: 40%; font-size: 1.5em; }
+
+.page-cv h4.session-name { font-size: 1.2em; }
+.page-cv .talktitle.talk-note {
+  font-variant: normal;
+  font-style: italic;
+  font-size: small;
+}
+.page-research .btn.preprints-link { font-size: 0.6em; }
+.outreach-list .btn.magazine-details { width: 22em; }
+
+.page-course table.phone { display: none; }
+.page-course .course-date { font-variant: small-caps; }
+.page-course .spring-break { text-align: center; }
+.btn.resource-link { width: 70%; }
+.btn.course-link { width: 30%; }
+.btn.club-problems { width: 40%; }
+
+/* The former screen.width <= 699 branch, now based on the viewport. */
+@media screen and (max-width: 699px) {
+  /* Keep the primary navbar. Only the section bar and extra footer text go. */
+  #navbarCV, #finalsentence, .wide-only { display: none; }
+  span.narrow-only { display: inline; }
+  h3.narrow-only, p.narrow-only { display: block; }
+
+  /* Home and thesis share the three heading sizes. */
+  .page-home h1, .page-thesis h1, .page-theatre h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+  }
+  .page-home h2, .page-thesis h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+  }
+  .page-home h3, .page-thesis h3, .page-course h3, .publication-list h4,
+  .page-cv h4.session-name {
+    font-size: 1em;
+    font-weight: bold;
+  }
+  .page-home .jumbotron { margin-bottom: 0.4em; }
+  .page-home .home-portrait { text-align: inherit; margin-bottom: 0.5em; }
+  .page-home .home-links { padding-top: 5vw; font-size: 1em; }
+
+  /* The old scripts replaced the entire style, including float and margins. */
+  .page-about #portrait { width: 100%; float: none; margin: 1em 0; }
+  .page-about .btn.btn-MGP { width: 100%; }
+  .page-contact .contact-column { padding-top: 0; }
+
+  .page-thesis h1 { text-align: inherit; }
+  .page-thesis .btn.btn-phdtulink { width: 100%; }
+  .page-thesis pre { font-size: 0.5em; }
+  .page-thesis #botonfotosB { width: 100%; font-size: 1em; }
+
+  /* Publications, CV and the course archives. Empty cells stay in the flow. */
+  .publication-list .year, .page-course .year, .page-club .year { width: 6em; }
+  .publication-list .year:empty, .page-course .year:empty, .page-club .year:empty,
+  .publication-list .pretalktitle, .page-course .pretalktitle, .page-club .pretalktitle,
+  .page-cv .property:empty { width: 0%; }
+
+  .publication-list .paper, .page-course .paper, .page-club .paper,
+  .publication-list .collaborator, .page-course .collaborator, .page-club .collaborator,
+  .page-cv .title, .page-cv .value, .page-cv .talktitle { width: 100%; }
+  .page-cv .property:not(:empty) { width: 100%; text-align: left; font-style: italic; }
+  .page-cv .talktitle.talk-note { font-variant: small-caps; font-size: large; }
+  .page-research .btn.preprints-link { font-size: medium; }
+
+  /* Match the original button lists, including the EN/ES differences. */
+  .research-list .btn.btn-arxiv,
+  .research-list .btn.btn-hal,
+  .research-list .btn.btn-phd,
+  .outreach-list .btn.btn-pikasle,
+  .outreach-list .btn.btn-blog,
+  .page-non-research .btn.btn-manuscript,
+  html[lang="en"] .page-multimedia .btn.btn-secondary { width: 100%; }
+
+  /* One arXiv feed in both languages. The author-page link is outside the feed. */
+  .page-arxiv #arxivfeed .list-title { display: flex; flex-direction: column; }
+  .page-arxiv #arxivfeed .list-title > .btn-arxiv {
+    order: -1;
+    float: none;
+    width: 100%;
+  }
+  html[lang="en"] .page-arxiv .btn.btn-arxiv { width: 100%; }
+  html[lang="es"] .page-arxiv .btn.btn-arxiv { width: 10em; }
+
+  /* Same 16 items, one frame. Its wide dimensions are the HTML attributes. */
+  .page-redbubble .portfolio-embed { width: 266px; height: 3637px; }
+
+  /* Archived courses and club. The unused template follows the research list. */
+  .page-course table.infocomputer { display: none; }
+  .page-course table.phone { display: table; }
+  .page-course h2 { font-size: 1.4em; font-weight: bold; }
+  .page-course .course-date { font-variant: inherit; }
+  .page-course .spring-break { text-align: inherit; }
+  .page-course .btn.btn-book,
+  .page-course .btn.btn-extrabook,
+  .page-course .btn.btn-booktop,
+  .page-course .btn.btn-secondary,
+  .page-course .btn.btn-wiki,
+  .page-club .btn.btn-secondary,
+  .page-club .btn.btn-wiki { width: 100%; }
+  .page-club h2 { font-size: 1.5em; font-weight: bold; }
+  .page-club h3 { font-size: 1.2em; font-weight: bold; text-align: center; }
+
+  .page-theatre h2 { font-size: 1.3em; font-weight: bold; }
+  .page-theatre h3 { font-size: 1.5em; font-weight: bold; }
+  .page-theatre .btn.btn-secondary { width: 100%; font-size: 2em; }
+}
