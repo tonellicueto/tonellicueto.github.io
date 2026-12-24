@@ -38,6 +38,26 @@
 .btn.course-link { width: 30%; }
 .btn.club-problems { width: 40%; }
 
+/* Keep the CV links on one line. Allow scrolling for unusually large fonts. */
+#navbarCV { white-space: nowrap; overflow-x: auto; }
+#navbarCV abbr { display: none; text-decoration: none; border: 0; cursor: inherit; }
+
+@media screen and (max-width: 94em) {
+  #navbarCV .nav-item { flex-grow: 1; text-align: center; }
+  #navbarCV .nav-link { padding-inline: 0.25em; }
+}
+@media screen and (max-width: 74em) {
+  #navbarCV .cv-compact span { display: none; }
+  #navbarCV .cv-compact abbr { display: inline; }
+}
+@media screen and (max-width: 62em) {
+  #navbarCV .cv-small span { display: none; }
+  #navbarCV .cv-small abbr { display: inline; }
+}
+@media screen and (max-width: 50em) {
+  #navbarCV .nav-link { font-size: 0.875em; line-height: 1.5rem; padding-block: 0.5rem; }
+}
+
 /* The former screen.width <= 699 branch, now based on the viewport. */
 @media screen and (max-width: 699px) {
   /* Keep the primary navbar. Only the section bar and extra footer text go. */

@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://tonellicueto.xyz/sitemap.xml
+Sitemap: https://tonellicueto.xyz/sitemap_image.xml
+Sitemap: https://tonellicueto.xyz/sitemap_languages.xml

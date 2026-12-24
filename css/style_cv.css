@@ -115,6 +115,45 @@
 }
 
 
+.cv .media-heading {
+    display: flex;
+    align-items: baseline;
+    column-gap: 0.6em;
+    flex-wrap: wrap;
+    padding-left: 1em;
+}
+
+/* Keep the outlet and topic together on wide screens. Wrap before the topic first. */
+.cv .media-caption {
+    flex: 1 1 min-content;
+    min-width: 0;
+}
+.cv .media-caption span {
+    display: inline-block;
+    width: max-content;
+    max-width: 100%;
+    vertical-align: top;
+    text-wrap: balance;
+}
+
+.cv .media-links {
+    flex: none;
+    margin-left: auto;
+    font-size: medium;
+    text-transform: uppercase;
+}
+
+.cv .media-links a {
+    font-style: italic;
+    font-variant: normal;
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 767px) {
+    .cv .media-heading { padding-left: 0; }
+    .cv .media-caption { flex-basis: max-content; }
+}
+
 h4 a:active, h4 a:hover{
     color: #ee2523;
     font-style:italic;

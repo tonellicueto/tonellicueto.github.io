@@ -8,10 +8,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/arXiv.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/arXiv_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/arXiv.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/arXiv.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -24,10 +32,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/redbubble.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/redbubble_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/redbubble.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/redbubble.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -36,6 +52,10 @@
 
   <url>
    <loc>https://tonellicueto.xyz/contact.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/contact.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -48,10 +68,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/contact.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/contact_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/aboutme.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/aboutme.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -64,10 +92,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/aboutme.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/aboutme_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/doctoralthesis.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/doctoralthesis.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -80,10 +116,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/doctoralthesis.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/doctoralthesis_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/cv.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/cv.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -96,10 +140,42 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/cv.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/cv_es.html"/>
   </url>
 
   <url>
-   <loc>https://tonellicueto.xyz/index.html</loc>
+   <loc>https://tonellicueto.xyz/pdf/Long_CV_tonellicueto.pdf</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/pdf/Long_CV_tonellicueto.pdf"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/pdf/Long_CV_tonellicueto_es.pdf"/>
+  </url>
+
+  <url>
+   <loc>https://tonellicueto.xyz/pdf/Long_CV_tonellicueto_es.pdf</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/pdf/Long_CV_tonellicueto.pdf"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/pdf/Long_CV_tonellicueto_es.pdf"/>
+  </url>
+
+  <url>
+   <loc>https://tonellicueto.xyz/</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -111,11 +187,19 @@
    <xhtml:link
               rel="alternate"
               hreflang="en"
-              href="https://tonellicueto.xyz/index.html"/>
+              href="https://tonellicueto.xyz/"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/index_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/multimedia.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/multimedia.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -128,10 +212,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/multimedia.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/multimedia_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/non-research.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/non-research.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -144,10 +236,18 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/non-research.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/non-research_es.html"/>
   </url>
 
   <url>
    <loc>https://tonellicueto.xyz/research.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/research.html"/>
    <xhtml:link
               rel="alternate"
               hreflang="es"
@@ -160,6 +260,10 @@
               rel="alternate"
               hreflang="en"
               href="https://tonellicueto.xyz/research.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/research_es.html"/>
   </url>
 
 </urlset>
