@@ -39,7 +39,7 @@
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <a class="navbar-brand" href="index.html"><img src="imgs/logo.png" alt="weblogo"/></a>
+      <a class="navbar-brand" href="index_es.html"><img src="imgs/logo.png" alt="weblogo"/></a>
 
       <div class="collapse navbar-collapse " id="navbarsExampleDefault">
         <ul class="navbar-nav mr-auto">
@@ -87,13 +87,14 @@
     </nav>
    <nav id="navbarCV" class="navbar-toggleable-md navbar-inverse navbar-custom2">
         <ul class="nav nav-pills">
-	         <li class="nav-item"><a class="nav-link active" href="#" style="background-color: #ee2523!important;color: white!important;"><i class="fas fa-square-root-alt"></i></a></li>
-	         <li class="nav-item"><a class="nav-link" href="#areas">&aacute;reas de inter&eacute;s</a></li>
+	         <li class="nav-item"><a class="nav-link active" href="#" aria-label="Inicio de Investigaci&oacute;n" style="background-color: #ee2523!important;color: white!important;"><i class="fas fa-square-root-alt"></i></a></li>
+	         <li class="nav-item"><a class="nav-link" href="#areas">&Aacute;reas de inter&eacute;s</a></li>
            <!--<li class="nav-item"><a class="nav-link" href="#topics">Topics of interest</a></li>-->
            <!--<li class="nav-item"><a class="nav-link" href="#papers">Art&iacute;culos cient&iacute;ficos y preprints</a></li>-->
+           <li class="nav-item"><a class="nav-link" href="#inprogress">Trabajos en curso</a></li>
            <li class="nav-item"><a class="nav-link" href="#preprints">Preprints</a></li>
-           <li class="nav-item"><a class="nav-link" href="#journalpapers">Art&iacute;culos cient&iacute;ficos de revista</a></li>
-           <li class="nav-item"><a class="nav-link" href="#conferencepapers">Art&iacute;culos cient&iacute;ficos de conferencia</a></li>
+           <li class="nav-item"><a class="nav-link cv-small" href="#journalpapers" aria-label="Art&iacute;culos en revista"><span>Art&iacute;culos en revista</span><abbr title="Art&iacute;culos en revista">En revista</abbr></a></li>
+           <li class="nav-item"><a class="nav-link cv-small" href="#conferencepapers" aria-label="Art&iacute;culos en congreso"><span>Art&iacute;culos en congreso</span><abbr title="Art&iacute;culos en congreso">En congreso</abbr></a></li>
            <li class="nav-item"><a class="nav-link" href="#other">Otras publicaciones</a></li>
         </ul>
     </nav>
@@ -114,7 +115,7 @@
 <div class="container">
 <hr>
 <div id="areas">
-  <h2 class="display-4">&aacute;reas de inter&eacute;s</h2>
+  <h2 class="display-4">&Aacute;reas de inter&eacute;s</h2>
   <p>
     Aunque tengo intereses en otras &aacute;reas de las matem&aacute;ticas, mis principales &aacute;reas de interes son los algoritmos num&eacute;ricos y la complejidad basada en condici&oacute;n, la geometr&iacute;a algebraica aleatoria y la geoemtr&iacute;a aleatoria.
   </p>
@@ -156,8 +157,28 @@
   </p>
 </div>
 <hr>
+<div id="inprogress">
+  <h2 class="display-4"><span class="wide-only">Trabajos en curso</span><span class="narrow-only">En curso</span></h2>
+
+  <br/><div class="cv">
+   <div class="year"></div><div class="paper"><h4>&emsp;A numerical algorithm for zero counting. IV: An adaptive speedup</h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. En curso. Presentado en <a href="cv_es.html#MEGA2021">MEGA 2021</a>.</div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"></div><div class="paper"><h4>&emsp;Condition-based Low-Degree Approximation of Real Polynomial Systems. II.W: The Positive Dimensional Case in the Elliptic Regime</h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. En curso. Presentado en <a href="cv_es.html#MEGA2026">MEGA 2026</a>.</div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"></div><div class="paper"><h4>&emsp;Condition-based Low-Degree Approximation of Real Polynomial Systems. I: The Zero-Dimensional Case</h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto y <a href="https://who.paris.inria.fr/Elias.Tsigaridas/">E. Tsigaridas</a>. En curso. Presentado en <a href="cv_es.html#MEGA2024">MEGA 2024</a>.</div>
+  </div>
+
+</div>
+<hr>
 <div id="preprints">
-  <h2 class="display-4">Preprints <a class="btn btn-arxiv preprints-link" href="arXiv.html" role="button"><i class="ai ai-arxiv-square"></i> Preprints en arXiv</a></h2>
+  <h2 class="display-4">Preprints <a class="btn btn-arxiv preprints-link" href="arXiv_es.html" role="button"><i class="ai ai-arxiv-square"></i> Preprints en arXiv</a></h2>
   <!--<p style="margin:0;">Los siguientes son mi art&iacute;culos cient&iacute;ficos y preprints en los &uacute;ltimos a&ntilde;os. Para una lista completa, consultar <a href="cv.html#publications">la lista de mi CV</a> o <a href="arXiv.html">mi lista de preprints de arXiv</a>.</p>-->
 
   <!--<br/><div class="cv">
@@ -170,71 +191,73 @@
    <div class="pretalktitle"></div><div class="collaborator">(Junto a <a href="https://tolischal.github.io/">Apostolos Chalkis</a> and <a href="https://webusers.imj-prg.fr/~christina.katsamaki/">Christina Katsamaki</a>)</div>
  </div>-->
 
- <br/><div class="cv">
-  <div class="year"><h4>2024</h4></div><div class="paper"><h4>&emsp;Learning equivariant tensor functions<br/>&emsp;with applications to sparse vector recovery<a class="btn btn-arxiv" href="https://arxiv.org/abs/2406.01552" role="button">arXiv:2406.01552</a></h4></div>
-  <div class="pretalktitle"></div><div class="collaborator">(Junto a <a href="https://www.cis.jhu.edu/~wgregor4/">Wilson G. Gregory</a>, <a href="https://nicholasmarshall.info/">Nicholas F. Marshall</a>, <a href="https://stac.edu/directory/lee-andrew/">Andrew S. Lee</a> y <a href="https://www.ams.jhu.edu/villar/">Soledad Villar</a>)</div>
- </div>
-
- <br/><div class="cv">
-  <div class="year"></div><div class="paper"><h4>&emsp;Some Lower Bounds on the Reach of an Algebraic Variety<a class="btn btn-arxiv" href="https://arxiv.org/abs/2402.15649" role="button">arXiv:2402.15649</a></h4></div>
-  <div class="pretalktitle"></div><div class="collaborator">(Junto a Chris La Valle)</div>
- </div>
-
   <br/><div class="cv">
-   <div class="year"><h4>2023</h4></div><div class="paper"><h4>&emsp;On the Number of Real Zeros of Random Sparse Polynomial Systems<a class="btn btn-arxiv" href="https://arxiv.org/abs/2306.06784" role="button">arXiv:2306.06784</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">(Junto a <a href="https://alpergur.xyz/">Alperen A. Erg&uuml;r</a> y <a href="https://matetelek.wordpress.com/">M&aacute;t&eacute; L. Telek</a>)</div>
+   <div class="year"><h4>2025</h4></div><div class="paper"><h4>&emsp;Beyond Worst-Case Analysis for Symbolic Computation: Root Isolation Algorithms<a class="btn btn-arxiv" href="https://arxiv.org/abs/2506.04436" role="button">arXiv:2506.04436</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">(Junto a <a href="https://alpergur.xyz/">Alperen A. Erg&uuml;r</a> y <a href="https://who.paris.inria.fr/Elias.Tsigaridas/">Elias Tsigaridas</a>)</div>
+   <div class="pretalktitle"></div><div class="collaborator">Versi&oacute;n de revista de <em>Beyond Worst-Case Analysis for Root Isolation Algorithms</em> (ISSAC 2022).</div>
   </div>
 
   <br/><div class="cv">
-   <div class="year"></div><div class="paper"><h4>&emsp;A $p$-adic Descartes solver: the Strassman solver<a class="btn btn-arxiv" href="https://arxiv.org/abs/2203.07016" role="button">arXiv:2203.07016</a></h4></div>
+   <div class="year"><h4>2024</h4></div><div class="paper"><h4>&emsp;Almost Orthogonal Arrays: Search Three Ways<a class="btn btn-arxiv" href="https://arxiv.org/abs/2406.19516" role="button">arXiv:2406.19516</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">(Junto a <a href="https://www.ehu.eus/bilatu/buscar/seekuser.php?lang=es&amp;u=bXRwbWFmZWw=">Luis Mart&iacute;nez</a>, <a href="https://sites.google.com/view/maria-merino-maestre/">Mar&iacute;a Merino</a> y Juan Manuel Montoya)</div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"><h4>2022</h4></div><div class="paper"><h4>&emsp;A $p$-adic Descartes solver: the Strassman solver<a class="btn btn-arxiv" href="https://arxiv.org/abs/2203.07016" role="button">arXiv:2203.07016</a></h4></div>
    <div class="pretalktitle"></div>
   </div>
 
 </div>
 <hr>
 <div id="journalpapers">
-  <h2 class="display-4">Art&iacute;culos cient&iacute;ficos de revista</h2>
+  <h2 class="display-4"><span class="wide-only">Art&iacute;culos en revista</span><span class="narrow-only">En revista</span></h2>
 
   <br/><div class="cv">
-   <div class="year"><h4>2024</h4></div><div class="paper"><h4>&emsp;Probabilistic bounds on best rank-one approximation ratio<a class="btn btn-arxiv" href="https://arxiv.org/abs/2201.02191" role="button">arXiv:2201.02191</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">Kh. Kozhasov and J. Tonelli-Cueto. Probabilistic bounds on best rank-one approximation ratio (Ingl&eacute;s) [Cotas probabilísticas sobre la mejor aproximación de rango uno], <i>Linear and Multilinear Algebra</i>, 2024. On-line. <span><a href="https://doi.org/10.1080/03081087.2024.2304146">DOI 10.1080/03081087.2024.2304146</a></span></div>
+   <div class="year"><h4>2026</h4></div><div class="paper"><h4>&emsp;On the Number of Real Zeros of Random Sparse Polynomial Systems<a class="btn btn-arxiv" href="https://arxiv.org/abs/2306.06784" role="button">arXiv:2306.06784</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator"><a href="https://alpergur.xyz/">A.A. Erg&uuml;r</a>, <a href="https://matetelek.wordpress.com/">M.L. Telek</a> y J. Tonelli-Cueto. On the Number of Real Zeros of Random Sparse Polynomial Systems (Ingl&eacute;s) [Sobre el número de ceros reales de sistemas aleatorios de polinomios dispersos], <i>SIAM Journal on Applied Algebra and Geometry</i>, 10(4):736–766, 2026. <span><a href="https://doi.org/10.1137/25M1734191">DOI 10.1137/25M1734191</a></span></div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"><h4>2024</h4></div><div class="paper"><h4>&emsp;Probabilistic bounds on best rank-1 approximation ratio<a class="btn btn-arxiv" href="https://arxiv.org/abs/2201.02191" role="button">arXiv:2201.02191</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">Kh. Kozhasov y J. Tonelli-Cueto. Probabilistic bounds on best rank-1 approximation ratio (Ingl&eacute;s) [Cotas probabilísticas sobre el cociente de mejor aproximación de rango uno], <i>Linear and Multilinear Algebra</i>, 72(17):3000–3028, 2024. <span><a href="https://doi.org/10.1080/03081087.2024.2304146">DOI 10.1080/03081087.2024.2304146</a></span></div>
   </div>
 
   <br/><div class="cv">
   <div class="year"><h4>2023</h4></div><div class="paper"><h4>&emsp;Generalized Perron Roots and Solvability of the Absolute Value Equation<a class="btn btn-arxiv" href="https://arxiv.org/abs/1912.08157" role="button">arXiv:1912.08157</a></h4></div>
-  <div class="pretalktitle"></div><div class="collaborator">M. Radons and J. Tonelli-Cueto. Generalized Perron Roots and Solvability of the Absolute Value Equation (Ingl&eacute;s) [Raíces de Perron Generalizadas y la Resolubilidad de la Ecuación del Valor Absoluto], <i>SIAM Journal on Matrix Analysis and Applications</i>, 44(4):1645-1666, 2023. <span><a href="https://doi.org/10.1137/22M1517184">DOI 10.1137/22M1517184</a></span></div>
+  <div class="pretalktitle"></div><div class="collaborator">M. Radons y J. Tonelli-Cueto. Generalized Perron Roots and Solvability of the Absolute Value Equation (Ingl&eacute;s) [Raíces generalizadas de Perron y la resolubilidad de la ecuación del valor absoluto], <i>SIAM Journal on Matrix Analysis and Applications</i>, 44(4):1645-1666, 2023. <span><a href="https://doi.org/10.1137/22M1517184">DOI 10.1137/22M1517184</a></span></div>
+  <div class="pretalktitle"></div><div class="collaborator">Versi&oacute;n de revista de <em>Generalized Perron roots and solvability of the absolute value equation</em> (Discrete Mathematics Days <a href="#RadonsTonelliCueto2022">2022</a>).</div>
  </div>
 
 	<br/><div class="cv">
 	<div class="year"></div><div class="paper"><h4>&emsp;Condition Numbers for the Cube.<br/>&emsp;I: Univariate Polynomials and Hypersurfaces<a class="btn btn-arxiv" href="https://arxiv.org/abs/2006.04423" role="button">arXiv:2006.04423</a></h4></div>
-	 <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto and E. Tsigaridas. Condition Numbers for the Cube. I: Univariate Polynomials and Hypersurfaces (Ingl&eacute;s) [N&uacute;meros de Condici&oacute;n para el Cubo. I: Polinomios Univariados e Hipersuperficies], <i>Journal of Symbolic Computation</i>, 115:142-173, 2023. First on-line: August 2022. <span><a href="https://doi.org/10.1016/j.jsc.2022.08.013">DOI 10.1016/j.jsc.2022.08.013</a></span></div>
-	 <div class="pretalktitle"></div><div class="collaborator">Journal version of <em>Condition Numbers for the Cube. I: Univariate Polynomials and Hypersurfaces</em> in the Special Issue of ISSAC'20.</div>
+	 <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto y E. Tsigaridas. Condition Numbers for the Cube. I: Univariate Polynomials and Hypersurfaces (Ingl&eacute;s) [N&uacute;meros de Condici&oacute;n para el Cubo. I: Polinomios Univariados e Hipersuperficies], <i>Journal of Symbolic Computation</i>, 115:142-173, 2023. Primera publicaci&oacute;n on-line: agosto de 2022. <span><a href="https://doi.org/10.1016/j.jsc.2022.08.013">DOI 10.1016/j.jsc.2022.08.013</a></span></div>
+	 <div class="pretalktitle"></div><div class="collaborator">Versión en revista de <em>Condition Numbers for the Cube. I: Univariate Polynomials and Hypersurfaces</em> en el n&uacute;mero especial de ISSAC'20.</div>
 	</div>
 
 	<br/><div class="cv">
 	 <div class="year"><h4>2022</h4></div><div class="paper"><h4>&emsp;Functional norms, condition numbers<br/>&emsp;and numerical algorithms in algebraic geometry <a class="btn btn-arxiv" href="https://arxiv.org/abs/2102.11727" role="button">arXiv:2102.11727</a> <a class="btn btn-open-access" href="https://doi.org/10.1017/fms.2022.89" role="button"><i class="ai ai-open-access"></i> OA paper</a></h4></div>
-	 <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r and J. Tonelli-Cueto. Functional norms, condition numbers and numerical algorithms in algebraic geometry (Ingl&eacute;s) [Normas funcionales, n&uacute;meros de condici&oacute;n y algoritmos num&eacute;ricos], <i>Forum of Mathematics, Sigma</i>, 10:e103, 2022. <span><a href="https://doi.org/10.1017/fms.2022.89">DOI 10.1017/fms.2022.89</a></span></div>
+	 <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r y J. Tonelli-Cueto. Functional norms, condition numbers and numerical algorithms in algebraic geometry (Ingl&eacute;s) [Normas funcionales, n&uacute;meros de condici&oacute;n y algoritmos num&eacute;ricos en geometr&iacute;a algebraica], <i>Forum of Mathematics, Sigma</i>, 10(e103):1–49, 2022. <span><a href="https://doi.org/10.1017/fms.2022.89">DOI 10.1017/fms.2022.89</a></span></div>
 	</div>
 
 	<br/><div class="cv">
 	<div class="year"></div><div class="paper"><h4>&emsp;A Geometric Summation of the Geometric Series<a class="btn btn-hal" href="https://hal.inria.fr/hal-03779492" role="button">hal-03779492</a></h4></div>
-	 <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. A Geometric Summation of the Geometric Series (Ingl&eacute;s) [Una Suma Geom&eacute;trica de la Serie Geom&eacute;trica], <i>The American Mathematical Monthly</i>, 129(10):974, 2022. <span><a href="https://doi.org/10.1080/00029890.2022.2115825">DOI 10.1080/00029890.2022.2115825</a></span> <span><a style="color:#FF69B4;" href="../papers/A_Geometric_Summation_of_the_Geometric_Series_AM.pdf">[AM for downloading]</a></span></div>
+	 <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. A Geometric Summation of the Geometric Series (Ingl&eacute;s) [Una Suma Geom&eacute;trica de la Serie Geom&eacute;trica], <i>The American Mathematical Monthly</i>, 129(10):974, 2022. <span><a href="https://doi.org/10.1080/00029890.2022.2115825">DOI 10.1080/00029890.2022.2115825</a></span> <span><a style="color:#FF69B4;" href="../papers/A_Geometric_Summation_of_the_Geometric_Series_AM.pdf">[Descargar el manuscrito aceptado]</a></span></div>
 	</div>
 
   <br/><div class="cv">
   <div class="year"></div><div class="paper"><h4>&emsp;On the Complexity of the Plantinga-Vegter Algorithm<a class="btn btn-arxiv" href="https://arxiv.org/abs/2004.06879" role="button">arXiv:2004.06879</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r and J. Tonelli-Cueto. On the Complexity of the Plantinga-Vegter Algorithm (Ingl&eacute;s) [Sobre la Complejidad del Algoritmo Plantinga-Vegter], <i>Discrete & Computational Geometry</i>, 68(3):664–708, 2022. <!--First on-line: January 2021.--> <span><a href="https://doi.org/10.1007/s00454-022-00403-x">DOI 10.1007/s00454-022-00403-x</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cUAbS">[SharedIt LINK]</a></span></div>
+   <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r y J. Tonelli-Cueto. On the Complexity of the Plantinga-Vegter Algorithm (Ingl&eacute;s) [Sobre la Complejidad del Algoritmo Plantinga-Vegter], <i>Discrete & Computational Geometry</i>, 68(3):664–708, 2022. <!--First on-line: January 2021.--> <span><a href="https://doi.org/10.1007/s00454-022-00403-x">DOI 10.1007/s00454-022-00403-x</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cUAbS">[SharedIt LINK]</a></span></div>
    <div class="pretalktitle"></div><div class="collaborator">Versi&oacute;n de revista de <em>Plantinga-Vegter algorithm takes average polynomial time</em>. </div>
   </div>
 
   <br/><div class="cv">
   <div class="year"><h4>2021</h4></div><div class="paper"><h4>&emsp;Computing the Homology of Semialgebraic Sets. II: General Formulas<a class="btn btn-arxiv" href="https://arxiv.org/abs/1903.10710" role="button">arXiv:1903.10710</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">P. B&uuml;rgisser, F. Cucker y J. Tonelli-Cueto. Computing the Homology of Semialgebraic Sets. II: General Formulas (Ingl&eacute;s) [Computando la Homolog&iacute;a de los Conjuntos Semialgebraicos. II: F&oacute;rmulas Generales], <i>Foundations of Computational Mathematics</i>, 21(5):1279–1316, 2021. First on-line: January 2021. <span><a href="https://doi.org/10.1007/s10208-020-09483-8">DOI 10.1007/s10208-020-09483-8</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cc3Eq">[SharedIt LINK]</a></span></div>
+   <div class="pretalktitle"></div><div class="collaborator">P. B&uuml;rgisser, F. Cucker y J. Tonelli-Cueto. Computing the Homology of Semialgebraic Sets. II: General Formulas (Ingl&eacute;s) [Computando la Homolog&iacute;a de los Conjuntos Semialgebraicos. II: F&oacute;rmulas Generales], <i>Foundations of Computational Mathematics</i>, 21(5):1279–1316, 2021. Primera publicación on-line: enero de 2021. <span><a href="https://doi.org/10.1007/s10208-020-09483-8">DOI 10.1007/s10208-020-09483-8</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cc3Eq">[SharedIt LINK]</a></span></div>
   </div>
 
   <br/><div class="cv">
   <div class="year"><h4>2020</h4></div><div class="paper"><h4>&emsp;Computing the Homology of Semialgebraic Sets. I: Lax Formulas<a class="btn btn-arxiv" href="https://arxiv.org/abs/1807.06435"  role="button">arXiv:1807.06435</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">P. B&uuml;rgisser, F. Cucker y J. Tonelli-Cueto. Computing the Homology of Semialgebraic Sets. I: Lax Formulas (Ingl&eacute;s) [Computando la Homolog&iacute;a de los Conjuntos Semialgebraicos. I: F&oacute;rmulas Laxas], <i>Foundations of Computational Mathematics</i>, 20(1):71-119, 2020. First on-line: May 2019. <span><a href="https://doi.org/10.1007/s10208-019-09418-y">DOI 10.1007/s10208-019-09418-y</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cc68T">[SharedIt LINK]</a></span></div>
+   <div class="pretalktitle"></div><div class="collaborator">P. B&uuml;rgisser, F. Cucker y J. Tonelli-Cueto. Computing the Homology of Semialgebraic Sets. I: Lax Formulas (Ingl&eacute;s) [Computando la Homolog&iacute;a de los Conjuntos Semialgebraicos. I: F&oacute;rmulas Laxas], <i>Foundations of Computational Mathematics</i>, 20(1):71-118, 2020. Primera publicaci&oacute;n on-line: mayo de 2019. <span><a href="https://doi.org/10.1007/s10208-019-09418-y">DOI 10.1007/s10208-019-09418-y</a></span> <span><a style="color:#FF69B4;" href="https://rdcu.be/cc68T">[SharedIt LINK]</a></span></div>
   </div>
 
   <br/><div class="cv">
@@ -246,27 +269,42 @@
 </div>
 <hr>
 <div id="conferencepapers">
-  <h2 class="display-4">Art&iacute;culos cient&iacute;ficos de conferencia</h2>
+  <h2 class="display-4"><span class="wide-only">Art&iacute;culos en congreso</span><span class="narrow-only">En congreso</span></h2>
 
   <br/><div class="cv">
-   <div class="year"><h4>2022</h4></div><div class="paper"><h4>&emsp;Beyond Worst-Case Analysis for Root Isolation Algorithms<a class="btn btn-arxiv" href="https://arxiv.org/abs/2202.06428v3" role="button">arXiv:2202.06428v3</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">A.A. Erg&uuml;r, J. Tonelli-Cueto y E. Tsigaridas. Beyond Worst-Case Analysis for Root Isolation Algorithms (Ingl&eacute;s) [M&aacute;s all&aacute; del An&aacute;lisis del Peor Caso en Algoritmos de Aislamiento de Ra&iacute;ces]. En <i>Proceedings of the 2022 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'22, p&aacute;ginas 139–148. ACM, 2022. <span><a href="https://doi.org/10.1145/3476446.3535475">DOI 10.1145/3476446.3535475</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3476446.3535475?cid=99659444592">[Author-Ized LINK]</a></span></div>
+   <div class="year"><h4>2026</h4></div><div class="paper"><h4>&emsp;Tensor learning with orthogonal, Lorentz, and symplectic symmetries<a class="btn btn-arxiv" href="https://arxiv.org/abs/2406.01552" role="button">arXiv:2406.01552</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator"><a href="https://www.cis.jhu.edu/~wgregor4/">W.G. Gregory</a>, J. Tonelli-Cueto, <a href="https://nicholasmarshall.info/">N.F. Marshall</a>, <a href="https://web.archive.org/web/20251108193440/https://stac.edu/directory/lee-andrew/">A.S. Lee</a> y <a href="https://www.ams.jhu.edu/villar/">S. Villar</a>. Tensor learning with orthogonal, Lorentz, and symplectic symmetries (Ingl&eacute;s) [Aprendizaje de tensores con simetrías ortogonales, de Lorentz y simplécticas]. En <i>The Fourteenth International Conference on Learning Representations</i>, ICLR 2026. <span><a href="https://openreview.net/forum?id=1FCZ4f8dAY">OpenReview</a></span></div>
   </div>
 
   <br/><div class="cv">
-   <div class="year"></div><div class="paper"><h4>&emsp;On the Error of Random Sampling:<br/>Uniformly Distributed Random Points on Parametric Curves<a class="btn btn-arxiv" href="https://arxiv.org/abs/2203.02832v2" role="button">arXiv:2203.02832v2</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">A. Chalkis, Ch. Katsamaki y J. Tonelli-Cueto. On the Error of Random Sampling: Uniformly Distributed Random Points on Parametric Curves (Ingl&eacute;s) [Sobre el Error del Sampleo Aleatorio: Puntos Uniformemente Distribuidos en Curvas Param&eacute;tricas]. En <i>Proceedings of the 2022 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'22, p&aacute;ginas 273–282. ACM, 2022. <span><a href="https://doi.org/10.1145/3476446.3536190">DOI 10.1145/3476446.3536190</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3476446.3536190?cid=99659444592">[Author-Ized LINK]</a></span></div>
+   <div class="year"><h4>2025</h4></div><div class="paper"><h4>&emsp;Is uniform expressivity too restrictive? Towards efficient expressivity of GNNs<a class="btn btn-arxiv" href="https://arxiv.org/abs/2410.01910" role="button">arXiv:2410.01910</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">S. Khalife y J. Tonelli-Cueto. Is uniform expressivity too restrictive? Towards efficient expressivity of GNNs (Ingl&eacute;s) [¿Es demasiado restrictiva la expresividad uniforme? Hacia una expresividad eficiente de las redes neuronales de grafos]. En <i>The Thirteenth International Conference on Learning Representations</i>, ICLR 2025. <span><a href="https://openreview.net/forum?id=lsvGqR6OTf">OpenReview</a></span></div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"><h4>2024</h4></div><div class="paper"><h4>&emsp;Some Lower Bounds on the Reach of an Algebraic Variety<a class="btn btn-arxiv" href="https://arxiv.org/abs/2402.15649" role="button">arXiv:2402.15649</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">C. La Valle y J. Tonelli-Cueto. Some Lower Bounds on the Reach of an Algebraic Variety (Ingl&eacute;s) [Algunas cotas inferiores para el alcance de una variedad algebraica]. En <i>Proceedings of the 2024 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'24, p&aacute;ginas 217–225. ACM, 2024. <span><a href="https://doi.org/10.1145/3666000.3669693">DOI 10.1145/3666000.3669693</a></span></div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"><h4>2022</h4></div><div class="paper"><h4>&emsp;On the Error of Random Sampling:<br/>Uniformly Distributed Random Points on Parametric Curves<a class="btn btn-arxiv" href="https://arxiv.org/abs/2203.02832" role="button">arXiv:2203.02832</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">A. Chalkis, Ch. Katsamaki y J. Tonelli-Cueto. On the Error of Random Sampling: Uniformly Distributed Random Points on Parametric Curves (Ingl&eacute;s) [Sobre el Error del Muestreo aleatorio: Puntos Uniformemente Distribuidos en Curvas Param&eacute;tricas]. En <i>Proceedings of the 2022 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'22, p&aacute;ginas 273–282. ACM, 2022. <span><a href="https://doi.org/10.1145/3476446.3536190">DOI 10.1145/3476446.3536190</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3476446.3536190?cid=99659444592">[Author-Ized LINK]</a></span></div>
+  </div>
+
+  <br/><div class="cv">
+   <div class="year"></div><div class="paper"><h4>&emsp;Beyond Worst-Case Analysis for Root Isolation Algorithms<a class="btn btn-arxiv" href="https://arxiv.org/abs/2202.06428" role="button">arXiv:2202.06428</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">A.A. Erg&uuml;r, J. Tonelli-Cueto y E. Tsigaridas. Beyond Worst-Case Analysis for Root Isolation Algorithms (Ingl&eacute;s) [M&aacute;s all&aacute; del An&aacute;lisis del Peor Caso en Algoritmos de Aislamiento de Ra&iacute;ces]. En <i>Proceedings of the 2022 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'22, p&aacute;ginas 139–148. ACM, 2022. <span><a href="https://doi.org/10.1145/3476446.3535475">DOI 10.1145/3476446.3535475</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3476446.3535475?cid=99659444592">[Author-Ized LINK]</a></span></div>
+  </div>
+
+  <br/><div class="cv" id="RadonsTonelliCueto2022">
+   <div class="year"></div><div class="paper"><h4>&emsp;Generalized Perron roots and solvability of the absolute value equation<a class="btn btn-hal" href="https://hal.inria.fr/hal-03739462" role="button">hal-03739462</a></h4></div>
+   <div class="pretalktitle"></div><div class="collaborator">M. Radons y J. Tonelli-Cueto. Generalized Perron roots and solvability of the absolute value equation (Ingl&eacute;s) [Raíces generalizadas de Perron y la resolubilidad de la ecuación del valor absoluto]. En L.F. Tabera Alonso (ed.), <a href="https://web.archive.org/web/20221101081805/https://dmd2022.unican.es/"><i>Discrete Mathematics Days 2022</i></a>, p&aacute;ginas 237-242. Editorial Universidad de Cantabria, 2022. <span><a href="https://doi.org/10.22429/Euc2022.016">DOI 10.22429/Euc2022.016</a></span></div>
   </div>
 
 	<br/><div class="cv">
 	 <div class="year"></div><div class="paper"><h4>&emsp;Ultrametric Smale's $\alpha$-theory<a class="btn btn-arxiv" href="https://arxiv.org/abs/2206.08392" role="button">arXiv:2206.08392</a></h4></div>
-	 <div class="pretalktitle"></div><div class="collaborator">J.G. Suchen and J. Tonelli-Cueto. Ultrametric Smale's $\alpha$-theory (Ingl&eacute;s) [Teor&iacute;a $\alpha$ de Smale Ultram&eacute;trica], <i>ACM Communications in Computer Algebra</i>, 56(2):56-59, June 2022. <span><a href="https://doi.org/10.1145/3572867.3572875">DOI 10.1145/3572867.3572875</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3572867.3572875?cid=99659444592">[Author-Ized LINK]</a></span></div>
+	 <div class="pretalktitle"></div><div class="collaborator">J.G. Suchen y J. Tonelli-Cueto. Ultrametric Smale's $\alpha$-theory (Ingl&eacute;s) [Teor&iacute;a $\alpha$ de Smale Ultram&eacute;trica], <i>ACM Communications in Computer Algebra</i>, 56(2):56-59, junio de 2022. <span><a href="https://doi.org/10.1145/3572867.3572875">DOI 10.1145/3572867.3572875</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3572867.3572875?cid=99659444592">[Author-Ized LINK]</a></span></div>
 	</div>
-
-  <br/><div class="cv">
-   <div class="year"></div><div class="paper"><h4>&emsp;Generalized Perron roots and solvability of the absolute value equation<a class="btn btn-hal" href="https://hal.inria.fr/hal-03739462" role="button">hal-03739462</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">M. Radons y J. Tonelli-Cueto. Generalized Perron roots and solvability of the absolute value equation (Ingl&eacute;s) [Ra&iacute;ces generalizadas de Perron y la ecuaci&oacute;n del valor absoluto]. En L.F. Tabera Alonso (ed.), <a href="https://dmd2022.unican.es/"><i>Discrete Mathematics Days 2022</i></a>, p&aacute;ginas 237-242. Editorial Universidad de Cantabria, 2022. <span><a href="https://doi.org/10.22429/Euc2022.016">DOI 10.22429/Euc2022.016</a></span></div>
-  </div>
 
   <br/><div class="cv">
   <div class="year"><h4>2020</h4></div><div class="paper"><h4>&emsp;Condition Numbers for the Cube.<br/>&emsp;I: Univariate Polynomials and Hypersurfaces<a class="btn btn-arxiv" href="https://arxiv.org/abs/2006.04423v1" role="button">arXiv:2006.04423v1</a></h4></div>
@@ -276,21 +314,17 @@
 
   <br/><div class="cv">
   <div class="year"><h4>2019</h4></div><div class="paper"><h4>&emsp;Plantinga-Vegter algorithm takes average polynomial time<a class="btn btn-arxiv" href="https://arxiv.org/abs/1901.09234"  role="button">arXiv:1901.09234</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r y J. Tonelli-Cueto. Plantinga-Vegter Algorithm takes Average Polynomial Time (Ingl&eacute;s) [El Algoritmo de Plantinga-Vegter toma Tiempo Promedio Polin&oacute;nimo]. En <i>Proceedings of the 2019 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'19, p&aacute;ginas 114-121. ACM, 2019. <span><a href="https://doi.org/10.1145/3326229.3326252">DOI 10.1145/3326229.3326252</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3326229.3326252?cid=99659444592">[Author-Ized LINK]</a></span></div>
+   <div class="pretalktitle"></div><div class="collaborator">F. Cucker, A.A. Erg&uuml;r y J. Tonelli-Cueto. Plantinga-Vegter Algorithm takes Average Polynomial Time (Ingl&eacute;s) [El Algoritmo de Plantinga-Vegter toma Tiempo Promedio Polin&oacute;mico]. En <i>Proceedings of the 2019 International Symposium on Symbolic and Algebraic Computation</i>, ISSAC'19, p&aacute;ginas 114-121. ACM, 2019. <span><a href="https://doi.org/10.1145/3326229.3326252">DOI 10.1145/3326229.3326252</a></span> <span><a style="color:#FF69B4;" href="https://dl.acm.org/doi/10.1145/3326229.3326252?cid=99659444592">[Author-Ized LINK]</a></span></div>
   </div>
 
 </div>
 <hr>
 <div id="other">
-  <h2 class="display-4">Otras publicaciones</h2>
-
-  <br/><div class="row"><div class="col-md-12">
-  <h3>Tesis</h3>
-  </div></div>
+  <h2 class="display-4"><span class="wide-only">Otras publicaciones</span><span class="narrow-only">Otros escritos</span></h2>
 
   <br/><div class="cv">
   <div class="year"><h4>2019</h4></div><div class="paper"><h4>&emsp;Condition  and  Homology  in  Semialgebraic  Geometry<a class="btn btn-phd" href="doctoralthesis_es.html" role="button">tesis doctoral</a></h4></div>
-   <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. <i>Condition  and  Homology  in  Semialgebraic  Geometry (Ingl&eacute;s) [Condici&oacute;n y Homolog&iacute;a en Geometr&iacute;a Semialgebraica]</i>. Tesis doctoral, Technsiche Universit&auml;t Berlin, Repositorio DepositOnce, diciembre 2019. <span><a href="http://dx.doi.org/10.14279/depositonce-9453">DOI 10.14279/depositonce-9453</a></span></div>
+   <div class="pretalktitle"></div><div class="collaborator">J. Tonelli-Cueto. <i>Condition  and  Homology  in  Semialgebraic  Geometry (Ingl&eacute;s) [Condici&oacute;n y Homolog&iacute;a en Geometr&iacute;a Semialgebraica]</i>. Tesis doctoral, Technische Universit&auml;t Berlin, Repositorio DepositOnce, diciembre 2019. <span><a href="http://dx.doi.org/10.14279/depositonce-9453">DOI 10.14279/depositonce-9453</a></span></div>
   </div>
 
  </div>
