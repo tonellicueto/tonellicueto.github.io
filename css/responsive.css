@@ -42,6 +42,11 @@ footer a:hover, footer a:focus, footer a:active {
   float: right;
   margin: 1.5em 0 1.5em 1.2em;
 }
+/* Keep inline links under the pointer when the text wraps. */
+.page-about .container p a:not(.btn):hover,
+.page-about .container p a:not(.btn):active { font-style: inherit; font-variant: inherit; }
+.page-about .btn.btn-MGP { white-space: normal; text-wrap: balance; }
+.page-about footer p { display: flow-root; }
 .page-contact .contact-column { padding-top: 1em; }
 .page-contact .department-name { display: inline-block; max-width: 100%; }
 .page-contact .ai-orcid + a { display: inline-block; white-space: nowrap; }
@@ -169,6 +174,8 @@ footer a:hover, footer a:focus, footer a:active {
   text-align: left;
 }
 @media screen and (max-width: 767px) {
+  .page-about .btn.btn-MGP { width: 100%; }
+  .page-about .btn-MGP + .btn-MGP { margin-top: 0.5rem; }
   .page-non-research .outreach-item .year,
   .page-non-research .outreach-item .title,
   .page-non-research .outreach-item .btn-pikasle {
@@ -231,7 +238,6 @@ footer a:hover, footer a:focus, footer a:active {
 
   /* The old scripts replaced the entire style, including float and margins. */
   .page-about #portrait { width: 100%; float: none; margin: 1em 0; }
-  .page-about .btn.btn-MGP { width: 100%; }
   .page-contact .contact-column { padding-top: 0; }
 
   .page-thesis h1 { text-align: inherit; }
