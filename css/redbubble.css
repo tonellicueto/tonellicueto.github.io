@@ -1,0 +1,71 @@
+/* RedBubble portfolio. Keep the typography and colours of Multimedia. */
+.page-redbubble .display-4 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-wrap: balance;
+}
+.page-redbubble main { text-align: center; }
+.page-redbubble .portfolio-intro { text-align: justify; }
+.page-redbubble .portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  margin: 2rem 0;
+}
+.portfolio-item {
+  display: block;
+  scroll-margin-top: 5rem;
+  line-height: 1.35;
+}
+.portfolio-item:hover, .portfolio-item:focus {
+  color: inherit;
+  font-style: inherit;
+  font-variant: inherit;
+  text-decoration: none;
+}
+.portfolio-item:focus-visible {
+  outline: 2px solid #ee2523;
+  outline-offset: 5px;
+}
+.portfolio-picture {
+  position: relative;
+  display: block;
+  width: 90%;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto .65rem;
+}
+.portfolio-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.portfolio-item b { display: block; text-wrap: balance; }
+.portfolio-item em {
+  color: #ee2523;
+  font-variant: small-caps;
+}
+.portfolio-item:hover em, .portfolio-item:focus em { text-decoration: underline; }
+.portfolio-picture.mature img { filter: blur(9px); }
+.portfolio-picture.mature span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  background: rgba(255,255,255,.55);
+}
+.page-redbubble .btn {
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.page-redbubble #toggle-portfolio { width: auto; min-width: 40%; }
+@media (max-width: 991px) {
+  .page-redbubble .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 575px) {
+  .page-redbubble .portfolio-grid { grid-template-columns: 1fr; }
+  .portfolio-picture { max-width: 19rem; }
+  .page-redbubble .btn, .page-redbubble #toggle-portfolio { width: 100%; }
+  .page-redbubble .jumbotron { margin-bottom: 1.5rem; }
+}
