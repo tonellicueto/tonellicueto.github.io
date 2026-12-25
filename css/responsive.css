@@ -154,6 +154,11 @@
   .page-thesis pre { font-size: 0.5em; }
   .page-thesis #botonfotosB { width: 100%; font-size: 1em; }
 
+  /* Keep long headings within the phone viewport. */
+  html[lang="es"] .page-research .jumbotron h2:first-child { font-size: min(3.5rem, 13vw); }
+  html[lang="es"] .page-non-research .jumbotron h2:first-child { font-size: min(3.5rem, 10vw); }
+  .page-non-research #misc > h2 { font-size: min(3.5rem, 16vw); }
+
   /* Publications, CV and the course archives. Empty cells stay in the flow. */
   .publication-list .year, .page-course .year, .page-club .year { width: 6em; }
   .publication-list .year:empty, .page-course .year:empty, .page-club .year:empty,
