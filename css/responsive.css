@@ -9,8 +9,24 @@
 
 .page-home .jumbotron { margin-bottom: 0; }
 .page-home .home-portrait { text-align: center; }
-.page-home .home-links { padding-top: 2vw; font-size: 2vw; }
+.page-home .home-links { padding-top: 2vw; font-size: 2vw; row-gap: 0.5rem; }
 .page-home .home-links-first { padding-top: 3vw; }
+.page-home .btn-jovenesrsme2025 { min-width: max-content; padding-inline: 0.25em; }
+.page-home footer p:first-child { display: flow-root; }
+
+/* Keep keyboard focus on the same button, but only the picture responds to clicks. */
+.page-home .portrait-switch {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: auto;
+  pointer-events: none;
+}
+.page-home .portrait-switch img { height: auto; pointer-events: auto; }
+.page-home .portrait-switch:focus:not(:focus-visible) { outline: none; }
+.page-home .portrait-switch:focus-visible { outline: 2px solid white; outline-offset: 2px; }
 
 .page-about #portrait {
   float: right;
