@@ -39,6 +39,45 @@
 .page-multimedia details[open] > #botonfotos { display: none; }
 .page-multimedia #extrapictures img { height: auto; }
 
+/* Keep each phrase together while it fits in the video column. */
+.page-multimedia #videos .row { justify-content: center; }
+.page-multimedia #videos .col-md-6 { padding-top: 1em; }
+.page-multimedia #videos .row p { text-align: center; margin: 0.35em 0 1em; }
+.page-multimedia #videos .phrase {
+  display: inline-block;
+  max-width: 100%;
+  text-wrap: balance;
+}
+.page-multimedia #videos .video-title { font-weight: bold; color: #ee2523; }
+.page-multimedia #videos .row a:hover,
+.page-multimedia #videos .row a:focus {
+  font-variant: inherit;
+  text-decoration: underline;
+}
+.page-multimedia #videos .recording { color: #ee2523; font-style: italic; }
+.page-multimedia #videos .video-part { display: block; margin-top: 0.25em; text-align: center; font-style: italic; }
+.page-multimedia #videos iframe,
+.page-multimedia #videos .video-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+.page-multimedia #videos .video-preview { display: block; position: relative; }
+.page-multimedia #videos .video-preview img { object-fit: cover; }
+.page-multimedia #videos .video-preview::after {
+  content: "";
+  position: absolute;
+  top: 81%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 0.85em solid transparent;
+  border-right: 0;
+  border-left: 1.4em solid white;
+  filter: drop-shadow(0 0 4px #000);
+}
+
 .page-cv h4.session-name { font-size: 1.2em; }
 .page-cv .talktitle.talk-note {
   font-variant: normal;
