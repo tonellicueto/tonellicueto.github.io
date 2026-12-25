@@ -16,6 +16,8 @@
 
 /* Keep keyboard focus on the same button, but only the picture responds to clicks. */
 .page-home .portrait-switch {
+  -webkit-appearance: none;
+  appearance: none;
   display: block;
   width: 100%;
   padding: 0;
