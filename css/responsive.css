@@ -55,6 +55,16 @@
   }
 }
 
+.page-non-research .outreach-item .media-heading { row-gap: 0.25rem; }
+@media screen and (max-width: 767px) {
+  .page-non-research .outreach-item .year,
+  .page-non-research .outreach-item .title,
+  .page-non-research .outreach-item .btn-pikasle {
+    display: block;
+    width: 100%;
+  }
+}
+
 .page-course table.phone { display: none; }
 .page-course .course-date { font-variant: small-caps; }
 .page-course .spring-break { text-align: center; }
