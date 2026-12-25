@@ -31,6 +31,18 @@
 .page-research .btn.preprints-link { font-size: 0.6em; }
 .outreach-list .btn.magazine-details { width: 22em; }
 
+.page-non-research #teaching h3 {
+  margin-bottom: 1rem;
+}
+.page-non-research #teaching h4 {
+  margin-bottom: 0.25rem;
+}
+@media screen and (min-width: 700px) {
+  .page-non-research #teaching h4 {
+    font-size: 1.25rem;
+  }
+}
+
 .page-course table.phone { display: none; }
 .page-course .course-date { font-variant: small-caps; }
 .page-course .spring-break { text-align: center; }
