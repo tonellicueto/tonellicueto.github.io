@@ -7,6 +7,14 @@
 /* Default display. Keep the text and links themselves in the HTML. */
 .narrow-only { display: none; }
 
+footer a:hover, footer a:focus, footer a:active {
+  color: black;
+  background-color: white;
+  text-decoration: underline;
+  font-style: inherit;
+  font-variant: inherit;
+}
+
 .page-home .jumbotron { margin-bottom: 0; }
 .page-home .home-portrait { text-align: center; }
 .page-home .home-links { padding-top: 2vw; font-size: 2vw; row-gap: 0.5rem; }
