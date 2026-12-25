@@ -55,7 +55,34 @@
   }
 }
 
-.page-non-research .outreach-item .media-heading { row-gap: 0.25rem; }
+.page-non-research .outreach-item .media-heading {
+  align-items: flex-end;
+  row-gap: 0.25rem;
+}
+@media screen and (min-width: 768px) {
+  .outreach-item .media-caption > span { width: fit-content; }
+  .outreach-item .media-heading .btn { margin-bottom: 0.175em; }
+}
+.page-non-research .outreach-item .media-heading .btn,
+#toggle-declarations {
+  transition-property: color, background-color, border-color;
+}
+.page-non-research .media-section-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+#toggle-declarations {
+  margin-left: auto;
+  height: auto;
+}
+.page-non-research .media-declaration {
+  margin: 0.5rem 0 0;
+  padding-left: 0.75rem;
+  border-left: 2px solid #0071a9;
+  text-align: left;
+}
 @media screen and (max-width: 767px) {
   .page-non-research .outreach-item .year,
   .page-non-research .outreach-item .title,
