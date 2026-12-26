@@ -56,7 +56,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-thesis .btn.btn-phdtulink { width: 70%; }
 .page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
 .page-thesis pre { white-space: pre-wrap; overflow-wrap: anywhere; }
-.page-thesis footer p { display: flow-root; }
+.page-thesis footer p, .page-arxiv footer p, .page-redbubble footer p,
+.page-course footer p, .page-club footer p { display: flow-root; }
 .page-thesis .container p > a:hover,
 .page-thesis .container p > a:active { font-style: inherit; font-variant: inherit; }
 
@@ -198,12 +199,22 @@ footer a:hover, footer a:focus, footer a:active {
   }
 }
 
+/* Contain the floated link within its title or author block. */
+.page-arxiv .arxiv-content, .page-arxiv #arxivfeed .list-title { display: flow-root; }
+
+/* Keep long references and equations inside the course column. */
+.page-course .container { overflow-wrap: anywhere; }
+.page-course .btn.resource-link { white-space: normal; text-wrap: balance; }
+.page-course .btn.course-link { min-width: 8em; }
+.page-course .MJXc-display { overflow-x: auto; padding-block: 0.25em; margin-block: 0.75em; }
+.page-course .wide-formula { display: inline-block; vertical-align: middle; max-width: 100%; overflow-x: auto; }
+.page-course .grade-table { overflow-x: auto; }
 .page-course table.phone { display: none; }
 .page-course .course-date { font-variant: small-caps; }
 .page-course .spring-break { text-align: center; }
 .btn.resource-link { width: 70%; }
 .btn.course-link { width: 30%; }
-.btn.club-problems { width: 40%; }
+.btn.club-problems { width: auto; min-width: 40%; max-width: 100%; white-space: normal; }
 
 /* Keep the CV links on one line. Allow scrolling for unusually large fonts. */
 #navbarCV { white-space: nowrap; overflow-x: auto; }
@@ -315,6 +326,7 @@ footer a:hover, footer a:focus, footer a:active {
   .page-club h2 { font-size: 1.5em; font-weight: bold; }
   .page-club h3 { font-size: 1.2em; font-weight: bold; text-align: center; }
 
+  .page-theatre h1 { font-size: min(2.5em, 11.6vw); }
   .page-theatre h2 { font-size: 1.3em; font-weight: bold; }
   .page-theatre h3 { font-size: 1.5em; font-weight: bold; }
   .page-theatre .btn.btn-secondary { width: 100%; font-size: 2em; }
