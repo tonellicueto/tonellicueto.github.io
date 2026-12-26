@@ -54,9 +54,20 @@ footer a:hover, footer a:focus, footer a:active {
 
 .page-thesis h1 { text-align: center; }
 .page-thesis .btn.btn-phdtulink { width: 70%; }
-.page-thesis #botonfotosB { width: 40%; font-size: 1.5em; }
+.page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
+.page-thesis pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.page-thesis footer p { display: flow-root; }
+.page-thesis .container p > a:hover,
+.page-thesis .container p > a:active { font-style: inherit; font-variant: inherit; }
+
+/* The DOI needs the multiline label until the large Bootstrap grid fits. */
+@media screen and (max-width: 991.98px) {
+  .page-thesis .btn-phdtulink .wide-only { display: none; }
+  .page-thesis .btn-phdtulink .narrow-only { display: inline; }
+}
 
 /* One-way photo gallery. Hide the control once the extra photos are visible. */
+.page-thesis #botonfotos,
 .page-multimedia #botonfotos {
   display: block;
   box-sizing: border-box;
@@ -69,8 +80,11 @@ footer a:hover, footer a:focus, footer a:active {
   text-align: center;
   cursor: pointer;
 }
+.page-thesis #botonfotos::-webkit-details-marker,
 .page-multimedia #botonfotos::-webkit-details-marker { display: none; }
+.page-thesis details[open] > #botonfotos,
 .page-multimedia details[open] > #botonfotos { display: none; }
+.page-thesis #extrapictures img,
 .page-multimedia #extrapictures img { height: auto; }
 
 /* Keep each phrase together while it fits in the video column. */
@@ -240,10 +254,10 @@ footer a:hover, footer a:focus, footer a:active {
   .page-about #portrait { width: 100%; float: none; margin: 1em 0; }
   .page-contact .contact-column { padding-top: 0; }
 
-  .page-thesis h1 { text-align: inherit; }
+  .page-thesis h1 { text-align: left; font-size: min(2.5em, 9.5vw); }
   .page-thesis .btn.btn-phdtulink { width: 100%; }
-  .page-thesis pre { font-size: 0.5em; }
-  .page-thesis #botonfotosB { width: 100%; font-size: 1em; }
+  .page-thesis pre { font-size: 0.875rem; }
+  .page-thesis #botonfotos { width: 100%; font-size: 1em; }
 
   /* Keep long headings within the phone viewport. */
   html[lang="es"] .page-research .jumbotron h2:first-child { font-size: min(3.5rem, 13vw); }
