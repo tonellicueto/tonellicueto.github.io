@@ -55,6 +55,7 @@ footer a:hover, footer a:focus, footer a:active {
 .page-home .portrait-switch:focus-visible { outline: 2px solid white; outline-offset: 2px; }
 
 .page-about #portrait {
+  width: 40%;
   float: right;
   margin: 1.5em 0 1.5em 1.2em;
 }
@@ -68,6 +69,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-contact .ai-orcid + a { display: inline-block; white-space: nowrap; }
 .page-contact footer p { display: flow-root; }
 
+.page-thesis #cover { width: 73%; }
+.page-thesis #portrait { width: 100%; }
 .page-thesis h1 { text-align: center; }
 .page-thesis .btn.btn-phdtulink { width: 70%; }
 .page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }

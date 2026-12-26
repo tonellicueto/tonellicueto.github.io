@@ -4,7 +4,6 @@
     <meta charset="utf-8"/>
     <link rel="icon" href="./imgs/logo_utsa.png"/>
     <meta name="google" content="notranslate" />
-    <meta http-equiv="Content-Language" content="en"/>
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Calculus II MAT 1224.009 (Spring 2023) (by Dr. Josu&eacute; Tonelli-Cueto)</title>
     <link rel="canonical" href="https://tonellicueto.xyz/UTSA_MAT1224_spring2023.html"/>
@@ -216,7 +215,7 @@
 				<tr>
 					<td>MAT 1193 or MAT 1214</td>
 			</tr>
-			<tr style="line-height=1.3em;">
+			<tr style="line-height:1.3em;">
 					<td></td>
 			</tr>
 			<tr>
@@ -247,7 +246,7 @@
 					<td>Monday, 10:00 am - 12:05 pm<br/>
 						Also by appointment and by Zoom</td>
 			</tr>
-			<tr style="line-height=1.3em;">
+			<tr style="line-height:1.3em;">
 					<td></td>
 			</tr>
 			<tr>
@@ -283,7 +282,7 @@
 				<tr>
 					<td>Traditional in-person</td>
 			</tr>
-			<tr style="line-height=1.3em;">
+			<tr style="line-height:1.3em;">
 					<td></td>
 			</tr>
 			<tr>
@@ -626,9 +625,11 @@ Using computational algebra, we can efficiently construct the above decompositio
 </p>
 <p>
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Emmy_Noether">Emmy Noether</a>, a German (and Jewish) mathematician usually referred as &ldquo;the mother of modern algebra&rdquo; due to her influence in the development of the area within and across mathematics. About her, one of the founders of algebraic topology, <a href="https://en.wikipedia.org/wiki/Pavel_Alexandrov">Pavel Alexandrov</a>, said:
+</p>
 <blockquote cite="https://celebratio.org/Noether_E/article/543/" style="text-align:justify;margin-left: 5%;">
 It was she who taught us to think in terms of simple and general algebraic concepts—homeomorphic mappings, groups and rings with operators, ideals—and not in terms of cumbersome algebraic computations; and thereby opened up the path to finding algebraic principles in places where such principles had been obscured by some complicated special situation which was not at all suited for the accustomed approach of the classical algebraists.
 </blockquote>
+<p>
 In addition to this, she is well-known in physics due to <a href="https://en.wikipedia.org/wiki/Noether%27s_theorem">Noether's theorem</a> which states, roughly, that symmetries and conservation laws of a physical system are in correspondence.
 </p>
 <p>Additional materials to learn more:
@@ -741,12 +742,12 @@ In particular, we introduce <em>arithmetic</em> and <em>geometric</em> sequences
 </p>
 <p>
 As the index variable $n$ goes to infinity, the $n$th term $a_n$ may approach a limit value $L$. We formally define the limit, $\lim_{n\to\infty}a_n$, of a sequence $\{a_n\}$ as the unique number $L$ for which for all $\varepsilon>0$, there is a number $N_{\varepsilon}$ such that for every (index variable) $n\geq N_{\varepsilon}$,
-\[L-\varepsilon< a_n< L+\varepsilon.\]
+\[L-\varepsilon&lt; a_n&lt; L+\varepsilon.\]
 In other words, no matter how small $\varepsilon>0$ is, the sequence will eventually lie between $L-\varepsilon$ and $L+\varepsilon$. A sequence with a limit is called <em>convergent</em> if it has a limit, and <em>divergent</em> otherwise. For certain divergent sequences $\{a_n\}$, we write $\lim_{n\to\infty}a_n=\infty$ or $\lim_{n\to\infty}a_n=-\infty$ to indicate that the limit does not exist because the sequence grows or decreases without a bound.
 </p>
 <p>
 The first example, we study is that of a geometric sequence showing that
-\[\lim_{n\to\infty}r^n=\begin{cases}\infty&\text{if }r>1\\1&\text{if }r=1\\0&\text{if }|r|<1\\\text{does not exist}&\text{if }r\leq -1.\end{cases}\]
+\[\lim_{n\to\infty}r^n=\begin{cases}\infty&\text{if }r>1\\1&\text{if }r=1\\0&\text{if }|r|&lt;1\\\text{does not exist}&\text{if }r\leq -1.\end{cases}\]
 After this example, we study the <em>algebraic laws</em> of limits, showing that for convergent sequences $\{a_n\}$ and $\{b_n\}$,
 \[\lim_{n\to\infty}(a_n\pm b_n)=\lim_{n\to\infty}a_n\pm\lim_{n\to\infty}b_n,\,\text{ and }\,\lim_{n\to\infty}(a_n b_n)=\left(\lim_{n\to\infty}a_n\right)\left(\lim_{n\to\infty}b_n\right),\]
 and, if $\lim_{n\to\infty}b_n\neq 0$,
@@ -805,7 +806,7 @@ We finish the lesson by introducing some examples, among which the most importan
 \[\sum_{n=1}^\infty \frac{1}{n}=\infty.\]
 The geometric series is a series of the form $\sum_{n=0}^\infty r^n$ for which we can obtain its exact value by noting that for the partial sum $\sum_{n=0}^Nr^n$ we have
 \[(1-r)\sum_{n=0}^Nr^n=\sum_{n=0}^N(r^n-r^{n+1})=(1-r)+(r-r^2)+\cdots+(r^N-r^{N+1})=1-r^{N+1}.\]
-Using this identity, we obtain that the geometric series converges if and only if $|r|< 1$, and that then
+Using this identity, we obtain that the geometric series converges if and only if $|r|&lt; 1$, and that then
 \[
 \sum_{n=0}^{\infty}r^n=\frac{1}{1-r}
 ~\text{ and }~
@@ -834,7 +835,7 @@ To solve the paradox, we can use the geometric series. Assume that Achilles runs
 \[
 \frac{s}{V}+\frac{sv}{V^2}+\frac{sv^2}{V^3}+\frac{sv^3}{V^4}+\cdots=\sum_{n=0}^{\infty}\frac{sv^n}{V^{n+1}}.
 \]
-Now, since Achilles is faster than the tortoise, $v< V$, and so this a converging geometric series with a value of
+Now, since Achilles is faster than the tortoise, $v&lt; V$, and so this a converging geometric series with a value of
 \[
 \frac{s}{V}\frac{1}{1-\frac{v}{V}}=\frac{s}{V-v}.
 \]
@@ -975,7 +976,7 @@ and for the <em>root test</em>,
 \[
 \rho=\lim_{n\to\infty}|a_n|^{\frac{1}{n}}.
 \]
-In both cases, we have that if $\rho< 1$, then the series $\sum_n a_n$ is absolutely convergent; and if $\rho>1$, then $\sum_n a_n$ is divergent. However, if $\rho=1$, we cannot conclude anything.
+In both cases, we have that if $\rho&lt; 1$, then the series $\sum_n a_n$ is absolutely convergent; and if $\rho>1$, then $\sum_n a_n$ is divergent. However, if $\rho=1$, we cannot conclude anything.
 </p>
 <p>
 In general, the root test is stronger than the ratio test. If both $\lim_{n\to\infty}\frac{|a_{n+1}|}{|a_n|}$ and $\lim_{n\to\infty}|a_n|^{\frac{1}{n}}$ exist, then they are equal. However, for some series, such as
@@ -1034,7 +1035,7 @@ Observe that $\sum_{n=0}^\infty c_n(x-a)^n$ always converges for $x=a$ (and to t
     The series $\sum_{n=0}^\infty c_n(x-a)^n$ converges for $x=a$ and diverges for $x\neq a$.
   </li>
   <li>
-    There is $R>0$ such that the series $\sum_{n=0}^\infty c_n(x-a)^n$ converges absolutely for $|x-a|< R$, diverges for $|x-a|> R$ and it may converge/diverge for $|x-a|=R$.
+    There is $R>0$ such that the series $\sum_{n=0}^\infty c_n(x-a)^n$ converges absolutely for $|x-a|&lt; R$, diverges for $|x-a|> R$ and it may converge/diverge for $|x-a|=R$.
   </li>
   <li>
     The series $\sum_{n=0}^\infty c_n(x-a)^n$ converges for all $x\in\mathbb{R}$.
@@ -1045,7 +1046,7 @@ In view of the above theorem, we call
 \[\left\{x\in\mathbb{R}\mid \sum_{n=0}^\infty c_n(x-a)^n\text{ converges}\right\}\]
 the <em>interval of convergence</em> of $\sum_{n=0}^\infty c_n(x-a)^n$, and
 \[
-\sup\left\{R\geq 0\mid \text{for }|x-a|< R\text{, }\sum_{n=0}^\infty c_n(x-a)^n\text{ converges}\right\}
+\sup\left\{R\geq 0\mid \text{for }|x-a|&lt; R\text{, }\sum_{n=0}^\infty c_n(x-a)^n\text{ converges}\right\}
 \]
 the <em>radius of convergence</em> of $\sum_{n=0}^\infty c_n(x-a)^n$, which might be zero (case a) or $\infty$ (case c). Note that the interval of convergence can be of the form $(a-R,a+R]$ or $[a-R,a+R)$ as the power series
 \[
@@ -1082,7 +1083,7 @@ How can generate new power series out of series that we know? We can add, multip
 \[\int\left(\sum_{n=0}^\infty c_nx^n\right)\mathrm{d}x=\sum_{n=0}^\infty \int\left(c_n x^n\right)\mathrm{d}x=\sum_{n=0}^\infty \frac{c_n}{n+1} x^{n+1}+C\]
 \[\int_a^x\left(\sum_{n=0}^\infty c_nt^n\right)\mathrm{d}t=\sum_{n=0}^\infty \int_a^x\left(c_n t^n\right)\mathrm{d}t=\sum_{n=0}^\infty \frac{c_n}{n+1} x^{n+1}-\sum_{n=0}^\infty \frac{c_n}{n+1} a^{n+1}\]
 Hence, by doing arithmetic operations and differentiating and integrating term-by-term power series, we can power series for new functions in term of old functions. For example, by integrating
-\[\frac{1}{1+x^2}=\sum_{n=0}^{\infty}(-1)^nx^{2n}\quad (|x|<1),\]
+\[\frac{1}{1+x^2}=\sum_{n=0}^{\infty}(-1)^nx^{2n}\quad (|x|&lt;1),\]
 we obtain
 \[\arctan(x)=\sum_{n=0}^\infty \frac{(-1)^n}{2n+1}x^{2n+1}\]
 with radius of convergence $1$. Now, for $x=1$, this series converges by the alternating series test, and so, by Abel's theorem,
