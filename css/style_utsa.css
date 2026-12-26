@@ -1,6 +1,7 @@
-/* Move down content because we have a fixed navbar that is 50px tall */
-html {
-  scroll-padding-top: 100px; /* height of sticky header */
+/* Allow for the fixed header when following section links. */
+html { scroll-padding-top: 112px; }
+@media screen and (max-width: 699px) {
+  html { scroll-padding-top: 64px; }
 }
 
 html body{
@@ -234,13 +235,6 @@ span a, span a:active, span a:hover{
 
 p{
   text-align:justify;
-}
-
-:target::before {
-  content: "";
-  display: block;
-  height: 100px; /* fixed header height*/
-  margin: -100px 0 0; /* negative fixed header height */
 }
 
 .infocomputer td:nth-child(even){
