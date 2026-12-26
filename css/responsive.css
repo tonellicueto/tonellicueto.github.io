@@ -7,6 +7,20 @@
 /* Default display. Keep the text and links themselves in the HTML. */
 .narrow-only { display: none; }
 
+/* On short screens, scroll the menu links between the toggle and section bar. */
+@media screen and (max-width: 991.98px) {
+  .fixed-top {
+    display: flex;
+    flex-direction: column;
+    max-height: 100vh;
+    max-height: 100dvh;
+  }
+  .fixed-top > .navbar { min-height: 0; }
+  .navbar-toggler { height: auto; }
+  .navbar-collapse.show { overflow-y: auto; }
+  #navbarCV { flex-shrink: 0; }
+}
+
 footer a:hover, footer a:focus, footer a:active {
   color: black;
   background-color: white;
@@ -216,6 +230,9 @@ footer a:hover, footer a:focus, footer a:active {
 .btn.course-link { width: 30%; }
 .btn.club-problems { width: auto; min-width: 40%; max-width: 100%; white-space: normal; }
 
+.page-cv > .container > .row .btn,
+.page-cv .magazine-details { white-space: normal; text-wrap: balance; }
+
 /* Keep the CV links on one line. Allow scrolling for unusually large fonts. */
 #navbarCV { white-space: nowrap; overflow-x: auto; }
 #navbarCV abbr { display: none; text-decoration: none; border: 0; cursor: inherit; }
@@ -241,7 +258,6 @@ footer a:hover, footer a:focus, footer a:active {
   /* Keep the primary navbar. Only the section bar and extra footer text go. */
   #navbarCV, #finalsentence, .wide-only { display: none; }
   span.narrow-only { display: inline; }
-  h3.narrow-only, p.narrow-only { display: block; }
 
   /* Home and thesis share the three heading sizes. */
   .page-home h1, .page-thesis h1, .page-theatre h1 {
@@ -271,18 +287,19 @@ footer a:hover, footer a:focus, footer a:active {
   .page-thesis #botonfotos { width: 100%; font-size: 1em; }
 
   /* Keep long headings within the phone viewport. */
+  .page-cv h2.display-4 { font-size: min(3.5rem, 14vw); }
   html[lang="es"] .page-research .jumbotron h2:first-child { font-size: min(3.5rem, 13vw); }
   html[lang="es"] .page-non-research .jumbotron h2:first-child { font-size: min(3.5rem, 10vw); }
   .page-non-research #misc > h2 { font-size: min(3.5rem, 16vw); }
 
-  /* Publications, CV and the course archives. Empty cells stay in the flow. */
-  .publication-list .year, .page-course .year, .page-club .year { width: 6em; }
-  .publication-list .year:empty, .page-course .year:empty, .page-club .year:empty,
-  .publication-list .pretalktitle, .page-course .pretalktitle, .page-club .pretalktitle,
+  /* Publications and CV. Empty cells stay in the flow. */
+  .publication-list .year { width: 6em; }
+  .publication-list .year:empty,
+  .publication-list .pretalktitle,
   .page-cv .property:empty { width: 0%; }
 
-  .publication-list .paper, .page-course .paper, .page-club .paper,
-  .publication-list .collaborator, .page-course .collaborator, .page-club .collaborator,
+  .publication-list .paper,
+  .publication-list .collaborator,
   .page-cv .title, .page-cv .value, .page-cv .talktitle { width: 100%; }
   .page-cv .property:not(:empty) { width: 100%; text-align: left; font-style: italic; }
   .page-cv .talktitle.talk-note { font-variant: small-caps; font-size: large; }
@@ -307,9 +324,6 @@ footer a:hover, footer a:focus, footer a:active {
   html[lang="en"] .page-arxiv .btn.btn-arxiv { width: 100%; }
   html[lang="es"] .page-arxiv .btn.btn-arxiv { width: 10em; }
 
-  /* Same 16 items, one frame. Its wide dimensions are the HTML attributes. */
-  .page-redbubble .portfolio-embed { width: 266px; height: 3637px; }
-
   /* Archived courses and club. The unused template follows the research list. */
   .page-course table.infocomputer { display: none; }
   .page-course table.phone { display: table; }
@@ -321,13 +335,11 @@ footer a:hover, footer a:focus, footer a:active {
   .page-course .btn.btn-booktop,
   .page-course .btn.btn-secondary,
   .page-course .btn.btn-wiki,
-  .page-club .btn.btn-secondary,
-  .page-club .btn.btn-wiki { width: 100%; }
+  .page-club .btn.btn-secondary { width: 100%; }
   .page-club h2 { font-size: 1.5em; font-weight: bold; }
   .page-club h3 { font-size: 1.2em; font-weight: bold; text-align: center; }
 
   .page-theatre h1 { font-size: min(2.5em, 11.6vw); }
   .page-theatre h2 { font-size: 1.3em; font-weight: bold; }
   .page-theatre h3 { font-size: 1.5em; font-weight: bold; }
-  .page-theatre .btn.btn-secondary { width: 100%; font-size: 2em; }
 }

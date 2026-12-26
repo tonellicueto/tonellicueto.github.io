@@ -6,7 +6,7 @@
   vertical-align: top;
   }
 
-.cv .title, .cv .paper, .cv .article {
+.cv .title, .cv .paper {
   text-align:left;
   width:91%;
   display:inline-block;
@@ -101,19 +101,9 @@
     font-variant: small-caps;
 }
 
-.cv > .paper h4, .cv > .article h4 {
+.cv > .paper h4 {
     font-style: italic;
 }
-
-.cv > .article a, .cv > .article h4 a:active, .cv > .article h4 a:hover{
-    color: #ee2523;
-    font-style:italic;
-    font-variant: small-caps;
-    float:right;
-    font-size: medium;
-    font-weight: normal;
-}
-
 
 .cv .media-heading {
     display: flex;
@@ -419,7 +409,7 @@ button {
   font-variant:inherit;
 }
 
-.btn-zbmath, .btn-mzbmath:active{
+.btn-zbmath, .btn-zbmath:active{
 	background-color: #A51E55;
   color:white;
   border-color : #A51E55;

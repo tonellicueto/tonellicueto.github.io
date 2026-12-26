@@ -38,12 +38,6 @@ footer {
   width: auto;
 }
 
-.navbar-default {
-  background-color:teal;
-  color: blue;
-  background-image: none;
-  background-repeat: no-repeat;
- }
 .navbar-custom {
 	color:#0C2340;
 	background-color:#F15A22;
@@ -72,14 +66,6 @@ footer {
 .navbar-nav > .active > a{color: #F15A22!important; background-color: #0C2340;}
 .navbar-nav > li > a:hover{color: #F15A22!important; background-color: #0C2340;font-style:normal;font-variant:normal;}
 .navbar-nav > li > a{color: #0C2340!important; font-size: 1.3em;}
-
-
-
-.navbar-nav > li > .dropdown-menu {background-color:  #00B7EB;}
-
-.navbar-nav > li > .dropdown-menu a{color: #0C2340;}
-
-.navbar-nav > li > .dropdown-menu a:hover{background-color: #00B7EB;}
 
 .btn-primary, .btn-primary:active, .btn-secondary, .btn-secondary:active{
 	background-color: #F15A22;
