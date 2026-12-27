@@ -107,6 +107,30 @@ function jsonarXivFeed(feed)
 
 function makearXiv(feed)
 {
+    // Match the CV's BibTeX anchors. The feed lists the latest revision only.
+    // 2006.04423v1 is the conference paper. Later versions are the journal paper.
+    const citationKeys = {
+        '1807.06435': 'BCTC1',
+        '1811.09425': 'BETC-fewnomials',
+        '1901.09234': 'CETC-PV',
+        '1903.10710': 'BCTC2',
+        '1912.08157': 'RTC-aligned',
+        '2004.06879': 'CETC-PVjorunal',
+        '2006.04423': 'TCT-cond1',
+        '2102.11727': 'CETC-norms',
+        '2201.02191': 'KhTC-rankone',
+        '2202.06428': 'ETCT-descartesconf',
+        '2203.02832': 'ChKTC-randomcurvesconf',
+        '2203.07016': 'TC-Strassman',
+        '2206.08392': 'STC-SmaleAlpha',
+        '2306.06784': 'ETTC-mixedfewnomials',
+        '2402.15649': 'LVTC-reachboundsconf',
+        '2406.01552': 'GTCMLV-learningequivariance',
+        '2406.19516': 'MMMTC-AOAsthreeways',
+        '2410.01910': 'KhTC-pfaffianGNN',
+        '2506.04436': 'ETCT-descartesjour'
+    };
+
     var x = 0;
     //Much of this style is taken from https://arxiv.org/arXiv.css
     var html = '<div id="arxivcontainer">\n';
@@ -116,8 +140,8 @@ function makearXiv(feed)
 
     for (x=0; x<num_entries; x++) {
 	    //open a set of divs to contain the various fields
-	    html+='<li class="mb-2" style="padding-bottom:1em;">\n\t<div class="meta" style="line-height:130%;">\n\t\t<div class="list-title" style="font-size:medium;">\n'
 	    var id = arXivId(feed.entries[x].id);
+	    html+='<li id="' + (citationKeys[id] || 'arxiv-' + id) + '" class="mb-2" style="padding-bottom:1em;">\n\t<div class="meta" style="line-height:130%;">\n\t\t<div class="list-title" style="font-size:medium;">\n'
 	    html += '\t\t\t'+ '<em><b>' + feed.entries[x].title+ '</b></em>'+ '<a class="btn btn-arxiv" href="https://arxiv.org/abs/' + id + '">arXiv:'+id+'</a>' +'\n\t\t</div>';
 	    //add authors in a div
 	    html += '\t\t<div class="list-authors" style="font-weight:normal;font-size:medium;text-decoration:none;">&ensp;'+feed.entries[x].authors+'</div>\n';

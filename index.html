@@ -112,7 +112,7 @@
 
 <main id="main-content" tabindex="-1" class="jumbotron">
  <div class="row" style="display:flex;align-items: center;">
-  <div class="col-md-5 home-portrait">
+  <div id="home-portrait" class="col-md-5 home-portrait">
      <button type="button" class="portrait-switch" onclick="changeProfileImage()" disabled>
        <span class="sr-only">Change portrait.</span>
        <img id="profilepic0" src="imgs/index000.jpg" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Portrait of Josu&eacute; Tonelli-Cueto by Emmi Arvidsson."/>
@@ -129,37 +129,37 @@
   </div>
   <div class="col-md-7" style="text-align:center;">
 
-        <h1>Josu&eacute; Tonelli&#8209;Cueto</h1>
+        <h1 id="profile">Josu&eacute; Tonelli&#8209;Cueto</h1>
         <h2>Mathematician</h2>
-        <h3><a href="https://www.cunef.edu/en/faculty-and-research/tonelli-cueto-josue/"><em>Tenure-Track Assistant Professor</em><br/>at CUNEF Universidad</a></h3>
+        <h3 id="affiliation"><a href="https://www.cunef.edu/en/faculty-and-research/tonelli-cueto-josue/"><em>Tenure-Track Assistant Professor</em><br/>at CUNEF Universidad</a></h3>
         <!-- The job-market notice and the πkasle button are intentionally commented out. -->
         <!--<h4 style="color:#ee2523;font-variant: small-caps;">In the Job Market</h4>-->
 
         <div class="row home-links home-links-first text-center"><!--3vw padding top if not searching for a job, 1vw otherwise!-->
           <div class="col-md-6">
-            <a class="btn btn-secondary" href="aboutme.html" style="width:80%;">About me</a>
+            <a id="about-me" class="btn btn-secondary" href="aboutme.html" style="width:80%;">About me</a>
           </div>
           <div class="col-md-6">
-            <a class="btn btn-secondary" href="https://illsaidthoughts.xyz/" style="width:80%;">Blog</a>
+            <a id="blog" class="btn btn-secondary" href="https://illsaidthoughts.xyz/" style="width:80%;">Blog</a>
           </div>
       </div>
       <div class="row home-links text-center">
           <div class="col-md-6">
-            <a class="btn btn-phd" href="doctoralthesis.html" style="width:80%;">Doctoral thesis</a>
+            <a id="doctoral-thesis" class="btn btn-phd" href="doctoralthesis.html" style="width:80%;">Doctoral thesis</a>
           </div>
           <!--<div class="col-md-6">
             <a class="btn btn-pikasle"  href="https://pikasle.com/" role="button" style="width:80%;">$\pi kasle$</a>
           </div>-->
           <div class="col-md-6">
-            <a class="btn btn-jovenesrsme2025"  href="https://jovenes2025.rsme.es/index_en.html" style="width:80%;">gazteakRSME2025</a>
+            <a id="gazteakrsme2025" class="btn btn-jovenesrsme2025"  href="https://jovenes2025.rsme.es/index_en.html" style="width:80%;">gazteakRSME2025</a>
           </div>
       </div>
       <div class="row home-links text-center">
           <div class="col-md-6">
-             <a class="btn btn-arxiv" href="arXiv.html" style="width:80%;"><i class="ai ai-arxiv-square"></i> my arXiv</a>
+             <a id="arxiv" class="btn btn-arxiv" href="arXiv.html" style="width:80%;"><i class="ai ai-arxiv-square"></i> my arXiv</a>
           </div>
           <div class="col-md-6">
-             <a class="btn btn-secondary" href="contact.html" style="width:80%;">Contact me</a>
+             <a id="contact" class="btn btn-secondary" href="contact.html" style="width:80%;">Contact me</a>
           </div>
        </div>
   </div>
