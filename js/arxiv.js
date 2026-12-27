@@ -148,7 +148,10 @@ function makearXiv(feed)
     html += '</ul>\n</div>\n'
     var container = document.getElementById('arxivfeed');
     container.innerHTML = html;
-    if (window.MathJax && MathJax.Hub) {
-        MathJax.Hub.Queue(['Typeset', MathJax.Hub, container]);
+    // An early feed is included in MathJax's initial pass.
+    if (window.MathJax && MathJax.typesetPromise) {
+        MathJax.typesetPromise([container]).catch(function (error) {
+            console.error('MathJax could not typeset the arXiv feed.', error);
+        });
     }
 }

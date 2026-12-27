@@ -244,7 +244,7 @@ footer a:hover, footer a:focus, footer a:active {
 .page-course .container { overflow-wrap: anywhere; }
 .page-course .btn.resource-link { white-space: normal; text-wrap: balance; }
 .page-course .btn.course-link { min-width: 8em; }
-.page-course .MJXc-display { overflow-x: auto; padding-block: 0.25em; margin-block: 0.75em; }
+.page-course mjx-container[display="true"] { overflow-x: auto; padding-block: 0.25em; margin-block: 0.75em; }
 .page-course .wide-formula { display: inline-block; vertical-align: middle; max-width: 100%; overflow-x: auto; }
 .page-course .grade-table { overflow-x: auto; }
 .page-course table.phone { display: none; }
