@@ -1,0 +1,112 @@
+/* CUNEF course template only. Load before responsive.css. */
+:root {
+  --cunef-blue: #1a1f6c;
+  --cunef-orange: #ff5700;
+  --cunef-sand: #d6d1c4;
+  --course-header: 6.75rem;
+}
+
+body {
+  position: relative;
+  padding-top: var(--course-header);
+  overflow-y: scroll;
+}
+/* Allow for the menu and the section bar, including their phone variants. */
+html { scroll-padding-top: calc(var(--course-header) + 0.5rem); }
+@media screen and (max-width: 991.98px) {
+  :root { --course-header: 6.125rem; }
+}
+@media screen and (max-width: 699px) {
+  :root { --course-header: 3.625rem; }
+}
+
+a { color: inherit; }
+a:hover, a:active { color: var(--cunef-blue); }
+.navbar-custom, .jumbotron, footer {
+  background: var(--cunef-blue);
+  color: white;
+}
+.navbar-brand { padding: 0; }
+/* Keep the personal monogram white on the CUNEF navbar. */
+.navbar-brand img {
+  height: 2.625rem;
+  filter: grayscale(1) contrast(3);
+  mix-blend-mode: screen;
+}
+.navbar-nav .nav-link { font-size: 1.3em; }
+.navbar-inverse .navbar-nav .nav-link { color: white; }
+.navbar-inverse .navbar-nav .active > .nav-link,
+.navbar-inverse .navbar-nav .nav-link:hover,
+.navbar-inverse .navbar-nav .nav-link:focus {
+  color: var(--cunef-blue);
+  background: var(--cunef-orange);
+}
+.navbar-custom2 { background: white; color: var(--cunef-blue); }
+.nav-pills .nav-link.active, .nav-pills .nav-link:hover, .nav-pills .nav-link:focus,
+.nav-pills .nav-link[href="#"] {
+  color: var(--cunef-blue);
+  background: var(--cunef-orange);
+  border-radius: 0;
+}
+.navbar-toggler-icon { filter: brightness(2); }
+a:focus-visible, .navbar-toggler:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.jumbotron {
+  text-align: center;
+  border-radius: 0;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+  margin-bottom: 0;
+}
+h1, h2, .page-title > .h2 {
+  color: var(--cunef-orange);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.jumbotron .page-title > .h2 {
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  font-weight: 700;
+}
+.jumbotron .page-title > .h2 + .h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+}
+h2, h2.display-4 {
+  font-size: clamp(1.75rem, 4vw, 3.25rem);
+  font-weight: 400;
+  margin-bottom: 1.25rem;
+}
+h3 {
+  color: var(--cunef-blue);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  font-weight: 400;
+}
+hr { border-top-color: var(--cunef-sand); }
+main > .container > hr:first-child { border: 0; }
+.MJXc-display { overflow-x: auto; padding-block: 0.25em; }
+main > .container > hr { margin-block: 1.5rem; }
+.btn-secondary, .btn-secondary.disabled {
+  background: var(--cunef-blue);
+  color: white;
+  border-color: var(--cunef-blue);
+  font: inherit;
+  white-space: normal;
+}
+.btn.btn-secondary.disabled {
+  background: white;
+  color: var(--cunef-blue);
+  opacity: 1;
+}
+.btn-secondary:hover, .btn-secondary:focus, .btn-secondary:active {
+  background: var(--cunef-orange);
+  color: var(--cunef-blue);
+  border-color: var(--cunef-orange);
+}
+footer hr { border: 0; }
+footer { padding: 0.125rem 0; }
+@media screen and (max-width: 767.98px) {
+  .row { row-gap: 0.75rem; }
+}
