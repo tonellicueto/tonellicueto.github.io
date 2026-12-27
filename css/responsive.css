@@ -37,8 +37,9 @@
   .navbar-toggler { height: auto; }
   .navbar-collapse.show { overflow-y: auto; }
 
+  .navbar > .navbar-brand { align-self: flex-start; }
+
   /* Keep the language links beside the menu button on bilingual pages. */
-  .navbar:has(> .r-auto) > .navbar-brand { align-self: flex-start; }
   .navbar > .r-auto {
     position: absolute;
     top: 0.375rem;
@@ -75,8 +76,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-home .jumbotron { margin-bottom: 0; }
 .page-home .home-portrait { text-align: center; }
 @media screen and (min-width: 768px) {
-  /* Use a little of the column padding for the name without shrinking it. */
-  .page-home #profile { margin-inline: -0.3125rem; }
+  /* Let the name use the full column, including its 15px side padding. */
+  .page-home #profile { margin-inline: -15px; }
 }
 .page-home .home-links { padding-top: 2vw; font-size: 2vw; row-gap: 0.5rem; }
 .page-home .home-links-first { padding-top: 3vw; }
@@ -112,6 +113,7 @@ footer a:hover, footer a:focus, footer a:active {
 .page-about .btn.btn-MGP { white-space: normal; text-wrap: balance; }
 .page-about footer p { display: flow-root; }
 .page-contact .contact-column { padding-top: 1em; }
+.page-contact #contact-details { text-wrap: balance; }
 .page-contact .department-name { display: inline-block; max-width: 100%; }
 .page-contact .ai-orcid + a { display: inline-block; white-space: nowrap; }
 .page-contact footer p { display: flow-root; }
@@ -139,7 +141,10 @@ footer a:hover, footer a:focus, footer a:active {
 .page-multimedia #botonfotos {
   display: block;
   box-sizing: border-box;
-  width: 40%;
+  width: max-content;
+  min-width: 40%;
+  max-width: 100%;
+  text-wrap: balance;
   margin: 0 auto 1rem;
   padding: 1px 6px;
   border-width: 2px;
@@ -203,6 +208,9 @@ footer a:hover, footer a:focus, footer a:active {
   font-size: small;
 }
 .page-research .btn.preprints-link { font-size: 0.6em; }
+@media screen and (min-width: 700px) and (max-width: 767.98px) {
+  .page-research #preprints > h2 { display: flow-root; }
+}
 .outreach-list .btn.magazine-details { width: 22em; }
 
 .page-non-research #teaching > h2 + p {
@@ -237,6 +245,7 @@ footer a:hover, footer a:focus, footer a:active {
   .outreach-item .media-caption > span { width: fit-content; }
   .outreach-item .media-heading .btn { margin-bottom: 0.175em; }
 }
+.page-home .home-links .btn,
 .page-thesis .btn.btn-phdtulink,
 .page-non-research .outreach-item .media-heading .btn,
 #toggle-declarations {
@@ -286,10 +295,14 @@ footer a:hover, footer a:focus, footer a:active {
 .btn.course-link { width: 30%; }
 .btn.club-problems { width: auto; min-width: 40%; max-width: 100%; white-space: normal; }
 
-/* Keep CV year ranges together when the title shares their row. */
+/* Reserve space for CV year ranges and labels beside their text. */
 @media screen and (min-width: 700px) {
   .page-cv .year { width: max(9%, 6.5em); }
   .page-cv .title, .page-cv .paper { width: calc(100% - max(9%, 6.5em)); }
+  .page-cv .cv > .property { width: max(25%, 9rem); }
+  .page-cv .cv > .value { width: calc(100% - max(25%, 9rem)); }
+  .page-cv .cv-lang > .property { width: max(12%, 5.5rem); }
+  .page-cv .cv-lang > .value { width: calc(100% - max(12%, 5.5rem)); }
   :is(.page-research, .page-non-research) .cv > .year { width: max(9%, 4em); }
   :is(.page-research, .page-non-research) .cv > :is(.title, .paper) { width: calc(100% - max(9%, 4em)); }
 }
@@ -348,7 +361,7 @@ footer a:hover, footer a:focus, footer a:active {
   .page-thesis h1 { text-align: left; font-size: min(2.5em, 9.5vw); }
   .page-thesis .btn.btn-phdtulink { width: 100%; }
   .page-thesis pre { font-size: 0.875rem; }
-  .page-thesis #botonfotos { width: 100%; font-size: 1em; }
+  .page-thesis #botonfotos, .page-multimedia #botonfotos { width: 100%; font-size: 1em; }
 
   /* Keep long headings within the phone viewport. */
   .page-cv h2.display-4, .page-cv .page-title > .display-4 { font-size: min(3.5rem, 14vw); }
