@@ -1,5 +1,5 @@
 /*
- * tonellicueto.xyz — load last, after Bootstrap and the page's own styles.
+ * tonellicueto.xyz — load after Bootstrap and the page's styles, before typography.css.
  * Existing typography, colours, backgrounds, grids and navigation stay in place.
  * Only the declarations that compete with the phone rules move here from HTML.
  */
@@ -74,6 +74,10 @@ footer a:hover, footer a:focus, footer a:active {
 
 .page-home .jumbotron { margin-bottom: 0; }
 .page-home .home-portrait { text-align: center; }
+@media screen and (min-width: 768px) {
+  /* Use a little of the column padding for the name without shrinking it. */
+  .page-home #profile { margin-inline: -0.3125rem; }
+}
 .page-home .home-links { padding-top: 2vw; font-size: 2vw; row-gap: 0.5rem; }
 .page-home .home-links-first { padding-top: 3vw; }
 .page-home .btn-jovenesrsme2025 { min-width: max-content; padding-inline: 0.25em; }
@@ -233,6 +237,7 @@ footer a:hover, footer a:focus, footer a:active {
   .outreach-item .media-caption > span { width: fit-content; }
   .outreach-item .media-heading .btn { margin-bottom: 0.175em; }
 }
+.page-thesis .btn.btn-phdtulink,
 .page-non-research .outreach-item .media-heading .btn,
 #toggle-declarations {
   transition-property: color, background-color, border-color;
@@ -283,8 +288,10 @@ footer a:hover, footer a:focus, footer a:active {
 
 /* Keep CV year ranges together when the title shares their row. */
 @media screen and (min-width: 700px) {
-  .page-cv .year { width: max(9%, 6em); }
-  .page-cv .title, .page-cv .paper { width: calc(100% - max(9%, 6em)); }
+  .page-cv .year { width: max(9%, 6.5em); }
+  .page-cv .title, .page-cv .paper { width: calc(100% - max(9%, 6.5em)); }
+  :is(.page-research, .page-non-research) .cv > .year { width: max(9%, 4em); }
+  :is(.page-research, .page-non-research) .cv > :is(.title, .paper) { width: calc(100% - max(9%, 4em)); }
 }
 
 .page-cv > main > .container > .row .btn,
@@ -361,6 +368,7 @@ footer a:hover, footer a:focus, footer a:active {
   .publication-list .paper,
   .publication-list .collaborator,
   .page-cv .title, .page-cv .value, .page-cv .talktitle { width: 100%; }
+  .page-cv .btn.btn-orcid { padding-inline: 0.5rem; }
   .page-cv .property:not(:empty) { width: 100%; text-align: left; font-style: italic; }
   .page-cv .talktitle.talk-note { font-variant: small-caps; font-size: large; }
   .page-research .btn.preprints-link { font-size: medium; }

@@ -1,0 +1,136 @@
+/* Geist Sans 1.800. Both variable faces are local. See ../fonts/geist/OFL.txt. */
+@font-face {
+  font-family: "Geist Sans";
+  src: url("../fonts/geist/Geist.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist Sans";
+  src: url("../fonts/geist/Geist-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+/* Keep Bootstrap's system fallback and the dedicated math, code and icon faces. */
+body, button, input, select, textarea, optgroup,
+.page-multimedia #botonfotos, .page-thesis #botonfotos {
+  font-family: "Geist Sans", -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-weight: 400;
+}
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 { font-weight: 450; }
+.display-1, .display-2, .display-3, .display-4,
+.page-course-template h2.display-4,
+.page-course-template .page-title > .h2 + .h2 { font-weight: 380; }
+b, strong { font-weight: 700; }
+
+@media screen and (max-width: 699px) {
+  .page-home h2, .page-home h3, .page-cv .year > .h4,
+  .page-cv .title :is(h3, h4, .h4), .page-cv .paper :is(h3, h4, .h4),
+  .page-cv h4.session-name { font-weight: 680; }
+}
+
+/* Small caps use the original size as their base, even inside another label.
+   Keep the old line heights. A link that changes on hover keeps its size. */
+:root {
+  --caps-regular: 1.05rem;
+  --caps-bold: 1.12rem;
+  --caps-italic-weight: 530;
+}
+
+.page-thesis p[id$="-date"] {
+  /* Override the original inline 0.92em, with independent scaling for its label. */
+  font-size: calc(0.92 * var(--caps-regular)) !important;
+  font-weight: 400;
+  line-height: 1.38rem;
+}
+.page-thesis p[id$="-date"] > b { font-size: calc(0.92 * var(--caps-bold)); }
+.page-thesis .btn.btn-phdtulink {
+  font-size: var(--caps-regular);
+  font-weight: 400;
+  line-height: 1.25rem;
+}
+:is(.page-course, .page-club) .btn:is(.btn-primary, .btn-secondary, .btn-booktop) {
+  font-size: var(--caps-bold);
+  font-weight: 700;
+  line-height: 1.25rem;
+}
+
+.cv .talktitle:not(.talk-note) {
+  font-size: calc(1.125 * var(--caps-regular));
+  font-weight: var(--caps-italic-weight);
+  line-height: 1.6875rem;
+}
+/* The notes use ordinary italics on wider screens. */
+@media screen and (max-width: 699px) {
+  .page-cv .talktitle.talk-note {
+    font-size: calc(1.125 * var(--caps-regular));
+    font-weight: var(--caps-italic-weight);
+    line-height: 1.6875rem;
+  }
+}
+.cv .talktitle .math-original-size,
+.cv .talktitle > span[style*="font-variant:normal"] {
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+.cv .talktitle > small[style*="font-variant:normal"] {
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.35rem;
+}
+
+/* Side links have their own size. The uppercase media links use ordinary italics. */
+.cv .pretalktitle, span:not(.media-links) > a:where(:not(.btn)) {
+  font-size: var(--caps-regular);
+  font-weight: var(--caps-italic-weight);
+  line-height: 1.5rem;
+}
+:is(h3, h4) > span:not(.media-links) > a:where(:not(.btn)) { line-height: 1.1rem; }
+#blog-posts .wide-only > a {
+  font-size: 1.05em !important;
+  line-height: 1.925rem;
+}
+.page-contact #blog + a {
+  font-size: 1.05em !important;
+  font-weight: 400;
+}
+.portfolio-item em {
+  font-size: var(--caps-regular);
+  font-weight: var(--caps-italic-weight);
+  line-height: 1.35rem;
+}
+
+/* Existing inline small caps, including the fallback notices on redirect pages. */
+body > p[style*="small-caps"], .page-course :is(p, blockquote)[style*="small-caps"],
+span[style*="small-caps"] {
+  font-size: var(--caps-regular);
+  font-weight: 400;
+  line-height: 1.5rem;
+}
+.page-course h3 > em[style*="small-caps"] {
+  font-size: 1.05em;
+  font-weight: var(--caps-italic-weight);
+  line-height: 1.925rem;
+}
+@media screen and (min-width: 700px) {
+  .page-course h3.course-date {
+    font-size: calc(1.75 * var(--caps-regular));
+    font-weight: 400;
+    line-height: 1.925rem;
+  }
+  .page-cv h4 span[style*="small-caps"] {
+    font-size: calc(1.5 * var(--caps-regular));
+    line-height: 1.65rem;
+  }
+}
+@media screen and (max-width: 699px) {
+  .page-course h3 > em[style*="small-caps"] { line-height: 1.1rem; }
+  .page-cv h4 span[style*="small-caps"] {
+    font-size: var(--caps-bold);
+    font-weight: 700;
+    line-height: 1.1rem;
+  }
+}
