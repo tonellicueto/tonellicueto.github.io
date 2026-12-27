@@ -30,7 +30,7 @@
     <link href="css/style_cv.css" rel="stylesheet"/>
     <link rel="stylesheet" href="css/academicons.min.css">
     <link rel="stylesheet" href="css/site-icons.css">
-    <link rel="stylesheet" href="css/responsive.css"/>
+    <link rel="stylesheet" href="css/responsive.css?v=20261227-179"/>
     <link rel="stylesheet" href="css/typography.css"/>
     <noscript><link rel="stylesheet" href="css/no-js.css"/></noscript>
 </head>
@@ -75,13 +75,16 @@
           </li>
 
         </ul>
+      </div>
 
         <ul class="navbar-nav r-auto">
 	<li class="nav-item active">
-            <a class="nav-link" href="UTSA_MAT1224_spring2023.html" lang="en" hreflang="en" aria-label="English" aria-current="page">en</a>
+            <a class="nav-link" href="UTSA_MAT1224_spring2023.html" lang="en" hreflang="en" aria-label="English" title="English navigation and content." aria-current="page">en</a>
+          </li>
+	<li class="nav-item">
+            <a class="nav-link content-unavailable" href="UTSA_MAT1224_spring2023_es.html" lang="es" hreflang="es" aria-label="Espa&ntilde;ol. Solo la navegaci&oacute;n est&aacute; en espa&ntilde;ol. El contenido est&aacute; en ingl&eacute;s." title="Spanish navigation. Content available only in English.">es</a>
           </li>
         </ul>
-      </div>
 
     </nav>
    <nav id="navbarCV" class="navbar-toggleable-md navbar-inverse navbar-custom2" aria-label="Calculus II sections">
@@ -107,9 +110,9 @@
       <div class="container">
 
         <h1 class="page-title"><span class="h2 display-4">Calculus II</span>
-				<span class="h2 display-4">MAT 1224.009 (Spring 2023)</span></h1>
+				<span class="h2 display-4">MAT 1224.009 (Spring&nbsp;2023)</span></h1>
         by Dr. Josu&eacute; Tonelli-Cueto<br/>
-				at the University of Texas at San Antonio
+				at the University of Texas at San&nbsp;Antonio
      </div>
 </div>
 
@@ -308,8 +311,8 @@
   <h2 class="display-4">Lectures<a class="btn btn-wiki" href="https://web.archive.org/web/20230605165238/https://mathresearch.utsa.edu/wiki/index.php?title=MAT1224">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/details/books/calculus-volume-2">Textbook</a></h2>
 <p>Each lecture will have a short pitch (3-5 minutes), called <em>MathInContext</em>, where I will introduce different aspect of the context of mathematics: the people who have done and do math, the history of math or the applications of math to everyday life.</p>
 <h3 id="lec0">Lecture 0 (Jan 18)<br/>
-<em>The Fundamental Theorem of Calculus</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230929035727/https://mathresearch.utsa.edu/wiki/index.php?title=The_Fundamental_Theorem_of_Calculus">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/1-3-the-fundamental-theorem-of-calculus">Sec. 1.3</a></h3>
-<p>
+<em>The Fundamental Theorem of&nbsp;Calculus</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230929035727/https://mathresearch.utsa.edu/wiki/index.php?title=The_Fundamental_Theorem_of_Calculus">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/1-3-the-fundamental-theorem-of-calculus">Sec. 1.3</a></h3>
+<p id="lec0-p1">
 Recall that for a continuous function $f:[a,b]\rightarrow\mathbb{R}$,
 \[\int_a^b\,f(t)\,\mathrm{d}t\]
 is the <em>signed area</em> under $f$ in $[a,b]$. Intuitively, the positive areas comes from those regions where $f$ is positive and the negative ones from those where $f$ is negative, but the rigorous definition of this is done through <em>Riemann sums</em> where we use limits and that this notion is clear for locally constant functions (see <a href="https://openstax.org/books/calculus-volume-2/pages/1-1-approximating-areas">sect. 1.1</a> and <a href="https://openstax.org/books/calculus-volume-2/pages/1-2-the-definite-integral">1.2</a> for the details). The <em>Fundamental Theorem of Calculus</em> asserts that
@@ -324,7 +327,7 @@ is an antiderivative of $f$ on $[a,b]$, i.e., a continuous function derivable in
 <p>
 The reason we call this theorem 'fundamental' is because it relates the two fundamental notions of calculus: the derivative—how does the function vary?—and the integral—how does the change accumulate?—. This theorem establishes a direct connection between these two fundamental notions of calculus, allowing us both to compute and study deeper how the functions that we encounter in the world change. A main focus of this course will be in how to use this theorem for computing areas and other physical quantities.
 </p>
-<p>
+<p id="lec0-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz">Gottfried Wilhelm Leibniz</a>, the other father of calculus.
 </p>
 <p>Additional materials to learn more:
@@ -353,7 +356,7 @@ The chain rule allows us to compute the derivative of a composition of functions
 \]
 where $f$ is continuous on the range of $g:[a,b]\rightarrow\mathbb{R}$ whose derivative $g'$ is continuous. This formula allows to transform the functions that we have to integrate. Unfortunately, unlike the chain rule, integration by substitution is not automatic. Because of this, we need to practice in order to identify and come up with the correct change of variables.
 </p>
-<p>
+<p id="lec1-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Gloria_Conyers_Hewitt">Gloria Conyers Hewitt</a>, an African-American mathematician specialized in group theory and abstract algebra and the 4th African-American woman to receive a PhD in Mathematics in the USA.
 </p>
 <p>Additional materials to learn more:
@@ -377,7 +380,7 @@ c) Use substitution to evaluate definite integrals.
 The definite integral is the signed area under a function. Because of this, we can use definite areas also to compute the area between two curves. More concretely, we want to find the area of the region bounded by the two curves given by $y=f(x)$ and $y=g(x)$ and the two vertical axis at $a$ and $b$. If the curves do not cross between $x=a$ and $x=b$ and $g(x)\leq f(x)$ for all $x\in [a,b]$, then the area is given by
 \[\int_a^b\,(f(x)-g(x))\,\mathrm{d}x.\]
 </p>
-<p>
+<p id="lec2-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Katherine_Johnson">Katherine Johnson</a>, African-American mathematician whose calculations of orbital mechanics were fundamental for the success of NASA's first crewed spaceflights.
 </p>
 <p>Additional materials to learn more:
@@ -395,19 +398,19 @@ c) Determine the area of a region between two curves by integrating with respect
 </p>
 <h3 id="lec3">Lecture 3 (Jan 30)<br/>
 <em>Determining Volumes by Slicing</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117102502/https://mathresearch.utsa.edu/wiki/index.php?title=Determining_Volumes_by_Slicing">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-2-determining-volumes-by-slicing">Sec. 2.2</a></h3>
-<p>
+<p id="lec3-p1">
 To determine a volume, we can just slice the object and integrate along the areas of the different slices. The so-called <em>Slicing Method</em> or <em>Cavalieri's Principle</em> states that for a solid $K\subset\mathbb{R}^3$, we have
 \[\mathrm{vol}(K)=\int_a^b\,A(x)\,\mathrm{d}x\]
 where <span class="wide-formula">$A(x_0):=\mathrm{Area}(\{(y,z)\in\mathbb{R}^2\mid (x_0,y,z)\in K\})$</span> is the area of the intersection of $K$ with the plane $x=x_0$, and $a,b\in\mathbb{R}$ are such that $K$ lies between the planes $x=a$ and $x=b$—i.e. $[a,b]\supseteq \{x\in\mathbb{R}\mid A(x)\neq 0\}$. This method is a higher dimensional version of how we compute the area of regions on the plane: we integrate the length of the slices of the two-dimensional regions with a vertical line along the $x$-axis.
 </p>
-<p>
+<p id="lec3-p2">
 For a special kind of solids, <em>the solids of revolution</em>, produces by the rotation of a shape around an axis, the slicing method can be easily applied. Under the name of <em>Disk Method</em>, we have the formula
 \[\int_a^b\,\pi(f(x))^2\,\mathrm{d}x\]
 for computing the volume of rotating the region bounded by $y=f(x)$, $x=a$, $x=b$ and the $x$-axis around the $x$-axis. Under the name of <em>the Washer Method</em>, we have the formula
 \[\int_a^b\,\pi\left[(f(x))^2-(g(x))^2\right]\,\mathrm{d}x\]
 for computing the volume of rotating the region bounded on the left by $x=a$, on the right by $x=b$, above by $y=f(x)$ and below by $y=g(x)$ around the $x$-axis, assuming $0\leq g(x)\leq f(x)$ on $[a,b]$. However, these two formulas are just easy consequences of the Slicing Method or Cavalieri's Principle of the above paragraph.
 </p>
-<p>
+<p id="lec3-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Bonaventura_Cavalieri">Bonaventura Cavalieri</a>, Italian mathematician and Jesuate, known among other things as a precursor to calculus.
 </p>
 <p>Additional materials to learn more:
@@ -423,13 +426,13 @@ b) Find the volume of a solid of revolution using the disk method.
 c) Find the volume of a solid of revolution with a cavity using the washer method.
 </p>
 <h3 id="lec4">Lecture 4 (Feb 1)<br/>
-<em>Volumes of Revolution: Cylindrical Shells</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117102502/https://mathresearch.utsa.edu/wiki/index.php?title=Volumes_of_Revolution,_Cylindrical_Shells">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-3-volumes-of-revolution-cylindrical-shells">Sec. 2.3</a></h3>
+<em>Volumes of Revolution: Cylindrical&nbsp;Shells</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117102502/https://mathresearch.utsa.edu/wiki/index.php?title=Volumes_of_Revolution,_Cylindrical_Shells">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-3-volumes-of-revolution-cylindrical-shells">Sec. 2.3</a></h3>
 <p>
 Assume that $0\leq a &lt; b$ and $f(x)\geq 0$ on $[a,b]$. A <em>cylindrical shell</em> is the figure obtained by rotating the region delimited by $x=a$, $x=b$, $y=f(x)$ and the $x$-axis around the $y$-axis. We can see that the volume of this figure is given by
 \[\int_a^b\,2\pi\,x\,f(x)\,\mathrm{d}x.\]
 This allows us to compute further volumes which have rotational symmetry. Note that if we rotate with respect a different vertical axis $x=c$ and the region lies on one side of that axis, then we don't have $2\pi\,x$, but $2\pi\,|x-c|$.
 </p>
-<p>
+<p id="lec4-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Archimedes">Archimedes</a>, the greatest mathematician of ancient history. His work was a precursor of calculus.
 </p>
 <p>Additional materials to learn more:
@@ -443,7 +446,7 @@ a) Calculate the volume of a solid of revolution by using the method of cylindri
 b) Compare the different methods for calculating a volume of revolution.
 </p>
 <h3 id="lec5">Lecture 5 (Feb 6)<br/>
-<em>Arc Length of a Curve and Surface Area</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Arc_Length_and_Surface_Area">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-4-arc-length-of-a-curve-and-surface-area">Sec. 2.4</a></h3>
+<em>Arc Length of a Curve and Surface&nbsp;Area</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Arc_Length_and_Surface_Area">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-4-arc-length-of-a-curve-and-surface-area">Sec. 2.4</a></h3>
 <p>
 If we consider $x\mapsto (x,f(x))$ as a curve in the plane, its velocity is given by $x\mapsto (1,f'(x))$ and, therefore, its speed by $x\mapsto \sqrt{1+(f'(x))^2}$. Hence the length of the graph of $f$ between $x=a$ and $x=b$ is given by
 \[\int_a^b\,\sqrt{1+(f'(x))^2}\,\mathrm{d}x,\]
@@ -456,7 +459,7 @@ Similarly, we can deduce that the surface area of the surface of revolution obta
 <p>
 These formulas allow us to compute the length and surface area of many curves and surfaces that we encounter both in mathematics and applications. However, these integrals might be difficult to solve exactly.
 </p>
-<p>
+<p id="lec5-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Schwarz_lantern">Schwarz lantern</a> is an example of how one should be careful when one defines the arc-length and surface area a limit of polyhedral approximations. This example was produced by the German mathematician <a href="https://en.wikipedia.org/wiki/Hermann_Schwarz">Hermann Schwarz</a>. Not all approximations are good.
 </p>
 <p>
@@ -478,7 +481,7 @@ Among the applications, the one covered in more detail will be about the computa
 \[W=\int_a^b\,F(x)\,\mathrm{d}x\]
 lies in that it allows us to determine the amount of energy needed to move a given object, such as an object attached to an spring or pumping the water out of a tank up to a given height.
 </p>
-<p>
+<p id="lec6-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Robert_Hooke">Robert Hooke</a>, although widely known only for his law regarding springs, he was an English scientist with many achievements. For example, he is also credited with the discovery of microorganisms (together with <a href="https://en.wikipedia.org/wiki/Antoni_van_Leeuwenhoek">Antoni van Leeuwenhoek</a>) and he was a pioneer in gravitation theory before Newton—he was the first to hypothesize that the gravitational force should follow <a href="https://www.youtube.com/watch?v=BI3Jnz9YMFA">an inverse square law</a>.
 </p>
 <p>Additional materials to learn more:
@@ -499,12 +502,12 @@ g) Find the hydrostatic force against a submerged vertical plate.
 </p>
 <h3 id="lec7">Lecture 7 (Feb 13)<br/>
 <em>Moments and Center of Mass</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Moments_and_Center_of_Mass">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/2-6-moments-and-centers-of-mass">Sec. 2.6</a></h3>
-<p>
+<p id="lec7-p1">
 The <em>center of mass</em> of an object allows us to treat a non-punctual object as a punctual object located at the center of mass for many applications in physics. This allows us to simplify many computations. For example, <em>Pappus' theorem</em> allows us to compute the volume of rotating a planar region along a line. More concretely, let $K\subset \mathbb{R}^2$ be some region and $L\subset \mathbb{R}^2$ a line not intersecting $K$ with $K$ lying entirely on one side of $L$, then the volume of the object of revolution $S$ obtained by rotating $K$ around $L$ is
 \[\mathrm{vol}(S)=2\pi\, \mathrm{distance}(L,\mathrm{centroid}(K))\, \mathrm{Area}(K)\]
 where $\mathrm{centroid}(K)$ is the center of mass of $K$ assuming that the density of $K$ is uniform.
 </p>
-<p>
+<p id="lec7-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Pappus_of_Alexandria">Pappus of Alexandria</a>, one of the last great Greek mathematicians of Antiquity. His work was fundamental in the development of analytical geometry by <a href="https://en.wikipedia.org/wiki/Fran%C3%A7ois_Vi%C3%A8te">François Viète</a> and <a href="https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes">René Descartes</a>.
 </p>
 <p>Additional materials to learn more:
@@ -534,7 +537,7 @@ is a full equality.
 <p>
 The power of integration by parts is that it allows us to integrate many functions, including some of the well-known ones: $\ln x$, $\arcsin x$, $\arccos x$, and $\arctan x$. Additional functions that we can integrate easy products such as $x^k\mathrm{e}^x$, $x^k\sin x$, $x^k\cos x$ (for non-negative integers $k$), $\mathrm{e}^x\sin(ax)$ and $\mathrm{e}^x\cos(bx)$. Because of this, integration by parts is a fundamental tool in integration.
 </p>
-<p>
+<p id="lec8-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Alexandria">Alexandria</a>, is a city in the north of Egypt. This city was founded by and named after <a href="https://en.wikipedia.org/wiki/Alexander_the_Great">Alexander III of Macedon (more commonly known in the Western world as Alexander the Great)</a> after conquering Egypt. This city became the cultural center of the Ancient Greek World. This is the reason that people from Alexandria in Ancient times are described as Greek and not as Egyptian. Among the famous intellectual figures that were based in Alexandria, we find the geometer <a href="https://en.wikipedia.org/wiki/Pappus_of_Alexandria">Pappus of Alexandria</a>, the philosopher <a href="https://en.wikipedia.org/wiki/Hypatia">Hypatia (of Alexandria)</a>, the geometer <a href="https://en.wikipedia.org/wiki/Apollonius_of_Perga">Apollonius of Perga</a>, and the so-called 'father of geometry' <a href="https://en.wikipedia.org/wiki/Euclid">Euclid (of Alexandria)</a>.
 </p>
 <p>
@@ -566,7 +569,7 @@ e) Solve problems involving applications of integration using integration by par
 </p>
 <h3 id="lec9">Lecture 9 (Feb 20)<br/>
 <em>Trigonometric Integrals</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Trigonometric_Integrals">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/3-2-trigonometric-integrals">Sec. 3.2</a></h3>
-<p>
+<p id="lec9-p1">
 Many of the integrals we find in science are of the form
 \[\int\,R(\cos x,\sin x)\,\mathrm{d}x\]
 where $R$ is a rational function depending on $\cos x$ and $\sin x$. To obtain a rational integral, we can use the so-called <a href="https://en.wikipedia.org/wiki/Tangent_half-angle_substitution"><em>Weierstrass substitution</em> (aka the <em>tangent half-angle substitution</em>)</a>, but we will focus in trigonometric integrals that can be solved through more specialized—and faster—methods. These integrals are of the form
@@ -577,7 +580,7 @@ Additionally, we study how to compute integrals of the form
 \[\int \cos ax\,\cos bx\,\mathrm{d}x,\,\int \sin ax\,\sin bx\,\mathrm{d}x\text{ and }\int \sin ax\,\cos bx\,\mathrm{d}x\]
 which are very common in <a href="https://en.wikipedia.org/wiki/Fourier_analysis"><em>Fourier analysis</em></a>.
 </p>
-<p>
+<p id="lec9-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/David_Blackwell">David Blackwell</a>, an African-American mathematician famous for his contributions in probability and statistics. For example, the <a href="https://en.wikipedia.org/wiki/Rao%E2%80%93Blackwell_theorem"><em>Rao-Blackwell theorem</em></a> in statistics is named after him; and his textbook <em>Basic Statistics</em> was one of the first textbooks on Bayesian statistics. About his life as a researcher, <a href="https://www.nytimes.com/2010/07/17/education/17blackwell.html">Blackwell commented the following</a>:</p>
 <blockquote cite="https://mathscinet.ams.org/mathscinet-getitem?mr=2463611" style="text-align:justify;margin-left: 5%;">
 <!--I've worked in so many areas—I'm sort of a dilettante. -->Basically, I'm not interested in doing research and I never have been. I'm interested in <em>understanding</em>, which is quite a different thing. And often to understand something you have to work it out yourself because no one else has done it.
@@ -602,7 +605,7 @@ In this lecture, we focus on integrals of the form
 \[\int\,R\left(x,\sqrt{q(x)}\right)\,\mathrm{d}x\]
 where $q(x)=\alpha x^2+\beta x+\gamma$ is some quadratic polynomial and $R$ is a rational function depending on $x$ and $\sqrt{q(x)}$. We treat perfect squares separately, using $\sqrt{(x-h)^2}=|x-h|$. Otherwise, completing the square and rescaling on the real domain, we can assume that $q(x)$ is either of the form $a^2-x^2$, $a^2+x^2$ or $x^2-a^2$, with $a>0$. In each one of these cases, we perform substitutions satisfying, respectively, $x=a\sin\theta$, $x=a\tan\theta$ and $x=a\sec\theta$. After these substitutions, we obtain trigonometric integrals that we can integrate.
 </p>
-<p>
+<p id="lec10-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/J._Ernest_Wilkins_Jr.">J. Ernest Wilkins, Jr.</a> was an African-American mathematician who worked on the Manhattan Project at the University of Chicago's Metallurgical Laboratory. Together with <a href="https://en.wikipedia.org/wiki/Eugene_Wigner">Eugene Wigner</a>, he developed the Wigner-Wilkins approach for estimating the distribution of neutron energies within nuclear reactors. The latter is still used today in nuclear reactors.
 </p>
 <p>Additional materials to learn more:
@@ -617,7 +620,7 @@ b) Solve problems involving applications of integration using trigonometric subs
 </p>
 <h3 id="lec11">Lecture 11 (Feb 27)<br/>
 <em>Partial Fractions</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Partial_Fractions">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/3-4-partial-fractions">Sec. 3.4</a></h3>
-<p>
+<p id="lec11-p1">
 Polynomials are easy to integrate. Quotient of polynomials—<em>rational functions</em>—are not so easy to integrate, but we can still integrate them easily by writing them as sums of partial fractions. In theory, every rational fraction can be written as
 \[
 P(x)+\sum_{i=1}^r\sum_{j=1}^{m_i}\frac{a_{i,j}}{(x-\zeta_i)^j}+\sum_{k=1}^s\sum_{l=1}^{n_k}\frac{b_{k,l}x+c_{k,l}}{(x^2+\beta_k x+\gamma_k)^l}
@@ -627,7 +630,7 @@ where $P(x)$ is a polynomial, the $\zeta_1,\ldots,\zeta_r$ are the real zeros of
 <p>
 Using computational algebra, we can efficiently construct the above decomposition for a rational function and so efficiently integrate rational functions. For doing so, we will employ polynomial division, the Ruffini-Horner method, and logarithmic derivatives.
 </p>
-<p>
+<p id="lec11-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Emmy_Noether">Emmy Noether</a>, a German (and Jewish) mathematician usually referred as &ldquo;the mother of modern algebra&rdquo; due to her influence in the development of the area within and across mathematics. About her, one of the founders of algebraic topology, <a href="https://en.wikipedia.org/wiki/Pavel_Alexandrov">Pavel Alexandrov</a>, said:
 </p>
 <blockquote cite="https://celebratio.org/Noether_E/article/543/" style="text-align:justify;margin-left: 5%;">
@@ -654,7 +657,7 @@ f) Solve problems involving applications of integration using partial fractions.
 </p>
 <h3 id="lec12">Lecture 12 (Mar 1)<br/>
 <em>Improper Integrals</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Improper_Integrals">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals">Sec. 3.7</a></h3>
-<p>
+<p id="lec12-p1">
 Up to now, we have handle integrals over bounded intervals of bounded functions, but what happens when the interval or the function becomes unbounded? These are the so-called <em>improper integrals</em> which arise naturally in many branches of science—such as physics and statistics. Among these integrals, we encounter two form of improper integrals: integrals of the form
 \[\int_a^{\infty}\,f(x)\,\mathrm{d}x,\,\int_{-\infty}^b\,f(x)\,\mathrm{d}x\,\text{ and }\,\int_{-\infty}^{\infty}\,f(x)\,\mathrm{d}x,\]
 and integrals of the form
@@ -664,7 +667,7 @@ where for some $c\in [a,b]$, $f$ is unbounded near $c$. If $a &lt; c &lt; b$, we
 <p>
 In this lecture, we will learn how to handle rigorously these improper integrals, i.e., we will learn when we can assign a well-defined value to these integrals—when we say that the improper integral <em>converges</em>—and how to compute this value if this is the case.
 </p>
-<p>
+<p id="lec12-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Georg_Cantor">Georg Cantor</a>, a German mathematician who is one of the founders of <a href="https://en.wikipedia.org/wiki/Set_theory">set theory</a> and who developed the first mathematical treatment of infinity. The importance of Cantor's mathematics in the 20th century cannot be downplayed, being highly controversial at the time his contributions. In the midst of these controversies, <a href="https://en.wikipedia.org/wiki/David_Hilbert">the mathematician David Hilbert</a> said:</p>
 <blockquote cite="https://en.wikipedia.org/wiki/Cantor%27s_paradise" style="text-align:center;font-variant: small-caps;">
 No one shall expel us from the paradise which Cantor has created for us.
@@ -694,8 +697,8 @@ a) To consolidate the techniques of integration seen so far.
 b) Structure the techniques of integration seen so far in an unified way.
 </p>
 <h3 id="lec14">Lecture 14 (Mar 8)<br/>
-<em>Crash Course on Differential Equations</em><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/4-introduction">Ch. 4</a><a class="btn btn-extrabook" href="https://archive.org/embed/AmelkinDifferentialEquationsInApplicationsScienceForEveryoneMir1990">Amelkin's Book</a></h3>
-<p>
+<em>Crash Course on Differential&nbsp;Equations</em><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/4-introduction">Ch. 4</a><a class="btn btn-extrabook" href="https://archive.org/embed/AmelkinDifferentialEquationsInApplicationsScienceForEveryoneMir1990">Amelkin's Book</a></h3>
+<p id="lec14-p1">
 Differential equations play a central role in science, as they allow us to describe precisely how the different variables that we measure change in terms of the other variables that we measure. In general, understanding how a variable of interest—such as position, heat, concentration of a certain molecule—means understanding the underlying differential equation that describes how it varies. Now, solving differential equations
 \[\dot{x}=f(x,t),\]
 where $\dot{x}$ denotes the derivative of $x$ with respect to $t$, is hard in general—note that a more proper formal way to write the differential equation is $\dot{x}(t)=f(x(t),t)$ since we are trying to find $x$ as a function $t\mapsto x(t)$ of $t$. Even when we are just interested in the evolution of a single variable $t\mapsto x(t)\in\mathbb{R}$ and not a vector function $t\mapsto x(t)\in\mathbb{R}^n$, finding the solution of these differential equations is hard.
@@ -703,7 +706,7 @@ where $\dot{x}$ denotes the derivative of $x$ with respect to $t$, is hard in ge
 <p>
 In this introductory lecture, we will explore some of the uses and philosophies underlying the use of differential equations in science. This is a side lecture before the Spring Break to motivate the material seen until now in the course.
 </p>
-<p>
+<p id="lec14-context">
 <em>MathInContext</em>: Where do differential equations appear? Although the differential equations in physics are widely taught in many curricula, differential equations are not limited to physics. We can find them in all the sciences: in marketing, describing the efficacy of publicity; in economy, describing how price varies in terms of the offer and the demand; in chemistry, describing how the concentrations of the different molecules change during a chemical reaction; in biology, describing how populations grow and decrease in an ecosystem; and in epidemiology, describing how a disease is transmitted across a population.
 </p>
 <p>Additional materials to learn more:
@@ -744,12 +747,12 @@ x_n=\begin{cases}1&\text{if }n=0\\x_{n-1}+2&\text{if }n\geq 1.\end{cases}
 \]
 In particular, we introduce <em>arithmetic</em> and <em>geometric</em> sequences which are respectively of the form $\{an+b\}$ and $\{cr^n\}$.
 </p>
-<p>
+<p id="lec1516-p3">
 As the index variable $n$ goes to infinity, the $n$th term $a_n$ may approach a limit value $L$. We formally define the limit, $\lim_{n\to\infty}a_n$, of a sequence $\{a_n\}$ as the unique number $L$ for which for all $\varepsilon>0$, there is a number $N_{\varepsilon}$ such that for every (index variable) $n\geq N_{\varepsilon}$,
 \[L-\varepsilon&lt; a_n&lt; L+\varepsilon.\]
 In other words, no matter how small $\varepsilon>0$ is, the sequence will eventually lie between $L-\varepsilon$ and $L+\varepsilon$. A sequence with a limit is called <em>convergent</em> if it has a limit, and <em>divergent</em> otherwise. For certain divergent sequences $\{a_n\}$, we write $\lim_{n\to\infty}a_n=\infty$ or $\lim_{n\to\infty}a_n=-\infty$ to indicate that the limit does not exist because the sequence grows or decreases without a bound.
 </p>
-<p>
+<p id="lec1516-p4">
 The first example, we study is that of a geometric sequence showing that
 \[\lim_{n\to\infty}r^n=\begin{cases}\infty&\text{if }r>1\\1&\text{if }r=1\\0&\text{if }|r|&lt;1\\\text{does not exist}&\text{if }r\leq -1.\end{cases}\]
 After this example, we study the <em>algebraic laws</em> of limits, showing that for convergent sequences $\{a_n\}$ and $\{b_n\}$,
@@ -775,7 +778,7 @@ In other words, powers of logarithms grow qualitatively slower than powers which
 <p>
 We end up considering the notions of <em>boundedness</em> and <em>monotonicity</em> for sequences. We shows that every convergent sequence is bounded, although the converse is not true as the alternating sequence $\{(-1)^n\}$ shows. However, the <em>monotone convergence theorem</em> shows that a bounded monotone sequence is convergent. This theorem is useful to determine the existence of limits and compute them assuming that they exist.
 </p>
-<p>
+<p id="lec1516-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Karl_Weierstrass">Karl Weierstrass</a> (written <em>Karl Weierstraß</em> in German), a German mathematician who, together with <a href="https://en.wikipedia.org/wiki/Bernard_Bolzano">Bernard Bolzano</a>, is considered gave the foundations of calculus, giving birth to <a href="https://en.wikipedia.org/wiki/Mathematical_analysis">modern mathematical analysis</a>. Because of this major contribution, he is known as the &ldquo;father of modern analysis&rdquo;. Interestingly, Weierstrass dropped out of university and became a high school teacher, becoming an university professor due to his scientific publications on the side that allowed him to obtain an honorary doctor's degree.</p>
 <p>Additional materials to learn more:
   <a href="https://mathshistory.st-andrews.ac.uk/Biographies/Weierstrass/"><em>Karl Theodor Wilhelm Weierstrass</em> by J.J. O'Connor and E.F. Robertson in <em>MacTutor History of Mathematics Archive</em></a>.
@@ -805,7 +808,7 @@ After introducing series, we show the <em>algebraic laws</em> of limits, which s
 \]
 for $\sum_{n=0}^{\infty}a_n$ and $\sum_{n=0}^{\infty}b_n$ convergent. We note that <span class="wide-formula">$\sum_{n=0}^{\infty}(a_n+b_n)=\sum_{n=0}^{\infty}a_n+\sum_{n=0}^{\infty}b_n$</span> is still true for series of non-negative terms.
 </p>
-<p>
+<p id="lec1617-p3">
 We finish the lesson by introducing some examples, among which the most important ones are the <em>harmonic series</em>, the <em>geometric series</em> and the <em>telescoping series</em>. The harmonic series $\sum_{n=1}^\infty \frac{1}{n}$ is a divergent series for which we can show that $\sum_{n=1}^{2^N}\frac{1}{n}\geq 1+\frac{1}{2}(N-1)$ and so
 \[\sum_{n=1}^\infty \frac{1}{n}=\infty.\]
 The geometric series is a series of the form $\sum_{n=0}^\infty r^n$ for which we can obtain its exact value by noting that for the partial sum $\sum_{n=0}^Nr^n$ we have
@@ -823,7 +826,7 @@ Finally, a telescoping series is a series that can be written in the form
 For such a series, we have that <span class="wide-formula">$\sum_{n=0}^\infty (b_n-b_{n+1})=b_0-\lim_{n\to\infty}b_{n}$</span> and so it is convergent if and only if $\{b_n\}$ is convergent. One should observe that a telescoping series might not be recognizable at first sight, such as
 \[\sum_{n=1}^{\infty}\frac{1}{n(n+1)}=\sum_{n=1}^{\infty}\left(\frac{1}{n}-\frac{1}{n+1}\right).\]
 </p>
-<p>
+<p id="lec1617-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Zeno%27s_paradoxes">Zeno's paradoxes</a> are paradoxes related to infinity posed by <a href="https://en.wikipedia.org/wiki/Zeno_of_Elea">the Greek philosopher Zeno of Elea</a>. Calculus can be seen as a solution to the so-called Zeno's paradoxes of motion. Funnily, while Zeno was stating his paradoxes and affirming the movement didn't exist at all, <a href="https://en.wikipedia.org/wiki/Diogenes">the Greek philosopher Diogenes</a> stood up quietly and went away walking. This led to the expression</p>
 <blockquote style="text-align:center;font-variant: small-caps;">
 Movement is proven by Walking.
@@ -834,7 +837,7 @@ and the expression <a href="https://en.wikipedia.org/wiki/Solvitur_ambulando"><e
 <blockquote style="text-align:justify;margin-left: 5%;">
 In a race, the quickest runner (Achilles) can never over­take the slowest (the tortoise), since the pursuer must first reach the point whence the pursued started, so that the slower must always hold a lead.
 </blockquote>
-<p>
+<p id="lec1617-p6">
 To solve the paradox, we can use the geometric series. Assume that Achilles runs at a constant speed $V$ and the tortoise at a constant speed $v$ having the tortoise a distance advantage of $s$ over Achilles. Initially, Achilles traverse this distance $s$ in a time of $s/V$. However, in that time the tortoise has moved $sv/V$. Again, Achilles has to traverse this distance, which reach after a time of $sv/V^2$, but in this time the tortoise has moved $(sv/V^2)v=s(v/V)^2$. Continuing so and so, we see that Achilles will reach the tortoise in a time of
 \[
 \frac{s}{V}+\frac{sv}{V^2}+\frac{sv^2}{V^3}+\frac{sv^3}{V^4}+\cdots=\sum_{n=0}^{\infty}\frac{sv^n}{V^{n+1}}.
@@ -868,7 +871,7 @@ The <em>divergence test</em> states that for a convergent series $\sum_{n}a_n$ w
 \[\lim_{n\to\infty}a_n=0.\]
 In other words, if a series is convergent, then the general term convergences to zero. However, although this is a necessary condition, it is not sufficient, since there are series, such as the Harmonic Series, which satisfy the divergence test, but that are diverging.
 </p>
-<p>
+<p id="lec18-p2">
 The <em>integral test</em> is one of the most powerful criterions for convergence. In one of its forms, it states that: given a series $\sum_{n=0}^{\infty}a_n$ of non-negative terms and decreasing function $f:[0,\infty)\rightarrow [0,\infty)$ such that $a_n=f(n)$, then $\sum_{n=0}^{\infty}a_n$ converges if and only if $\int_0^{\infty}f(x)\,\mathrm{d}x$ converges. Moreover, one can refine this result to obtain error bounds for the approximation of the series in terms of the partial sums. Unfortunately, finding the function $f:[0,\infty)\rightarrow [0,\infty)$ in the statement of the integral test is the most difficult part for applying the test. This can be seen in the series
 \[
 \sum_{n=1}^{\infty}\left(\frac{1}{n^2}+\sin^2(\pi n)\right)
@@ -882,7 +885,7 @@ The most important case of application of the integral test are $p$-series. A <e
 \]
 which, for $p=1$, we recover the Harmonic Series. For these series, using the integral test, we have that $\sum_{n=1}^\infty \frac{1}{n^p}$ converges if and only if $p>1$.
 </p>
-<p>
+<p id="lec18-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Leonhard_Euler">Leonhard Euler</a>, a Swiss mathematician who is the most prolific mathematician of all history. His works do not cover all branches of mathematics, but his works are pioneering in areas such as <a href="https://en.wikipedia.org/wiki/Graph_theory">graph theory</a> or <a href="https://en.wikipedia.org/wiki/Topology">topology</a>, which are central in contemporary mathematics.
 </p>
 <p>
@@ -908,7 +911,7 @@ The <em>comparison test</em> allows us to determine the convergence of a non-neg
 <p>
 The <em>limit comparison test</em> allows us to determine the convergence/divergence of a series by asymptotically comparing the series with another one. In its most simple form, it states the following: Let $\sum_na_n$ and $\sum_nb_n$ be series of non-negative terms with $b_n>0$ for all sufficiently large $n$. If $\lim_{n\to\infty}\frac{a_n}{b_n}=L\in (0,\infty)$, then $\sum_na_n$ converges if and only if $\sum_nb_n$ converges. However, if $\lim_{n\to\infty}\frac{a_n}{b_n}=0$ and $\sum_nb_n$ converges, then $\sum_na_n$ converges; and if $\lim_{n\to\infty}\frac{a_n}{b_n}=\infty$ and $\sum_nb_n$ diverges, then $\sum_na_n$ diverges.
 </p>
-<p>
+<p id="lec19-p3">
 To use the limit comparison test the best way is to identify the order of growth of the general term of the series. For example, to determine the convergence of
 \[\sum_{n=1}^\infty \frac{6n-5}{2n^3-n},\]
 we note that the fastest growing term in the numerator is $6n$ and in the denominator is $2n^3$. Hence, we obtain that
@@ -917,7 +920,7 @@ we note that the fastest growing term in the numerator is $6n$ and in the denomi
 \]
 Hence $\sum_{n=1}^\infty \frac{6n-5}{2n^3-n}$ converges if and only if $\sum_{n=1}^\infty \frac{3}{n^2}$ converges. However, the latter is a $2$-series, and so it converges. In this way, the limit comparison test allows us to determine converge by looking at the order of convergence to zero of the general term of the series.
 </p>
-<p>
+<p id="lec19-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Sofya_Kovalevskaya">Sofia Kovalevskaya</a>, a Russian mathematician who is known by her work in <a href="https://en.wikipedia.org/wiki/Partial_differential_equation">partial differential equations</a> and <a href="https://en.wikipedia.org/wiki/Mechanics">mechanics</a>, particularly for the <a href="https://en.wikipedia.org/wiki/Cauchy%E2%80%93Kowalevski_theorem">Cauchy-Kovalevskaya theorem</a> and the <a href="https://en.wikipedia.org/wiki/Lagrange,_Euler,_and_Kovalevskaya_tops">so-called Kovalevskaya top</a>. After being privately lectured by the German mathematician Karl Weierstrass, she was the first woman to earn a doctorate (in the modern sense) in mathematics and to become a full professor in Europe.
 </p>
 <p>Additional materials to learn more:
@@ -954,7 +957,7 @@ converges, and <em>conditionally convergent</em> if it is convergent, but not ab
 <p>
 Finally, we introduce <em>Riemann's Rearrangement Theorem</em> which motivates why we differentiate between absolute and conditional convergence. The theorem states the following: If $\sum_na_n$ converges absolutely, then, no matter how we re-arrange its terms, the series will converge to the same limit. However, if $\sum_na_n$ converges conditionally, then we can re-arrange the terms of the series in such a way that the series converges to any real number, or that it diverges to $\infty$, $-\infty$ or no value at all.
 </p>
-<p>
+<p id="lec20-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Bernhard_Riemann">Bernhard Riemann</a>, a German mathematician known for his work in <a href="https://en.wikipedia.org/wiki/Mathematical_analysis">analysis</a>, <a href="https://en.wikipedia.org/wiki/Number_theory">number theory</a> and <a href="https://en.wikipedia.org/wiki/Differential_geometry">differential geometry</a>. In the latter, <a href="https://web.archive.org/web/20221129034127/https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Geom/">Riemann's lecture <em>&ldquo;On the Hypotheses on which Geometry is Based&rdquo;</em></a>; gave rise to the so-called <a href="https://en.wikipedia.org/wiki/Riemannian_geometry">Riemannian Geometry</a> which became foundational in the creation of <a href="https://en.wikipedia.org/wiki/General_relativity">General Relativity</a> by <a href="https://en.wikipedia.org/wiki/Albert_Einstein">Albert Einstein</a>.
 </p>
 <p>Additional materials to learn more:
@@ -987,13 +990,13 @@ In general, the root test is stronger than the ratio test. If both $\lim_{n\to\i
 \[\sum_{n=1}^\infty 3^{-n+\sin(n)},\]
 the root test gives absolute convergence, while the limit in the ratio test does not exist.
 </p>
-<p>
+<p id="lec21-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Alan_Turing">Alan M. Turing</a>, an English mathematician known for his foundational contributions to <a href="https://en.wikipedia.org/wiki/Computer_scientist">computer science</a>. He is considered the father of <a href="https://en.wikipedia.org/wiki/Theoretical_computer_science">theoretical computer science</a> and <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">artificial intelligence</a>. Among his most well-known theoretical contributions, we find
 the <a href="https://en.wikipedia.org/wiki/Turing_machine">Turing machine</a>, which is the first theoretical model for a <a href="https://en.wikipedia.org/wiki/Computer">general-purpose computer</a>;
 the <a href="https://en.wikipedia.org/wiki/Condition_number">matrix condition number</a>, which marks the foundation of <a href="https://en.wikipedia.org/wiki/Numerical_analysis">Numerical Analysis</a>;
 and the <a href="https://en.wikipedia.org/wiki/Turing_test">Turing test</a>, which is a fundamental thought experiment in the study of Artificial Intelligence.
 </p>
-<p>
+<p id="lec21-p4">
 Additionally, Alan M. Turing was a pioneer in cryptography, being his work fundamental in the victory of the Allies in Second World War. In this war, he and his team (where we should mention <a href="https://en.wikipedia.org/wiki/Gordon_Welchman">Gordon Welchman</a> and <a href="https://en.wikipedia.org/wiki/Harold_Keen">Harold Keen</a> among many others) in <a href="https://en.wikipedia.org/wiki/Bletchley_Park">Bletchley Park</a> constructed one of the first computers, <a href="https://en.wikipedia.org/wiki/Bombe">the <em>Bombe</em></a>, to decode the transmissions of the <a href="https://en.wikipedia.org/wiki/Enigma_machine">German <em>Enigma</em> machine</a>. Despite this, after the discovery of his homosexuality in 1952, he was condemned and submitted to inhuman treatment. It was not until half a century later, in 2013, when Alan Turing was pardoned posthumously for the crimes due to his homosexuality. Fortunately, this law was followed by the so-called <a href="https://en.wikipedia.org/wiki/Alan_Turing_law">Alan Turing Law</a> that pardoned posthumously all men condemned for participating in homosexual acts.
 </p>
 <p>Additional materials to learn more:
@@ -1063,7 +1066,7 @@ As of now, we have seen one power series, the geometric series $\sum_{n=0}^\inft
 \[\sum_{n=0}^\infty x^n=\frac{1}{1-x}.\]
 Note that combining this series and using the algebraic laws for series, we can write several rational functions where zero is not a root of the denominator as power series centered at $x=0$.
 </p>
-<p>
+<p id="lec23-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Maryna_Viazovska">Maryna Viazovska</a>, an Ukrainian mathematician known for her work in <a href="https://en.wikipedia.org/wiki/Sphere_packing">sphere packing</a>, where she solved the problem in eight and twenty-four dimensions. Because of these contributions, in 2022, she was awarded the <a href="https://en.wikipedia.org/wiki/Fields_Medal">Fields Medal</a> which is the most prestigious prize that a mathematician under 40 years old can win.
 </p>
 <p>Additional materials (all with Maryna Viazovska talking) to learn more:
@@ -1079,7 +1082,7 @@ c) Use a power series to represent certain functions.
 </p>
 <h3 id="lec24">Lecture 24 (Apr 24)<br/>
 <em>Properties of Power Series</em><a class="btn btn-wiki" href="https://web.archive.org/web/20230117103327/https://mathresearch.utsa.edu/wiki/index.php?title=Properties_of_Power_Series">UTSA Wiki</a><a class="btn btn-book" href="https://openstax.org/books/calculus-volume-2/pages/6-2-properties-of-power-series">Sec. 6.2</a></h3>
-<p>
+<p id="lec24-p1">
 How can generate new power series out of series that we know? We can add, multiply, differentiate and integrate existing power series in order to get new ones. In this way, given power series $\sum_{n=0}^\infty c_nx^n$ and $\sum_{n=0}^\infty \tilde{c}_nx^n$ and a point $x$ strictly inside both intervals of convergence (and, for the definite integral, $a$ also strictly inside both intervals), we have the following:
 \[\left(\sum_{n=0}^\infty c_nx^n\right)\pm \left(\sum_{n=0}^\infty \tilde{c}_nx^n\right)=\sum_{n=0}^\infty \left(c_n\pm \tilde{c}_n\right)x^n\]
 \[\left(\sum_{n=0}^\infty c_nx^n\right)\left(\sum_{n=0}^\infty \tilde{c}_nx^n\right)=\sum_{n=0}^\infty \left(\sum_{i=0}^n c_i \tilde{c}_{n-i}\right)x^n\]
@@ -1093,7 +1096,7 @@ we obtain
 with radius of convergence $1$. Now, for $x=1$, this series converges by the alternating series test, and so, by Abel's theorem,
 \[\frac{\pi}{4}=\sum_{n=0}^\infty \frac{(-1)^n}{2n+1}.\]
 </p>
-<p>
+<p id="lec24-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Srinivasa_Ramanujan">Srinivasa Ramanujan</a>, an Indian mathematician who made significant contributions <a href="https://en.wikipedia.org/wiki/Mathematical_analysis">mathematical analysis</a>, <a href="https://en.wikipedia.org/wiki/Number_theory">number theory</a>, <a href="https://en.wikipedia.org/wiki/Series_(mathematics)">infinite series</a> and <a href="https://en.wikipedia.org/wiki/Continued_fraction">continued fractions</a>, even though he lacked formal training as a mathematician.
 </p>
 <p>
@@ -1136,7 +1139,7 @@ Nevertheless, the <em>Taylor's theorem with Remainder</em> states that for $f\in
 \[\left|f(x)-\sum_{n=0}^N\frac{1}{n!}f^{(n)}(a)(x-a)^n\right|\leq \frac{1}{(N+1)!}\max_{t\in [a-R,a+R]}\left|f^{(N+1)}(t)\right|R^{N+1}.\]
 This result allow us to estimate any sufficiently good function $f$ by partial sums of its Taylor series around any point, even if the Taylor series does not converge to the function.
 </p>
-<p>
+<p id="lec25-context">
 <em>MathInContext</em>: <a href="https://en.wikipedia.org/wiki/Joseph_Fourier">Joseph Fourier</a>, a French mathematician and physicist most well known for the series and transform that bear his name: <a href="https://en.wikipedia.org/wiki/Fourier_series">Fourier series</a> and <a href="https://en.wikipedia.org/wiki/Fourier_transform">Fourier Transform</a>. These notions led to the development of <a href="https://en.wikipedia.org/wiki/Harmonic_analysis">Harmonic analysis</a> and of modern analysis as we know it today. Fourier series are an alternative to Taylor series, which in many areas—such quantum mechanics, partial differential equations and signal analysis—play a central role. The Fourier transform is very important in computation, where the so-called <a href="https://en.wikipedia.org/wiki/Fast_Fourier_transform">Fast Fourier Transform</a> is at the center of many of today's efficient algorithms.
 </p>
 <p>Additional materials to learn more:
@@ -1170,7 +1173,7 @@ The final exam will take place on Wednesday, May 10, from 9.00 to 10.50 am. More
 </div>
 <hr>
 <div id="biblio">
-<h2 class="display-4">Bibliography and Supplementary Materials</h2>
+<h2 class="display-4">Bibliography and&nbsp;Supplementary Materials</h2>
 <p>
 	The course will be based mainly in the following textbook:
 </p>
@@ -1258,7 +1261,7 @@ Once the numerical grade is computed, this will be converted to a letter grade a
 </table>
 </div>
 <p>However, there are a couple of extra rules that will be taken into account when computing the final grade: the back up grade policy, and the extra credit for practice problems.</p>
-<h3>Back Up Grade Policy</h3>
+<h3 id="grade-policy">Back Up Grade Policy</h3>
 <p>
 If the grade in the final exam is greater than the grade in any of the midterm exams, then the grade in the final exam will substitute the lowest grade in a midterm exam when computing the final grade. In other words, the actual formula to compute the final grade will be:
 </p>
@@ -1267,7 +1270,7 @@ If the grade in the final exam is greater than the grade in any of the midterm e
 where $HW\in [0,100]$ is the grade on the homework, $ME_1\in [0,100]$ is the grade on the 1st midterm exam, $ME_2\in [0,100]$ is the grade on the 2nd midterm exam, $ME_3\in [0,100]$ is the 3rd midterm exam and $FE\in [0,100]$ is the grade on the final exam.
 </p>
 <p><em>Extreme example:</em> Imagine that you were unable to take one of the midterm exams, because you fell asleep. Because of this, you got zero points in that midterm exam. However, not everything would be lost. The back up grade policy guarantees that your grade in the final exam will substitute the zero grade in the midterm exam when computing the final grade. However, note that if you miss two midterm exams, then the grade in the final exam would only substitute <b>one</b> of the zero grades, not both of them.</p>
-<h3>Extra Credit for Practice Problems</h3>
+<h3 id="extra-credit">Extra Credit for Practice Problems</h3>
 <p>
 Before each of the midterm exams and the final exam, a set of practice problems will be available through WeBWorK. The 10% of the grade (from 0 to 100 points) obtained in these practice set will be added to the corresponding exam. Hence a student can take an exam with as many as 10 extra bonus point if E completes successfully the practice problems before the exam.
 </p>
@@ -1291,7 +1294,7 @@ To complete each of the assignments, you will have until the Sunday of the week 
 <p>
 There will be three midterm exams and one compulsory final exam, which must be taken to pass the course. In all the exams, the use of a scientific (non-graphing) calculator without internet capabilities is allowed. However, under no circumstances are students permitted to utilize an online resource, website or tutor to find solutions to exam problems.
 </p>
-<h3>Midterm Exams</h3>
+<h3 id="midterms">Midterm Exams</h3>
 <p>
 There will be three midterm exams administered during the class. Each of these exams will consist of written problems similar to the homework problems and examples discussed in class. The exams will have a time limit of 50 minutes.
 </p>
@@ -1304,29 +1307,29 @@ The midterm exams will take place in the following days (any change will be comm
   <li><b>3rd Midterm Exam:</b> April 19, 8:50 am - 9:40 am.</li>
 </ul>
 <p>In case you cannot attend the class the day of the midterm exam, you should inform the instructor as soon as possible and always before the exam. Otherwise, no alternative arrangement will be possible.</p>
-<h3>Final Exam (May 10, 9:00 am-10:50 am)</h3>
+<h3 id="final-exam">Final Exam (May&nbsp;10, 9:00&nbsp;am-10:50&nbsp;am)</h3>
 <p>
 In accordance with the <a href="https://web.archive.org/web/20230309094144/https://www.utsa.edu/registrar/reg_materials/reg_finals_spring.pdf">2023 Spring Final Exam Schedule</a>, the final exam of this course will on Wednesday, May 10, from 9.00 am to 10:50 am. The final exam will consist of written problems similar to the homework problems and problems from the midterm exams. More details on the location will be given later.
 </p>
 </div>
 <hr/>
 <div id="tutoring">
-<h2 class="display-4">Homework Sessions & Tutoring Services</h2>
+<h2 class="display-4">Homework Sessions &amp;&nbsp;Tutoring Services</h2>
 <p>
 There will be homework sessions by the teaching assistants of the course. Additionally, UTSA offers the possibilities to students to get free tutoring both in person and online.
 </p>
-<h3>Homework Sessions</h3>
+<h3 id="homework-sessions">Homework Sessions</h3>
 <p>
 The MAT1224 teaching assistants, Michael Brinkman and Sean Roberson, will offer homework help sessions and homework recitation sessions. In the <em>homework help sessions</em>, you can walk in person or online and work alone or with other fellow students on the homework problems with the assistance of the TA. In the <em>homework recitations</em>, the TA will review the material already covered and work through some selected examples. The recitations will only be online and will be recorded.
 </p>
 <p>
   More details regarding the arrangements, schedule and location of the homework sessions can be found <a href="https://utsa.blackboard.com/">in the UTSA Blackboard platform of the course</a>, which can be found in the <em>Syllabus and Schedule</em> sections of the course's blackboard.
 </p>
-<h3>UTSA Tutoring Services</h3>
+<h3 id="utsa-tutoring">UTSA Tutoring Services</h3>
 <p>
 UTSA students can access tutoring by dropping into the <em>Tomás Rivera Center for Academic Excellence</em>, located in MS 2.02.18, or utilizing the chat interface at their website.  More information about these services and tutoring schedules can be found on <a href="https://www.utsa.edu/studentsuccess/academic-support/tutoring.html">their website</a>.
 </p>
-<h3>TutorMe</h3>
+<h3 id="tutorme">TutorMe</h3>
 <p>
 UTSA continues its partnership with TutorMe, a free 24/7 online tutoring platform, to offer additional on-demand tutoring support to students this semester. UTSA students have access to six hours of free tutoring per week through this service. To access this, use <a href="https://utsa.blackboard.com/">the link available in the UTSA Blackboard platform of the course</a>, which can be found in the <em>Start Here</em> and the <em>Tools</em> sections of the course's blackboard.
 </p>

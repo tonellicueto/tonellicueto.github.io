@@ -11,6 +11,9 @@
 .jumbotron .page-title { margin: 0; font: inherit; }
 .jumbotron .page-title > .h2 { display: block; }
 
+/* The course navigation is bilingual, but the materials are in English. */
+.navbar .nav-link.content-unavailable { text-decoration: line-through; }
+
 /* Keyboard shortcut above the fixed navigation. */
 .skip-link {
   position: fixed;
@@ -122,7 +125,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-thesis #portrait { width: 100%; }
 .page-thesis h1 { text-align: center; }
 .page-thesis .btn.btn-phdtulink { width: 70%; }
-.page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
+/* Move a phrase to the next line before wrapping inside it. */
+.wrap-unit, .page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
 .page-thesis pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .page-thesis footer p, .page-arxiv footer p, .page-redbubble footer p,
 .page-cv footer p, .page-research footer p, .page-non-research footer p, .page-multimedia footer p,
@@ -210,6 +214,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-research .btn.preprints-link { font-size: 0.6em; }
 @media screen and (min-width: 700px) and (max-width: 767.98px) {
   .page-research #preprints > h2 { display: flow-root; }
+  /* Let the second phrase use the space beside the 510px column. */
+  #populartitle { margin-inline-end: -80px; }
 }
 .outreach-list .btn.magazine-details { width: 22em; }
 
@@ -280,6 +286,11 @@ footer a:hover, footer a:focus, footer a:active {
 
 /* Contain the floated link within its title or author block. */
 .page-arxiv .arxiv-content, .page-arxiv #arxivfeed .list-title { display: flow-root; }
+
+/* Keep “by” with the given name when the full name needs two lines. */
+@media screen and (max-width: 34em) {
+  html[lang="en"] .page-arxiv h1 .wrap-unit { display: inline; }
+}
 
 /* Keep long references and equations inside the course column. */
 .page-course .container { overflow-wrap: anywhere; }
@@ -364,6 +375,11 @@ footer a:hover, footer a:focus, footer a:active {
   .page-thesis #botonfotos, .page-multimedia #botonfotos { width: 100%; font-size: 1em; }
 
   /* Keep long headings within the phone viewport. */
+  .publication-list .page-title > .h2:last-child, .page-arxiv h1.display-4 {
+    margin-inline: -15px;
+    text-wrap: balance;
+  }
+  .page-cv .page-title > .h2:last-child { margin-inline: -10px; }
   .page-cv h2.display-4, .page-cv .page-title > .display-4 { font-size: min(3.5rem, 14vw); }
   .page-multimedia .jumbotron h1:first-child,
   html[lang="es"] .page-non-research #popmath > h2 { font-size: min(3.5rem, 14vw); }
