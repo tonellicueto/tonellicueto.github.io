@@ -30,10 +30,12 @@
     <link href="css/style.css" rel="stylesheet"/>
     <link rel="stylesheet" href="css/responsive.css"/>
     <link rel="stylesheet" href="css/redbubble.css"/>
+    <noscript><link rel="stylesheet" href="css/no-js.css"/></noscript>
 </head>
 
   <body class="page-redbubble">
-   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom">
+   <a class="skip-link" href="#main-content">Saltar al contenido</a>
+   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom" aria-label="Men&uacute; principal">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Mostrar u ocultar navegación">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -85,6 +87,7 @@
 
     <!--  Main jumbotron for a primary marketing message or call to action  -->
 
+<main id="main-content" tabindex="-1">
 <div class="jumbotron" style="text-align:center;">
       <div class="container">
 
@@ -93,7 +96,7 @@
      </div>
 </div>
 
-<main class="container">
+<div class="container">
   <p class="portfolio-intro">En <span><a href="https://www.redbubble.com/people/iasafromaesman/shop">Redbubble</a></span> puedes pedir pegatinas, postales, camisetas y cuadernos con mis diseños. Elige un diseño para ver los productos disponibles.</p>
   <div id="portfolio">
     <!-- Para añadir un diseño, agrega un enlace a la lista y guarda la imagen en design/redbubble/. -->
@@ -275,6 +278,7 @@
   </div>
   <hr>
   <a class="btn btn-secondary resource-link" href="https://www.redbubble.com/people/iasafromaesman/shop">Visita mi tienda en Redbubble</a>
+</div>
 </main>
 <script src="js/redbubble.js"></script>
 <footer>

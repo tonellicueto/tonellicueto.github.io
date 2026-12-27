@@ -11,6 +11,20 @@
 .jumbotron .page-title { margin: 0; font: inherit; }
 .jumbotron .page-title > .h2 { display: block; }
 
+/* Keyboard shortcut above the fixed navigation. */
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1040;
+  padding: 0.5rem 1rem;
+  background: white;
+  color: black;
+  outline: 2px solid black;
+}
+.skip-link:not(:focus) { transform: translateY(-150%); }
+#main-content { scroll-margin-top: 68px; }
+
 /* On short screens, scroll the menu links between the toggle and section bar. */
 @media screen and (max-width: 991.98px) {
   .fixed-top {
@@ -246,7 +260,7 @@ footer a:hover, footer a:focus, footer a:active {
   .page-cv .title, .page-cv .paper { width: calc(100% - max(9%, 6em)); }
 }
 
-.page-cv > .container > .row .btn,
+.page-cv > main > .container > .row .btn,
 .page-cv .magazine-details { white-space: normal; text-wrap: balance; }
 
 /* Keep the CV links on one line. Allow scrolling for unusually large fonts. */

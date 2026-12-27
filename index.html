@@ -53,10 +53,12 @@
       }
     </style>
     <link rel="stylesheet" href="css/responsive.css?v=20261225b"/>
+    <noscript><link rel="stylesheet" href="css/no-js.css"/></noscript>
 </head>
 
   <body class="page-home">
-   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom">
+   <a class="skip-link" href="#main-content">Skip to content</a>
+   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom" aria-label="Main menu">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -108,7 +110,7 @@
 
     <!--  Main jumbotron for a primary marketing message or call to action  -->
 
-<div class="jumbotron">
+<main id="main-content" tabindex="-1" class="jumbotron">
  <div class="row" style="display:flex;align-items: center;">
   <div class="col-md-5 home-portrait">
      <button type="button" class="portrait-switch" onclick="changeProfileImage()" disabled>
@@ -162,7 +164,7 @@
        </div>
   </div>
  </div>
-</div>
+</main>
 
 <footer style="padding-top:1em;">
     <p style="text-align:left;margin-bottom:0;padding-bottom:0;">&emsp;&emsp;&copy;Josu&eacute; Tonelli-Cueto

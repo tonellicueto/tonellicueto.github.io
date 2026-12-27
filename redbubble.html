@@ -30,10 +30,12 @@
     <link href="css/style.css" rel="stylesheet"/>
     <link rel="stylesheet" href="css/responsive.css"/>
     <link rel="stylesheet" href="css/redbubble.css"/>
+    <noscript><link rel="stylesheet" href="css/no-js.css"/></noscript>
 </head>
 
   <body class="page-redbubble">
-   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom">
+   <a class="skip-link" href="#main-content">Skip to content</a>
+   <nav class="navbar navbar-toggleable-md navbar-inverse fixed-top navbar-custom" aria-label="Main menu">
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -85,6 +87,7 @@
 
     <!--  Main jumbotron for a primary marketing message or call to action  -->
 
+<main id="main-content" tabindex="-1">
 <div class="jumbotron" style="text-align:center;">
       <div class="container">
 
@@ -93,7 +96,7 @@
      </div>
 </div>
 
-<main class="container">
+<div class="container">
   <p class="portfolio-intro">You can order stickers, postcards, T-shirts and notebooks with my designs on <span><a href="https://www.redbubble.com/people/iasafromaesman/shop">Redbubble</a></span>. Choose a design to see the available products.</p>
   <div id="portfolio">
     <!-- To add a design, append a link below and save its preview in design/redbubble/. -->
@@ -275,6 +278,7 @@
   </div>
   <hr>
   <a class="btn btn-secondary resource-link" href="https://www.redbubble.com/people/iasafromaesman/shop">Visit my Redbubble shop</a>
+</div>
 </main>
 <script src="js/redbubble.js"></script>
 <footer>
