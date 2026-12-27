@@ -19,6 +19,12 @@
     }
   }
 
+  // Keep native fragment navigation and Tab order when selecting a section.
+  header.addEventListener('click', function (event) {
+    if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (event.target.closest('#navbarCV a[href^="#"]')) closeMenu();
+  });
+
   document.addEventListener('keydown', function (event) {
     if (event.key === 'Escape' && isOpen()) {
       event.preventDefault();
