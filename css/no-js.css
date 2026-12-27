@@ -14,3 +14,7 @@
   .navbar-nav > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .navbar-nav > li > a.nav-link { font-size: 1rem; min-height: 44px; }
 }
+
+/* Show the JMM partners without the inactive toggle or its separator. */
+.jmm-toggle { display: none; }
+#JMMpartners { display: block !important; }
