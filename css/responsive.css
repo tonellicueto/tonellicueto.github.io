@@ -148,6 +148,7 @@ footer a:hover, footer a:focus, footer a:active {
 .page-multimedia #botonfotos::-webkit-details-marker { display: none; }
 .page-thesis details[open] > #botonfotos,
 .page-multimedia details[open] > #botonfotos { display: none; }
+#extrapictures { box-sizing: border-box; }
 .page-thesis #extrapictures img,
 .page-multimedia #designs img,
 .page-multimedia #photos img { height: auto; }
