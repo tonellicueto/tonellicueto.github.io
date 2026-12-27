@@ -7,6 +7,10 @@
 /* Default display. Keep the text and links themselves in the HTML. */
 .narrow-only { display: none; }
 
+/* Group the existing title lines in a single heading. */
+.jumbotron .page-title { margin: 0; font: inherit; }
+.jumbotron .page-title > .h2 { display: block; }
+
 /* On short screens, scroll the menu links between the toggle and section bar. */
 @media screen and (max-width: 991.98px) {
   .fixed-top {
@@ -276,12 +280,12 @@ footer a:hover, footer a:focus, footer a:active {
     font-size: 2.5em;
     font-weight: bold;
   }
-  .page-home h2, .page-thesis h2 {
+  .page-home h2, .page-thesis h2, .page-thesis .h2 {
     font-size: 1.8em;
     font-weight: bold;
   }
-  .page-home h3, .page-thesis h3, .page-course h3, .publication-list h4,
-  .page-cv h4.session-name {
+  .page-home h3, .page-thesis h3, .page-thesis .h3, .page-course h3, .publication-list h4,
+  .publication-list .year > .h4, .publication-list h3.h4, .page-cv h4.session-name {
     font-size: 1em;
     font-weight: bold;
   }
@@ -299,12 +303,12 @@ footer a:hover, footer a:focus, footer a:active {
   .page-thesis #botonfotos { width: 100%; font-size: 1em; }
 
   /* Keep long headings within the phone viewport. */
-  .page-cv h2.display-4 { font-size: min(3.5rem, 14vw); }
-  .page-multimedia .jumbotron h2:first-child,
+  .page-cv h2.display-4, .page-cv .page-title > .display-4 { font-size: min(3.5rem, 14vw); }
+  .page-multimedia .jumbotron h1:first-child,
   html[lang="es"] .page-non-research #popmath > h2 { font-size: min(3.5rem, 14vw); }
   html[lang="en"] .page-research #conferencepapers > h2 { font-size: min(3.5rem, 16vw); }
-  html[lang="es"] .page-research .jumbotron h2:first-child { font-size: min(3.5rem, 12.5vw); }
-  html[lang="es"] .page-non-research .jumbotron h2:first-child { font-size: min(3.5rem, 10vw); }
+  html[lang="es"] .page-research .page-title > .h2:first-child { font-size: min(3.5rem, 12.5vw); }
+  html[lang="es"] .page-non-research .page-title > .h2:first-child { font-size: min(3.5rem, 10vw); }
   .page-non-research #misc > h2 { font-size: min(3.5rem, 16vw); }
 
   /* Publications and CV. Empty cells stay in the flow. */
@@ -342,7 +346,7 @@ footer a:hover, footer a:focus, footer a:active {
   /* Archived courses and club. The unused template follows the research list. */
   .page-course table.infocomputer { display: none; }
   .page-course table.phone { display: table; }
-  .page-course h2 { font-size: 1.4em; font-weight: bold; }
+  .page-course h2, .page-course .h2 { font-size: 1.4em; font-weight: bold; }
   .page-course .course-date { font-variant: inherit; }
   .page-course .spring-break { text-align: inherit; }
   .page-course .btn.btn-book,
@@ -351,8 +355,8 @@ footer a:hover, footer a:focus, footer a:active {
   .page-course .btn.btn-secondary,
   .page-course .btn.btn-wiki,
   .page-club .btn.btn-secondary { width: 100%; }
-  .page-club h2 { font-size: 1.5em; font-weight: bold; }
-  .page-club h3 { font-size: 1.2em; font-weight: bold; text-align: center; }
+  .page-club .h2 { font-size: 1.5em; font-weight: bold; }
+  .page-club .h3 { font-size: 1.2em; font-weight: bold; text-align: center; }
 
   .page-theatre h1 { font-size: min(2.5em, 11.6vw); }
   .page-theatre h2 { font-size: 1.3em; font-weight: bold; }

@@ -101,7 +101,7 @@
     font-variant: small-caps;
 }
 
-.cv > .paper h4 {
+.cv > .paper h3, .cv > .paper h4 {
     font-style: italic;
 }
 
@@ -144,6 +144,7 @@
     .cv .media-caption { flex-basis: max-content; }
 }
 
+h3:where(.h4) a:active, h3:where(.h4) a:hover,
 h4 a:active, h4 a:hover{
     color: #ee2523;
     font-style:italic;
