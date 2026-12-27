@@ -100,6 +100,8 @@ footer a:hover, footer a:focus, footer a:active {
   float: right;
   margin: 1.5em 0 1.5em 1.2em;
 }
+.page-about #portrait img { display: block; width: 100%; height: auto; }
+.page-about #portrait figcaption { text-align: center; font-size: 0.5em; }
 /* Keep inline links under the pointer when the text wraps. */
 .page-about .container p a:not(.btn):hover,
 .page-about .container p a:not(.btn):active { font-style: inherit; font-variant: inherit; }
@@ -147,7 +149,8 @@ footer a:hover, footer a:focus, footer a:active {
 .page-thesis details[open] > #botonfotos,
 .page-multimedia details[open] > #botonfotos { display: none; }
 .page-thesis #extrapictures img,
-.page-multimedia #extrapictures img { height: auto; }
+.page-multimedia #designs img,
+.page-multimedia #photos img { height: auto; }
 
 /* Keep each phrase together while it fits in the video column. */
 .page-multimedia #videos .row { justify-content: center; }
@@ -331,7 +334,7 @@ footer a:hover, footer a:focus, footer a:active {
   .page-home .home-links { padding-top: 5vw; font-size: 1em; }
 
   /* The old scripts replaced the entire style, including float and margins. */
-  .page-about #portrait { width: 100%; float: none; margin: 1em 0; }
+  .page-about #portrait { display: inline-block; vertical-align: middle; width: 100%; float: none; margin: 1em 0; }
   .page-contact .contact-column { padding-top: 0; }
 
   .page-thesis h1 { text-align: left; font-size: min(2.5em, 9.5vw); }
