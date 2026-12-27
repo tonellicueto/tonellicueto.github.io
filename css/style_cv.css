@@ -225,7 +225,7 @@ button {
 }
 
 .btn-phd, .btn-phd:active{
-	background-color: #FF69B4;
+	background-color: #C000C0;
   border-color : white;
   color: white;
   display: inline;
@@ -242,7 +242,7 @@ button {
 
 .btn-phd:hover, .btn-phd:focus{
     background-color: #FFFFFF;
-		border-color: #FF69B4;
+		border-color: #C000C0;
     color: black;
     display: inline;
     font-size:medium;
@@ -259,7 +259,7 @@ button {
 .btn-open-access, .btn-open-access:active{
 	background-color: #f58021;
 	border-color: white;
-	color: white;
+	color: #1a1a1a;
   display: inline;
   font-size:medium;
   float:right;
@@ -275,7 +275,7 @@ button {
 .btn-open-access:hover, .btn-open-access:focus{
     background-color: white;
     border-color : #f58021;
-    color: #f58021;
+    color: #1a1a1a;
     display: inline;
     font-size:medium;
     float:right;
@@ -387,13 +387,16 @@ button {
 .btn-orcid, .btn-orcid:active, .btn-orcid:hover, .btn-orcid:focus{
 	background-color: white;
   border-color : #A6CE39;
-  color: #A6CE39;
+  color: inherit;
   width:80%;
   font-variant:inherit;
 }
 
+.btn-orcid .orcid-name { color: #555; }
+.btn-orcid .orcid-name span, .btn-orcid .ai-orcid { color: #A6CE39; }
+
 .btn-mathscinet, .btn-mathscinet:active{
-	background-color: #E46200;
+	background-color: #C45400;
   border-color : white;
   color: white;
   width:80%;
@@ -401,8 +404,8 @@ button {
 
 .btn-mathscinet:hover, .btn-mathscinet:focus{
 	background-color: white;
-  border-color : #E46200;
-  color: #E46200;
+  border-color : #C45400;
+  color: #C45400;
   width:80%;
   font-size:inherit;
   font-weight:inherit;

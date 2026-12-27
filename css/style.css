@@ -75,7 +75,7 @@ footer {
 }
 
 .btn-phd, .btn-phd:active{
-	background-color: #FF69B4;
+	background-color: #C000C0;
   border-color : white;
   color: white;
   width:30%;font-size:inherit;
@@ -83,7 +83,7 @@ footer {
 
 .btn-phd:hover, .btn-phd:focus{
     background-color: #FFFFFF;
-		border-color: #FF69B4;
+		border-color: #C000C0;
     color: black;
     font-variant:inherit;
     font-style:inherit;
