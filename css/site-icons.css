@@ -1,0 +1,40 @@
+/* Ten symbols from Font Awesome 4.7.0 and Free 5.8.1.
+   Attribution and licences in ../fonts/site-icons-LICENSE.txt. */
+@font-face {
+  font-family: "Tonelli Cueto Site Icons";
+  src: url("../fonts/site-icons.woff2") format("woff2");
+  font-weight: 900;
+}
+
+/* The Contact icons use the original 4.7 vertical metrics. */
+@font-face {
+  font-family: "Tonelli Cueto Site Icons";
+  src: url("../fonts/site-icons.woff2") format("woff2");
+  font-weight: 400;
+  ascent-override: 85.714286%;
+  descent-override: 14.285714%;
+}
+
+.fa, .fas {
+  display: inline-block;
+  font-family: "Tonelli Cueto Site Icons";
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
+  line-height: 1;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.fas { font-weight: 900; }
+
+.fa-bold::before { content: "\f032"; }
+.fa-twitter::before { content: "\f099"; }
+.fa-facebook::before { content: "\f09a"; }
+.fa-github::before { content: "\f09b"; }
+.fa-linkedin::before { content: "\f0e1"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-film::before { content: "\f008"; }
+.fa-pencil-alt::before { content: "\f303"; }
+.fa-less-than-equal::before { content: "\f537"; }
+.fa-square-root-alt::before { content: "\f698"; }
