@@ -384,6 +384,31 @@ button {
     text-align: center;
 }
 
+/* Keep auxiliary links and buttons at least 24px high. */
+#reflejodepalabras2014 h4 > span > a,
+.page-cv .title h4 > a + span > a {
+    display: inline-block;
+    min-height: 24px;
+    line-height: 24px;
+}
+
+/* Keep the floated artwork link clear of the exhibition link below. */
+#reflejodepalabras2014 h4 > span {
+    position: relative;
+    margin-bottom: 4px;
+}
+
+.page-cv button[aria-controls="JMMpartners"] {
+    height: auto;
+    min-height: 24px;
+}
+
+.page-non-research .outreach-item .media-heading .btn,
+#blog-posts .btn-blog,
+.paper .btn-blog {
+    padding-block: 1px;
+}
+
 .btn-orcid, .btn-orcid:active, .btn-orcid:hover, .btn-orcid:focus{
 	background-color: white;
   border-color : #A6CE39;
