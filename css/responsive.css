@@ -36,6 +36,29 @@
   .fixed-top > .navbar { min-height: 0; }
   .navbar-toggler { height: auto; }
   .navbar-collapse.show { overflow-y: auto; }
+
+  /* Keep the language links beside the menu button on bilingual pages. */
+  .navbar:has(> .r-auto) > .navbar-brand { align-self: flex-start; }
+  .navbar > .r-auto {
+    position: absolute;
+    top: 0.375rem;
+    right: 5.25rem;
+    display: flex;
+    flex-direction: row;
+  }
+  .navbar > .r-auto .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+  }
+  .navbar > .r-auto .nav-link:focus-visible {
+    outline: 2px solid black;
+    outline-offset: -2px;
+  }
+
   #navbarCV { flex-shrink: 0; }
   #navbarCV .course-small span { display: none; }
   #navbarCV .course-small abbr { display: inline; }
