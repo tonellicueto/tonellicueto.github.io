@@ -17,6 +17,7 @@ body {
 .jumbotron {
     margin-bottom: 50px;
     background-image: url(../imgs/background.jpg);
+    background-image: image-set(url(../imgs/previews/background-1500.webp) type("image/webp"), url(../imgs/background.jpg) type("image/jpeg"));
     background-position: 0% 25%;
     background-size: cover;
     background-repeat: no-repeat;
