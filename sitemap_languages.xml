@@ -75,6 +75,30 @@
   </url>
 
   <url>
+   <loc>https://tonellicueto.xyz/webcredits.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/webcredits.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/webcredits_es.html"/>
+  </url>
+
+  <url>
+   <loc>https://tonellicueto.xyz/webcredits_es.html</loc>
+   <xhtml:link
+              rel="alternate"
+              hreflang="en"
+              href="https://tonellicueto.xyz/webcredits.html"/>
+   <xhtml:link
+              rel="alternate"
+              hreflang="es"
+              href="https://tonellicueto.xyz/webcredits_es.html"/>
+  </url>
+
+  <url>
    <loc>https://tonellicueto.xyz/aboutme.html</loc>
    <xhtml:link
               rel="alternate"

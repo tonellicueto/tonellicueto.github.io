@@ -82,12 +82,22 @@ html:where(:has(#navbarCV)) { scroll-padding-top: max(112px, 7rem); }
   #navbarCV .course-small abbr { display: inline; }
 }
 
+footer .web-credits { float: right; margin-inline: 2em; }
+@media screen and (max-width: 26em) {
+  footer .web-credits { float: none; display: block; width: fit-content; }
+}
 footer a:hover, footer a:focus, footer a:active {
   color: black;
   background-color: white;
   text-decoration: underline;
   font-style: inherit;
   font-variant: inherit;
+}
+
+.page-credits .display-4 { font-size: min(3.5rem, 9vw); }
+.page-credits .btn-secondary { width: auto; }
+@media screen and (max-width: 699px) {
+  .page-credits .btn-secondary { width: 100%; }
 }
 
 .page-home .jumbotron { margin-bottom: 0; }
@@ -113,6 +123,23 @@ footer a:hover, footer a:focus, footer a:active {
 .page-home .home-links-first { padding-top: 3vw; }
 .page-home .btn-jovenesrsme2025 { min-width: max-content; padding-inline: 0.25em; }
 .page-home footer p:first-child { display: flow-root; }
+.page-home .arxiv-legacy {
+  display: inline-block;
+  width: 0.875em;
+  height: 0.875em;
+  vertical-align: -0.0625em;
+  background: black;
+  border-radius: 17%;
+  box-shadow: 0 0 0 0.04em black;
+}
+.page-home .arxiv-legacy::before {
+  content: "";
+  display: block;
+  height: 100%;
+  background: currentColor;
+  -webkit-mask: url("../imgs/arxiv-legacy.svg") center / contain no-repeat;
+  mask: url("../imgs/arxiv-legacy.svg") center / contain no-repeat;
+}
 
 /* Keep keyboard focus on the same button, but only the picture responds to clicks. */
 .page-home .portrait-switch {
@@ -143,7 +170,14 @@ footer a:hover, footer a:focus, footer a:active {
 .page-contact .contact-column { padding-top: 1em; }
 .page-contact #contact-details { text-wrap: balance; }
 .page-contact .department-name { display: inline-block; max-width: 100%; }
-.page-contact .ai-orcid + a { display: inline-block; max-width: 100%; }
+.page-contact .orcid-number {
+  display: inline-block;
+  max-width: 100%;
+  color: #555;
+  font-style: normal;
+  font-variant: normal;
+}
+.page-contact .orcid-number span { color: #a6ce39; }
 .page-contact :is(#profiles, #obf) { overflow-wrap: anywhere; }
 .page-contact footer p { display: flow-root; }
 
@@ -397,8 +431,7 @@ main :is(h1, h2, h3, h4, .cv, .cv-lang), .page-non-research #teaching li { overf
 
 /* The former screen.width <= 699 branch, now based on the viewport. */
 @media screen and (max-width: 699px) {
-  /* Keep the primary navbar. Only the section bar and extra footer text go. */
-  #navbarCV, #finalsentence, .wide-only { display: none; }
+  #navbarCV, .wide-only { display: none; }
   span.narrow-only { display: inline; }
 
   /* Home and thesis share the three heading sizes. */
