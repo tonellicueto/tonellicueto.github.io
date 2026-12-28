@@ -496,3 +496,153 @@ main :is(h1, h2, h3, h4, .cv, .cv-lang), .page-non-research #teaching li { overf
   .page-theatre h2 { font-size: 1.3em; font-weight: bold; }
   .page-theatre h3 { font-size: 1.5em; font-weight: bold; }
 }
+
+/* Resource buttons on the CV, Research, Non-Research and Doctoral thesis pages.
+   Slides, posters and CV files use the site red with slightly darker lettering. */
+:is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content a.btn,
+.page-cv #main-content .cv :is(span[style*="float"], .media-links) > a {
+  color: var(--btn-ink, #e42422);
+  background-color: var(--btn-bg, white);
+  border-color: var(--btn-edge, var(--btn-ink, #ee2523));
+  font-size: 1rem;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: 400;
+  text-decoration: none;
+  transition: background-color .11s, border-color .11s, color .11s;
+}
+:is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content a.btn:is(:hover, :focus-visible, :active),
+.page-cv #main-content .cv :is(span[style*="float"], .media-links) > a:is(:hover, :focus-visible, :active) {
+  color: var(--btn-hover-ink, var(--btn-bg, white));
+  background-color: var(--btn-hover-bg, var(--btn-ink, #e42422));
+  border-color: var(--btn-hover-edge, var(--btn-edge, var(--btn-ink, #ee2523)));
+}
+:is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content a.btn:focus-visible,
+.page-cv #main-content .cv :is(span[style*="float"], .media-links) > a:focus-visible {
+  outline: 2px solid #222;
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* The existing blog and magazine classes also provide layout for other links. */
+.btn-site, .btn-blog:where(:not(.btn-document, .UTSA_teaching, .JHU_teaching, .CUNEF_teaching)) {
+  --btn-bg: #e42422;
+  --btn-ink: white;
+  --btn-edge: #ee2523;
+  --btn-hover-ink: black;
+}
+.btn-pikasle, .media-links > a { --btn-ink: #365486; }
+.btn-pikasle[href^="https://pikasle.com/"] {
+  --btn-bg: #0071a9;
+  --btn-ink: white;
+  --btn-edge: var(--btn-bg);
+  --btn-hover-ink: black;
+}
+.btn-recording { --btn-ink: #673ab7; }
+.btn-manuscript, .btn-document, .btn-artwork { --btn-ink: #525b64; }
+
+/* Formal teaching only. Swap the background with both text and border. */
+.UTSA_teaching  { --btn-bg: #f15a22; --btn-ink: #0c2340; }
+.JHU_teaching   { --btn-bg: #002d72; --btn-ink: #68ace5; }
+.CUNEF_teaching { --btn-bg: #ff5700; --btn-ink: #1a1f6c; }
+:is(.UTSA_teaching, .JHU_teaching, .CUNEF_teaching) {
+  --btn-hover-edge: var(--btn-bg);
+}
+
+/* Academic profiles, publications and thesis. */
+.btn-orcid {
+  --btn-ink: #292b2c;
+  --btn-edge: #a6ce39;
+  --btn-hover-ink: #a6ce39;
+  --btn-hover-bg: #555;
+}
+.btn-orcid:is(:hover, :focus-visible, :active) :is(.orcid-name, .orcid-name span, .ai-orcid) { color: inherit; }
+.btn-arxiv, .btn-idarxiv { --btn-bg: #0f0; --btn-ink: #f3bc1b; --btn-hover-edge: var(--btn-bg); }
+.btn-hal, .btn-idhal { --btn-bg: #292063; }
+.btn-mathscinet { --btn-bg: #c45400; }
+.btn-zbmath { --btn-bg: #a51e55; --btn-edge: var(--btn-bg); }
+.btn-open-access {
+  --btn-bg: #f58021;
+  --btn-ink: #1a1a1a;
+  --btn-edge: white;
+  --btn-hover-bg: white;
+  --btn-hover-ink: #1a1a1a;
+  --btn-hover-edge: var(--btn-bg);
+}
+.btn-thesis, .btn-phd { --btn-bg: #c000c0; --btn-hover-ink: black; }
+.btn-phdtulink { --btn-bg: #c50e1f; --btn-hover-ink: black; }
+:is(.btn-hal, .btn-idhal, .btn-mathscinet, .btn-zbmath, .btn-thesis, .btn-phd, .btn-phdtulink) {
+  --btn-ink: white;
+  --btn-hover-bg: white;
+  --btn-hover-edge: var(--btn-bg);
+}
+.page-thesis #main-content a.btn.btn-phdtulink { font-variant: small-caps; font-size: var(--caps-regular); }
+
+/* Reuse the CV's floated groups without changing ordinary links in the text. */
+.page-cv .cv :is(span[style*="float"]:has(> a), .media-links) {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: .2rem .32rem;
+  max-width: calc(100% - .45rem);
+}
+.page-cv #main-content .cv :is(span[style*="float"], .media-links) > a {
+  display: inline-block;
+  max-width: 100%;
+  min-height: 24px;
+  padding: 1px .375rem;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: .24rem;
+  text-align: center;
+  white-space: normal;
+  font-style: italic;
+}
+.page-cv .cv :is(span[style*="float"], .media-links) > a { line-height: 1.25rem; }
+.page-cv #main-content .cv span[style*="float"] > a {
+  font-variant: small-caps;
+  font-weight: var(--caps-italic-weight);
+  font-size: var(--caps-regular);
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content a.btn,
+  .page-cv #main-content .cv :is(span[style*="float"], .media-links) > a { transition: none; }
+}
+@media screen and (max-width: 767.98px) {
+  .page-cv #main-content .container > .row { row-gap: 4px; }
+}
+.page-thesis #main-content .container > .row:has(.btn-phd) { row-gap: 4px; }
+@media screen and (max-width: 699px) {
+  .page-cv #main-content .cv :is(span[style*="float"]:has(> a), .media-links) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    float: none !important;
+    width: 100%;
+    max-width: 100%;
+    margin: 4px 0 0;
+  }
+  /* Match the gutters despite the 10px indentation of talk titles. */
+  .page-cv #main-content .cv .talktitle > span[style*="float"]:has(> a) {
+    margin-inline-start: -10px;
+    width: calc(100% + 10px);
+    max-width: none;
+  }
+  :is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content a.btn,
+  .page-cv #main-content .cv :is(span[style*="float"], .media-links) > a {
+    display: block;
+    float: none;
+    width: 100% !important;
+    max-width: 100%;
+    height: auto;
+    min-height: 24px;
+    margin-inline: 0 !important;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+  :is(.page-cv, .page-research, .page-non-research, .page-thesis) #main-content :is(h2,h3,h4) > a.btn:not(.ml-auto),
+  :is(.page-cv, .page-research, .page-non-research) #main-content .paper .btn + .btn { margin-top: 4px; }
+  .page-thesis #main-content .row > .col:has(> .btn-phd) { flex: 0 0 100%; max-width: 100%; }
+}
