@@ -345,6 +345,8 @@ footer a:hover, footer a:focus, footer a:active {
 .cv :is(h3, h4, .talktitle) > span[style*="float"] { margin-inline-start: 0.45rem; }
 @media screen and (min-width: 700px) {
   .cv .paper .btn { margin-inline-start: 0.45rem; }
+  .outreach-list a.btn.btn-pikasle:not(.ml-auto),
+  .page-non-research #teaching a.btn.btn-blog { padding-block: 1px; }
 }
 
 /* Long identifiers may need a break on phones with enlarged text. */
