@@ -26,10 +26,24 @@
   outline: 2px solid black;
 }
 .skip-link:not(:focus) { transform: translateY(-150%); }
-#main-content { scroll-margin-top: 68px; }
+/* Allow for the closed header on fragment jumps and keyboard focus. */
+html:where(:has(.fixed-top)) { scroll-padding-top: max(68px, 4.25rem); }
+html:where(:has(#navbarCV)) { scroll-padding-top: max(112px, 7rem); }
+@media screen and (max-width: 699px) {
+  html:where(:has(#navbarCV)) { scroll-padding-top: max(64px, 4rem); }
+}
+
+/* At large text sizes Bootstrap can switch to desktop before the menu fits. */
+@media screen and (min-width: 992px) and (max-width: 61.99em) {
+  .navbar.navbar-toggleable-md { flex-direction: column; align-items: stretch; }
+  .navbar .navbar-toggler { display: block; }
+  .navbar .navbar-collapse { display: none !important; }
+  .navbar .navbar-collapse:is(.show, .collapsing) { display: block !important; }
+  .navbar-collapse .navbar-nav { flex-direction: column; }
+}
 
 /* On short screens, scroll the menu links between the toggle and section bar. */
-@media screen and (max-width: 991.98px) {
+@media screen and (max-width: 991.98px), screen and (max-width: 61.99em) {
   .fixed-top {
     display: flex;
     flex-direction: column;
@@ -82,6 +96,19 @@ footer a:hover, footer a:focus, footer a:active {
   /* Let the name use the full column, including its 15px side padding. */
   .page-home #profile { margin-inline: -15px; }
 }
+/* When larger text makes the adjacent column tall, let the portrait fill
+   the available space. Keep the original framing and aspect ratio. */
+@media screen and (min-width: 768px) and (max-width: 47.99em) {
+  .page-home .home-portrait {
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    container: portrait / size;
+  }
+  @container portrait (aspect-ratio < 17/20) {
+    .portrait-switch img { min-width: 100%; max-height: 100cqh; object-fit: contain; }
+  }
+}
 .page-home .home-links { padding-top: 2vw; font-size: 2vw; row-gap: 0.5rem; }
 .page-home .home-links-first { padding-top: 3vw; }
 .page-home .btn-jovenesrsme2025 { min-width: max-content; padding-inline: 0.25em; }
@@ -110,35 +137,42 @@ footer a:hover, footer a:focus, footer a:active {
 }
 .page-about #portrait img { display: block; width: 100%; height: auto; }
 .page-about #portrait figcaption { text-align: center; font-size: 0.5em; }
-/* Keep inline links under the pointer when the text wraps. */
-.page-about .container p a:not(.btn):hover,
-.page-about .container p a:not(.btn):active { font-style: inherit; font-variant: inherit; }
 .page-about .btn.btn-MGP { white-space: normal; text-wrap: balance; }
 .page-about footer p { display: flow-root; }
+.page-redbubble .portfolio-item { scroll-margin-top: 0.75rem; }
 .page-contact .contact-column { padding-top: 1em; }
 .page-contact #contact-details { text-wrap: balance; }
 .page-contact .department-name { display: inline-block; max-width: 100%; }
-.page-contact .ai-orcid + a { display: inline-block; white-space: nowrap; }
+.page-contact .ai-orcid + a { display: inline-block; max-width: 100%; }
+.page-contact :is(#profiles, #obf) { overflow-wrap: anywhere; }
 .page-contact footer p { display: flow-root; }
 
 .page-thesis #cover { width: 73%; }
 .page-thesis #portrait { width: 100%; }
 .page-thesis h1 { text-align: center; }
-.page-thesis .btn.btn-phdtulink { width: 70%; }
+.page-thesis .btn.btn-phdtulink {
+  width: 70%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+@media screen and (max-width: 16em) {
+  .page-thesis .btn.btn-phd { white-space: normal; }
+}
 /* Move a phrase to the next line before wrapping inside it. */
 .wrap-unit, .page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
 .page-thesis pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .page-thesis footer p, .page-arxiv footer p, .page-redbubble footer p,
 .page-cv footer p, .page-research footer p, .page-non-research footer p, .page-multimedia footer p,
 .page-course-template footer p, .page-course footer p, .page-club footer p { display: flow-root; }
-.page-thesis .container p > a:hover,
-.page-thesis .container p > a:active { font-style: inherit; font-variant: inherit; }
 
 /* The DOI needs the multiline label until the large Bootstrap grid fits. */
 @media screen and (max-width: 991.98px) {
   .page-thesis .btn-phdtulink .wide-only { display: none; }
   .page-thesis .btn-phdtulink .narrow-only { display: inline; }
 }
+
+.page-multimedia .btn.btn-secondary { white-space: normal; text-wrap: balance; }
 
 /* One-way photo gallery. Hide the control once the extra photos are visible. */
 .page-thesis #botonfotos,
@@ -251,6 +285,7 @@ footer a:hover, footer a:focus, footer a:active {
   .outreach-item .media-caption > span { width: fit-content; }
   .outreach-item .media-heading .btn { margin-bottom: 0.175em; }
 }
+.cv .paper .btn,
 .page-home .home-links .btn,
 .page-thesis .btn.btn-phdtulink,
 .page-non-research .outreach-item .media-heading .btn,
@@ -305,6 +340,23 @@ footer a:hover, footer a:focus, footer a:active {
 .btn.resource-link { width: 70%; }
 .btn.course-link { width: 30%; }
 .btn.club-problems { width: auto; min-width: 40%; max-width: 100%; white-space: normal; }
+
+/* Leave room between a title and its right-aligned links. */
+.cv :is(h3, h4, .talktitle) > span[style*="float"] { margin-inline-start: 0.45rem; }
+@media screen and (min-width: 700px) {
+  .cv .paper .btn { margin-inline-start: 0.45rem; }
+}
+
+/* Long identifiers may need a break on phones with enlarged text. */
+.page-theatre main p, .page-arxiv .list-doi, .cv .collaborator a[href*="doi.org/"] { overflow-wrap: anywhere; }
+
+/* Protect phrases until one is wider than its entire column. */
+main :is(h1, h2, h3, h4, .cv, .cv-lang), .page-non-research #teaching li { overflow-wrap: anywhere; }
+#numerical-algorithms .text-nowrap, .page-non-research #teaching li .text-nowrap {
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal !important;
+}
 
 /* Reserve space for CV year ranges and labels beside their text. */
 @media screen and (min-width: 700px) {
@@ -361,6 +413,9 @@ footer a:hover, footer a:focus, footer a:active {
     font-size: 1em;
     font-weight: bold;
   }
+  .page-multimedia #bms-videos { font-size: min(1.75rem, 9.25vw); }
+  .page-home #profile { font-size: min(2.5em, (100vw - 2rem) / 6.65); }
+  .page-home h2 { font-size: min(1.8em, (100vw - 2rem) / 7.4); }
   .page-home .jumbotron { margin-bottom: 0.4em; }
   .page-home .home-portrait { text-align: inherit; margin-bottom: 0.5em; }
   .page-home .home-links { padding-top: 5vw; font-size: 1em; }
@@ -384,6 +439,7 @@ footer a:hover, footer a:focus, footer a:active {
   .page-multimedia .jumbotron h1:first-child,
   html[lang="es"] .page-non-research #popmath > h2 { font-size: min(3.5rem, 14vw); }
   html[lang="en"] .page-research #conferencepapers > h2 { font-size: min(3.5rem, 16vw); }
+  html[lang="en"] .page-research .page-title > .h2:first-child { font-size: min(3.5rem, 17.5vw); }
   html[lang="es"] .page-research .page-title > .h2:first-child { font-size: min(3.5rem, 12.5vw); }
   html[lang="es"] .page-non-research .page-title > .h2:first-child { font-size: min(3.5rem, 10vw); }
   .page-non-research #misc > h2 { font-size: min(3.5rem, 16vw); }

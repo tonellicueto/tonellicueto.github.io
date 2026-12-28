@@ -7,11 +7,6 @@ body {
   padding-top: 2rem;
 }
 
-/* Keep entry links clear of the fixed, single-row header. */
-:where(.page-home, .page-contact, .page-thesis, .page-arxiv) main [id] {
-  scroll-margin-top: 68px;
-}
-
 .jumbotron {
     margin-bottom: 50px;
     background-image: url(../imgs/background.jpg);
