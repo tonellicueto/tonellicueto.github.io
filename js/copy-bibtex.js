@@ -2,21 +2,27 @@ const bibtex = document.getElementById('bibtex');
 const copyButton = document.getElementById('copy-bibtex');
 
 if (bibtex && copyButton) {
-  const label = copyButton.textContent;
-  const status = copyButton.nextElementSibling;
+  const label = copyButton.querySelector('span');
+  const original = label.textContent;
+  const status = copyButton.closest('.bibtex-box').querySelector('[role="status"]');
   let reset;
-  copyButton.parentElement.hidden = false;
+
+  copyButton.hidden = false;
   copyButton.addEventListener('click', async () => {
     clearTimeout(reset);
     status.textContent = '';
     try {
-      // Remove the HTML indentation, keeping the indentation of the fields.
-      await navigator.clipboard.writeText(bibtex.textContent.replace(/^    /gm, '').trim());
-      copyButton.textContent = copyButton.dataset.copied;
-      reset = setTimeout(() => { copyButton.textContent = label; }, 2500);
+      await navigator.clipboard.writeText(bibtex.textContent);
+      status.classList.add('sr-only');
+      status.textContent = label.textContent = copyButton.dataset.copied;
+      reset = setTimeout(() => {
+        label.textContent = original;
+        status.textContent = '';
+      }, 2500);
     } catch {
-      copyButton.textContent = label;
+      label.textContent = original;
       window.getSelection().selectAllChildren(bibtex);
+      status.classList.remove('sr-only');
       status.textContent = status.dataset.manual;
     }
   });

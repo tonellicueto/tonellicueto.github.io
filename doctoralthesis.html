@@ -2,7 +2,8 @@
 <!-- Microdata markup added by Google Structured Data Markup Helper. -->
 <html lang="en"><head>
     <meta charset="utf-8"/>
-    <link rel="icon" href="./imgs/logo.png"/>
+    <link rel="icon" href="./imgs/logo.png" type="image/png" sizes="1024x1024"/>
+    <link rel="icon" href="./imgs/logo.svg" type="image/svg+xml" sizes="any"/>
     <meta name="google" content="notranslate" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>Josu&eacute; Tonelli-Cueto: Doctoral thesis</title>
@@ -42,7 +43,7 @@
     </style>
     <link href="css/style.css" rel="stylesheet"/>
     <link rel="stylesheet" href="css/academicons.min.css">
-    <link rel="stylesheet" href="css/responsive.css?v=20261227-179"/>
+    <link rel="stylesheet" href="css/responsive.css?v=20261228-credits"/>
     <link rel="stylesheet" href="css/typography.css"/>
     <noscript><link rel="stylesheet" href="css/no-js.css"/></noscript>
 </head>
@@ -54,7 +55,7 @@
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <a class="navbar-brand" href="index.html"><img src="imgs/logo.png" alt="Josu&eacute; Tonelli-Cueto &ndash; Home"/></a>
+      <a class="navbar-brand" href="index.html"><img src="imgs/logo.svg" width="42" height="42" alt="Josu&eacute; Tonelli-Cueto &ndash; Home"/></a>
 
       <div class="collapse navbar-collapse " id="navbarsExampleDefault">
         <ul class="navbar-nav mr-auto">
@@ -197,23 +198,31 @@
   <hr>
   <h2 id="citation">Citation of the thesis</h2>
   <p>To cite my doctoral thesis in your work, I recommend the following BibTeX entry:</p>
-    <pre id="bibtex">
-    @phdthesis{tonellicuetothesis,
-      author  = {Tonelli-Cueto, Josu\'{e}},
-      title   = {{Condition and Homology in Semialgebraic Geometry}},
-      school  = {Technische Universit\"at Berlin},
-      type    = {Doctoral Thesis},
-      month   = dec,
-      year    = 2019,
-      address = {DepositOnce Repository},
-      url     = {https://doi.org/10.14279/depositonce-9453},
-      doi     = {10.14279/depositonce-9453},
-      note    = {DOI: 10.14279/depositonce-9453},
-    }</pre>
-  <p class="text-center" hidden>
-    <button type="button" class="btn btn-primary" id="copy-bibtex" style="min-width:9em;" aria-live="polite" data-copied="Copied!">Copy BibTeX</button>
-    <span class="d-block" role="status" data-manual="Entry selected. Copy it manually."></span>
-  </p>
+  <div class="bibtex-box">
+    <div class="bibtex-toolbar">
+      <span>BibTeX</span>
+      <button type="button" id="copy-bibtex" aria-label="Copy BibTeX" data-copied="Copied!" hidden>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="8" y="8" width="13" height="13" rx="2"/>
+          <path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/>
+        </svg>
+        <span>Copy</span>
+      </button>
+    </div>
+    <div role="status" data-manual="Entry selected. Copy it manually."></div>
+    <pre id="bibtex"><code>@phdthesis{tonellicuetothesis,
+  author  = {Tonelli-Cueto, Josu\'{e}},
+  title   = {{Condition and Homology in Semialgebraic Geometry}},
+  school  = {Technische Universit\"at Berlin},
+  type    = {Doctoral Thesis},
+  month   = dec,
+  year    = 2019,
+  address = {DepositOnce Repository},
+  url     = {https://doi.org/10.14279/depositonce-9453},
+  doi     = {10.14279/depositonce-9453},
+  note    = {DOI: 10.14279/depositonce-9453},
+}</code></pre>
+  </div>
   <p id="doi" style="overflow-wrap: break-word;">When citing my doctoral thesis, please include its <a href="https://www.doi.org/">Digital Object Identifier (DOI)</a>, either as &ldquo;DOI 10.14279/depositonce-9453&rdquo; or as the link &ldquo;https://doi.org/10.14279/depositonce-9453&rdquo;.</p>
   <hr>
   <h2 id="doctoral-degree">
@@ -371,7 +380,7 @@
 <footer>
 <hr>
     <p style="text-align:left;">&emsp;&emsp;&copy;Josu&eacute; Tonelli-Cueto
-        <a class="web-credits" href="webcredits.html">Web credits</a></p>
+        <a class="web-credits" href="webcredits.html">Web Credits</a></p>
 <hr style="margin: 0;">
 </footer> <!--  /container  -->
 
@@ -382,6 +391,6 @@
     <script src="js/vendor/tether-1.4.0.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
     <script src="js/navigation.js"></script>
-    <script src="js/copy-bibtex.js"></script>
+    <script src="js/copy-bibtex.js?v=20261228"></script>
   </body>
 </html>
