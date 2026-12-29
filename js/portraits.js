@@ -2,6 +2,9 @@
 (function () {
   'use strict';
   const button = document.querySelector('.portrait-switch');
+  // Only the default portrait needs to load when scripting is disabled.
+  const extra = button.querySelector('template[data-portraits]');
+  if (extra) extra.replaceWith(extra.content);
   const portraits = Array.from(button.querySelectorAll('img'));
   const template = button.querySelector('template');
   const cats = template.content.querySelectorAll('img');

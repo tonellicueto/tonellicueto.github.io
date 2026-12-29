@@ -115,17 +115,64 @@
        <div id="home-portrait" class="col-md-5 home-portrait">
         <button type="button" class="portrait-switch" disabled>
           <span class="sr-only">Cambiar retrato.</span>
-          <img id="profilepic0" src="imgs/index000.jpg" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Retrato art&iacute;stico de Josu&eacute; Tonelli Cueto por Emmi Arvidsson."/>
-          <picture><source type="image/webp" srcset="imgs/previews/index001-500.webp"/><img id="profilepic1" src="imgs/index001.png" style="width: 80%;display: none;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto en la TU Berlin por Evgeniya Lagoda."/></picture>
-          <picture><source type="image/webp" srcset="imgs/previews/index002-512.webp 512w, imgs/previews/index002-700.webp 700w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.665), (min-width: 576px) calc((100vw - 64px) * 0.665), calc((100vw - 32px) * 0.665)"/><img id="profilepic2" src="imgs/index002.jpg" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con vestido blanco en Inria Paris. &copy; Inria / Foto Beno&icirc;t Fourrier."/></picture>
-          <picture><source type="image/webp" srcset="imgs/previews/index003-512.webp 512w, imgs/previews/index003-666.webp 666w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.644), (min-width: 576px) calc((100vw - 64px) * 0.644), calc((100vw - 32px) * 0.644)"/><img id="profilepic3" src="imgs/index003.png" style="width: 64.4%;display: none;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto sosteniendo a Gato Suchen, ambos con sombrero, en San Antonio por Evgeniya Lagoda."/></picture>
-          <picture><source type="image/webp" srcset="imgs/previews/index004-512.webp 512w, imgs/previews/index004-675.webp 675w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.665), (min-width: 576px) calc((100vw - 64px) * 0.665), calc((100vw - 32px) * 0.665)"/><img id="profilepic4" src="imgs/index004.png" style="width: 66.5%;display: none;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con vestido rojo y pajarita azul atendiendo una llamada en una cabina telef&oacute;nica en Berl&iacute;n por Evgeniya Lagoda."/></picture>
-          <img id="profilepic5" src="imgs/index005.jpg" srcset="imgs/previews/index005-512.webp 512w, imgs/previews/index005-1024.webp 1024w, imgs/index005.jpg 1638w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.752), (min-width: 576px) calc((100vw - 64px) * 0.752), calc((100vw - 32px) * 0.752)" width="1638" height="2048" loading="lazy" style="width: 75.2%;display: none;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con txapela negra en el campus de Homewood de Johns Hopkins por Will Kirk."/>
-          <img id="profilepic6" src="imgs/index006.webp" srcset="imgs/previews/index006-512.webp 512w, imgs/index006.webp 1024w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.836), (min-width: 576px) calc((100vw - 64px) * 0.836), calc((100vw - 32px) * 0.836)" width="1024" height="1152" loading="lazy" style="width: 83.6%;display: block;" class="img-responsive center_image" alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con sombrero por Sergio Galaz Garc&iacute;a en su casa de Madrid."/>
+          <template data-portraits>
+            <img id="profilepic0" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index001.jpg"
+                 src="imgs/previews/index000-768.webp"
+                 srcset="imgs/previews/index000-384.webp 384w, imgs/previews/index000-768.webp 768w, imgs/previews/index000-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.6648), (min-width: 576px) calc((100vw - 64px) * 0.6648), calc((100vw - 32px) * 0.6648)"
+                 width="1024" height="1448" loading="lazy" style="width: 66.48%;display: none;"
+                 alt="Retrato art&iacute;stico de Josu&eacute; Tonelli Cueto por Emmi Arvidsson."/>
+            <img id="profilepic1" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index000.JPG"
+                 src="imgs/previews/index001-768.webp"
+                 srcset="imgs/previews/index001-384.webp 384w, imgs/previews/index001-768.webp 768w, imgs/previews/index001-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.7995), (min-width: 576px) calc((100vw - 64px) * 0.7995), calc((100vw - 32px) * 0.7995)"
+                 width="1024" height="1204" loading="lazy" style="width: 79.95%;display: none;"
+                 alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto en la TU Berlin por Evgeniya Lagoda."/>
+            <img id="profilepic2" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index002.jpg"
+                 src="imgs/previews/index002-768.webp"
+                 srcset="imgs/previews/index002-384.webp 384w, imgs/previews/index002-768.webp 768w, imgs/previews/index002-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.6648), (min-width: 576px) calc((100vw - 64px) * 0.6648), calc((100vw - 32px) * 0.6648)"
+                 width="1024" height="1448" loading="lazy" style="width: 66.48%;display: none;"
+                 alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con vestido blanco en Inria Paris. &copy; Inria / Foto Beno&icirc;t Fourrier."/>
+            <img id="profilepic3" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index003.png"
+                 src="imgs/previews/index003-768.webp"
+                 srcset="imgs/previews/index003-384.webp 384w, imgs/previews/index003-768.webp 768w, imgs/previews/index003-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.6324), (min-width: 576px) calc((100vw - 64px) * 0.6324), calc((100vw - 32px) * 0.6324)"
+                 width="1024" height="1522" loading="lazy" style="width: 63.24%;display: none;"
+                 alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto sosteniendo a Gato Suchen, ambos con sombrero, en San Antonio por Evgeniya Lagoda."/>
+            <img id="profilepic4" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index004.png"
+                 src="imgs/previews/index004-768.webp"
+                 srcset="imgs/previews/index004-384.webp 384w, imgs/previews/index004-768.webp 768w, imgs/previews/index004-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.6684), (min-width: 576px) calc((100vw - 64px) * 0.6684), calc((100vw - 32px) * 0.6684)"
+                 width="1024" height="1440" loading="lazy" style="width: 66.84%;display: none;"
+                 alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con vestido rojo y pajarita azul atendiendo una llamada en una cabina telef&oacute;nica en Berl&iacute;n por Evgeniya Lagoda."/>
+            <img id="profilepic5" class="img-responsive center_image" data-original="imgs/josue_tonellicueto_index005.jpg"
+                 src="imgs/previews/index005-768.webp"
+                 srcset="imgs/previews/index005-384.webp 384w, imgs/previews/index005-768.webp 768w, imgs/previews/index005-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.752), (min-width: 576px) calc((100vw - 64px) * 0.752), calc((100vw - 32px) * 0.752)"
+                 width="1024" height="1280" loading="lazy" style="width: 75.2%;display: none;"
+                 alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con txapela negra en el campus de Homewood de Johns Hopkins por Will Kirk."/>
+          </template>
+          <img id="profilepic6" class="img-responsive center_image" data-original="imgs/index006.webp"
+               src="imgs/previews/index006-768.webp"
+               srcset="imgs/previews/index006-384.webp 384w, imgs/previews/index006-768.webp 768w, imgs/index006.webp 1024w"
+               sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.8356), (min-width: 576px) calc((100vw - 64px) * 0.8356), calc((100vw - 32px) * 0.8356)"
+               width="1024" height="1152" loading="lazy" style="width: 83.56%;display: block;"
+               alt="Retrato fotogr&aacute;fico de Josu&eacute; Tonelli Cueto con sombrero por Sergio Galaz Garc&iacute;a en su casa de Madrid."/>
 
           <template>
-            <picture><source type="image/webp" srcset="imgs/previews/indexclicks-512.webp 512w, imgs/previews/indexclicks-980.webp 980w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.627), (min-width: 576px) calc((100vw - 64px) * 0.627), calc((100vw - 32px) * 0.627)"/><img id="profilepicclicks0" src="imgs/indexclicks.jpg" loading="lazy" width="980" height="1483" style="width: 62.7%;display: none;" class="img-responsive center_image" alt="Jazz G. Suchen (conocido tambi&eacute;n como Gato Suchen) diciendo en inglés «Para ti, no hay más clics»."/></picture>
-            <picture><source type="image/webp" srcset="imgs/previews/indexclicks1-512.webp 512w, imgs/previews/indexclicks1-1024.webp 1024w" sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.735), (min-width: 576px) calc((100vw - 64px) * 0.735), calc((100vw - 32px) * 0.735)"/><img id="profilepicclicks1" src="imgs/indexclicks1.jpg" loading="lazy" width="1500" height="1920" style="width: 73.5%;display: none;" class="img-responsive center_image" alt="Jazz G. Suchen (conocido tambi&eacute;n como Gato Suchen) meando y diciéndote en inglés que limpies su arenero por haberle molestado tanto."/></picture>
+            <img id="profilepicclicks0" class="img-responsive center_image" data-original="imgs/indexclicks.jpg"
+                 src="imgs/previews/indexclicks-768.webp"
+                 srcset="imgs/previews/indexclicks-384.webp 384w, imgs/previews/indexclicks-768.webp 768w, imgs/previews/indexclicks-980.webp 980w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.6212), (min-width: 576px) calc((100vw - 64px) * 0.6212), calc((100vw - 32px) * 0.6212)"
+                 width="980" height="1483" loading="lazy" style="width: 62.12%;display: none;"
+                 alt="Jazz G. Suchen (conocido tambi&eacute;n como Gato Suchen) diciendo en inglés «Para ti, no hay más clics»."/>
+            <img id="profilepicclicks1" class="img-responsive center_image" data-original="imgs/indexclicks1.jpg"
+                 src="imgs/previews/indexclicks1-768.webp"
+                 srcset="imgs/previews/indexclicks1-384.webp 384w, imgs/previews/indexclicks1-768.webp 768w, imgs/previews/indexclicks1-1024.webp 1024w"
+                 sizes="(min-width: 768px) calc((41.6667vw - 44.1667px) * 0.7342), (min-width: 576px) calc((100vw - 64px) * 0.7342), calc((100vw - 32px) * 0.7342)"
+                 width="1024" height="1311" loading="lazy" style="width: 73.42%;display: none;"
+                 alt="Jazz G. Suchen (conocido tambi&eacute;n como Gato Suchen) meando y diciéndote en inglés que limpies su arenero por haberle molestado tanto."/>
           </template>
         </button>
       </div>
@@ -191,7 +238,7 @@
     <script src="js/vendor/tether-1.4.0.min.js"></script>
     <script src="js/bootstrap.min.js"></script>
     <script src="js/navigation.js"></script>
-    <script src="js/portraits.js"></script>
+    <script src="js/portraits.js?v=2"></script>
     <!-- MathJax is intentionally disabled. Restore both scripts if the πkasle button is reactivated.
     <script defer src="js/mathjax-config.js"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4.1.3/tex-chtml.js"></script>
