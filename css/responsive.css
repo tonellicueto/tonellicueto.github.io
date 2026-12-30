@@ -12,7 +12,20 @@
 .jumbotron .page-title > .h2 { display: block; }
 
 /* The course navigation is bilingual, but the materials are in English. */
-.navbar .nav-link.content-unavailable { text-decoration: line-through; }
+.navbar .nav-link.content-unavailable {
+  position: relative;
+  text-decoration: none;
+}
+.navbar .nav-link.content-unavailable::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.52em;
+  border-top: 3px solid currentColor;
+  transform: translate(-50%, -50%) rotate(-32deg);
+  pointer-events: none;
+}
 
 /* Keyboard shortcut above the fixed navigation. */
 .skip-link {
