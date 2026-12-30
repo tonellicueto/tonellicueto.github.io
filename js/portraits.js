@@ -74,7 +74,19 @@
   }
 
   template.replaceWith(template.content);
-  show(portraits[current]);
+
+  // Prioritize the opening portrait, then load the rest (including Jazz)
+  // at low priority. Let srcset and sizes choose one WebP per image.
+  const opening = portraits[current];
+  opening.fetchPriority = 'high';
+  opening.loading = 'eager';
+  show(opening);
+  for (const image of button.querySelectorAll('img')) {
+    if (image === opening) continue;
+    image.fetchPriority = 'low';
+    image.loading = 'eager';
+  }
+
   button.addEventListener('click', function () {
     clicks++;
     if (clicks < T1 && N > 1) {
