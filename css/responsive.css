@@ -102,11 +102,44 @@ footer .web-credits { float: right; margin-inline: 2em; }
 footer a:hover, footer a:focus, footer a:active {
   color: black;
   background-color: white;
-  text-decoration: underline;
+  text-decoration: none;
   font-style: inherit;
   font-variant: inherit;
 }
-footer a:hover { text-decoration: none; }
+
+/* Text links. Keep existing small caps, italics and resource buttons.
+   A shadow extends the highlight slightly without moving any text. */
+#main-content a[href]:where(:not(.btn, .profile, .portfolio-item, :has(img),
+    .page-cv .cv :is(span[style*="float"], .media-links) > a)):is(:hover, :focus-visible, :active),
+#main-content .portfolio-item:is(:hover, :focus-visible, :active) em {
+  color: white;
+  background-color: var(--link-highlight, #ee2523);
+  box-shadow: -.15em 0 var(--link-highlight, #ee2523), .15em 0 var(--link-highlight, #ee2523);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+/* Wrapped video titles and floated CV lines paint their own boxes. */
+#main-content a > :is(.phrase, span[style*="float"]) { background-color: inherit; box-shadow: inherit; }
+a[href]:is(:hover, :focus, :active) { text-decoration: none; }
+#main-content .portfolio-item:is(:hover, :focus, :active) em { text-decoration: none; }
+#main-content a[href]:where(:not(.btn, .profile, span a, .recording, .video-part)):is(:hover, :active),
+main a:has(img):is(:hover, :active),
+nav a:is(:hover, :active), .skip-link:is(:hover, :active),
+body:not(.page-course, .page-club) a.btn-secondary:is(:hover, :active),
+.page-home a.btn:active, .page-about a.btn-MGP:active {
+  font-style: inherit;
+  font-variant: inherit;
+}
+nav .navbar-brand:is(:hover, :active) { font-size: 1.25rem; }
+#main-content .media-links a,
+.page-multimedia #videos :is(.recording, .video-part) { font-variant: normal; }
+#main-content a[href]:focus-visible { outline: 2px solid #222; outline-offset: 3px; }
+
+/* These publication links have inline colours in the bilingual lists. */
+#main-content span > a[style*="#C000C0" i] { --link-highlight: #c000c0; }
+#main-content span > a[style*="#FF69B4" i] { --link-highlight: #ff69b4; }
+#main-content span > a[style*="color:" i]:is(:hover, :focus-visible, :active) { color: white !important; }
+.page-course #main-content span > a { --link-highlight: #f15a22; }
 
 .page-credits .display-4 { font-size: min(3.5rem, 9vw); }
 .page-credits .btn-secondary { width: auto; }
@@ -181,15 +214,66 @@ footer a:hover { text-decoration: none; }
 .page-contact .contact-column { padding-top: 1em; }
 .page-contact #contact-details { text-wrap: balance; }
 .page-contact .department-name { display: inline-block; max-width: 100%; }
-.page-contact .orcid-number {
-  display: inline-block;
-  max-width: 100%;
-  color: #555;
+.page-contact #obf { overflow-wrap: anywhere; }
+
+/* One target per profile, including the space beside an unlabelled icon. */
+.page-contact #profiles {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: large;
+  line-height: 1.3;
+  gap: .1875em;
+  padding-top: .1875em;
+}
+#profiles .profile {
+  display: flex;
+  align-items: center;
+  flex: none;
+  width: min(15.25em, 100%);
+  height: 2.8125em;
+  white-space: nowrap;
+  line-height: 1.2;
   font-style: normal;
   font-variant: normal;
+  text-decoration: none;
+  color: var(--brand);
 }
-.page-contact .orcid-number span { color: #a6ce39; }
-.page-contact :is(#profiles, #obf) { overflow-wrap: anywhere; }
+#profiles .symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  line-height: 1;
+  background-color: var(--brand);
+  color: white;
+  pointer-events: none;
+}
+#profiles .label-text { padding-inline: .5em .6em; }
+#profiles #blog .label-text { font-variant: small-caps; font-size: 1.05em; }
+#profiles #orcid { --brand: #a6ce39; color: #555; }
+#profiles #google-scholar { --brand: #dd4b39; }
+#profiles #github { --brand: black; }
+#profiles #linkedin { --brand: #007bb5; }
+#profiles #facebook { --brand: #3b5998; }
+#profiles #instagram { --brand: #ff69b4; }
+#profiles #twitter { --brand: #55acee; }
+#profiles #blog { --brand: #ee2523; }
+#profiles #orcid :is(.symbol, .dash) { background: transparent; color: var(--brand); }
+#profiles .profile:is(:hover, :focus-visible, :active) {
+  background-color: var(--brand);
+  color: white;
+}
+#profiles #orcid:is(:hover, :focus-visible, :active) :is(.symbol, .dash) { color: inherit; }
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .page-contact #contact-photo { flex: 0 0 25%; max-width: 25%; }
+  .page-contact #profiles { flex: 0 0 41.666667%; max-width: 41.666667%; }
+  #profiles .label-text { padding-inline: .4em; }
+}
+@media (max-width: 319px) {
+  #profiles .label-text { padding-inline: .35em; }
+  #profiles #orcid .label-text { font-size: .9em; }
+}
 .page-contact footer p { display: flow-root; }
 
 .page-thesis #cover { width: 73%; }
@@ -303,11 +387,6 @@ footer a:hover { text-decoration: none; }
   text-wrap: balance;
 }
 .page-multimedia #videos .video-title { font-weight: bold; color: #ee2523; }
-.page-multimedia #videos .row a:hover,
-.page-multimedia #videos .row a:focus {
-  font-variant: inherit;
-  text-decoration: underline;
-}
 .page-multimedia #videos .recording { color: #ee2523; font-style: italic; }
 .page-multimedia #videos .video-part { display: block; margin-top: 0.25em; text-align: center; font-style: italic; }
 .page-multimedia #videos iframe,
