@@ -97,13 +97,13 @@
 
    <url>
     <loc>https://tonellicueto.xyz/cv.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
    </url>
 
    <url>
     <loc>https://tonellicueto.xyz/cv_es.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
    </url>
 
@@ -739,6 +739,11 @@
 <url>
 <loc>https://tonellicueto.xyz/pdf/girl_in_cold.pdf</loc>
 <lastmod>2020-03-17</lastmod>
+</url>
+
+<url>
+<loc>https://tonellicueto.xyz/pdf/JHUOpenMic2025_poems.pdf</loc>
+<lastmod>2026-12-31</lastmod>
 </url>
 
 <url>
