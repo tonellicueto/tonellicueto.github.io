@@ -291,6 +291,10 @@ nav .navbar-brand:is(:hover, :active) { font-size: 1.25rem; }
 /* Move a phrase to the next line before wrapping inside it. */
 .wrap-unit, .page-thesis .title-phrase { display: inline-block; max-width: 100%; text-wrap: balance; }
 
+/* Balance displayed titles between the phrases marked in the HTML. */
+:is(.page-research, .page-non-research, .page-cv, .page-multimedia) main :is(h1, h2, h3, h4),
+.page-cv #talks .talktitle:not(.talk-note) { text-wrap-style: balance; }
+
 /* The copy control stays outside the selectable BibTeX. */
 .bibtex-box {
   margin-bottom: 1rem;
@@ -387,6 +391,13 @@ nav .navbar-brand:is(:hover, :active) { font-size: 1.25rem; }
   text-wrap: balance;
 }
 .page-multimedia #videos .video-title { font-weight: bold; color: #ee2523; }
+.page-multimedia #designs p > b:first-child,
+.page-multimedia #videos .video-title {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
 .page-multimedia #videos .recording { color: #ee2523; font-style: italic; }
 .page-multimedia #videos .video-part { display: block; margin-top: 0.25em; text-align: center; font-style: italic; }
 .page-multimedia #videos iframe,
