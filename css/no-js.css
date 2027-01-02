@@ -1,4 +1,4 @@
-/* Show the existing menu in the page flow when scripting is disabled. */
+/* Show the existing menu in the page flow when its scripts are unavailable. */
 @media screen and (max-width: 991.98px), screen and (max-width: 61.99em) {
   html { scroll-padding-top: 0; }
   body { margin-top: 0; padding-top: 0; }
@@ -14,6 +14,6 @@
   .navbar-nav > li > a.nav-link { font-size: 1rem; min-height: 44px; }
 }
 
-/* Show the JMM partners without the inactive toggle or its separator. */
-.jmm-toggle { display: none; }
-#JMMpartners { display: block !important; }
+/* The JMM toggle still works when only the menu scripts are missing. */
+html:not(.menu-fallback) .jmm-toggle { display: none; }
+html:not(.menu-fallback) #JMMpartners { display: block !important; }

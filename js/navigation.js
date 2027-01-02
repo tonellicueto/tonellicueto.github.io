@@ -1,6 +1,16 @@
 /* Keyboard handling for the Bootstrap menu. CSS controls its layout. */
 (function () {
   'use strict';
+  // Keep the menu accessible if jQuery or Bootstrap fails to load.
+  if (typeof window.jQuery?.fn?.collapse !== 'function') {
+    const fallback = document.createElement('link');
+    fallback.rel = 'stylesheet';
+    fallback.href = 'css/no-js.css?v=20270102';
+    document.documentElement.classList.add('menu-fallback');
+    document.head.append(fallback);
+    return;
+  }
+
   const header = document.querySelector('.fixed-top');
   const toggle = header.querySelector('.navbar-toggler');
   const menu = jQuery('#navbarsExampleDefault');
@@ -37,6 +47,14 @@
     if (!header.contains(event.target)) closeMenu();
   });
 }());
+
+// Opening the gallery hides its summary. Keep keyboard focus on the first new photo.
+document.getElementById('botonfotos')?.addEventListener('click', function (event) {
+  if (event.detail !== 0) return;
+  requestAnimationFrame(() => {
+    if (this.parentElement.open) document.querySelector('#extrapictures a[href]')?.focus();
+  });
+});
 
 // Both translations use the same permanent entry IDs, even if the order differs.
 (function () {
